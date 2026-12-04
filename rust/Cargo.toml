@@ -1,0 +1,28 @@
+[package]
+name = "fashiondb-rules"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.75"
+description = "Rust port of beans/clean.py: validate and clean extracted fashion rules"
+publish = false
+
+[lib]
+name = "fashiondb_rules"
+path = "src/lib.rs"
+
+[[bin]]
+name = "fashiondb-clean"
+path = "src/main.rs"
+
+[dependencies]
+anyhow = "1"
+clap = { version = "4", features = ["derive"] }
+regex = "1"
+serde_json = { version = "1", features = ["preserve_order"] }
+
+[dev-dependencies]
+tempfile = "3"
+
+[profile.release]
+lto = true
+codegen-units = 1

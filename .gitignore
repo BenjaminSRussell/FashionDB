@@ -54,3 +54,7 @@ config/*.secret.ini
 **/__pycache__/
 *.py[cod]
 .Python
+
+# Rust crate build output
+target/
+rust/target/
