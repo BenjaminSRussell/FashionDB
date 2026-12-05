@@ -1,0 +1,8156 @@
+{
+ "total_words": 1646569324,
+ "unique_words": 160572,
+ "longest": 45,
+ "letters": "'abcdefghijklmnopqrstuvwxyzàáâäåçèéêëíïñóôöûü",
+ "words": [
+  {
+   "w": "mesisng",
+   "in": false,
+   "unknown": [
+    "mesisng"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "messing"
+   ],
+   "corr": "messing",
+   "tied": [
+    "messing"
+   ],
+   "ed1": 675,
+   "check": true
+  },
+  {
+   "w": "caguht",
+   "in": false,
+   "unknown": [
+    "caguht"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "caught"
+   ],
+   "corr": "caught",
+   "tied": [
+    "caught"
+   ],
+   "ed1": 585,
+   "check": true
+  },
+  {
+   "w": "coulf",
+   "in": false,
+   "unknown": [
+    "coulf"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "could"
+   ],
+   "corr": "could",
+   "tied": [
+    "could"
+   ],
+   "ed1": 495,
+   "check": true
+  },
+  {
+   "w": "watej",
+   "in": false,
+   "unknown": [
+    "watej"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "water"
+   ],
+   "corr": "water",
+   "tied": [
+    "water"
+   ],
+   "ed1": 495,
+   "check": true
+  },
+  {
+   "w": "rdirection",
+   "in": false,
+   "unknown": [
+    "rdirection"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "direction",
+    "redirection"
+   ],
+   "corr": "direction",
+   "tied": [
+    "direction"
+   ],
+   "ed1": 945,
+   "check": true
+  },
+  {
+   "w": "dyne",
+   "in": true,
+   "unknown": [],
+   "freq": 50,
+   "known": [
+    "dyne"
+   ],
+   "cands": [
+    "dyne"
+   ],
+   "corr": "dyne",
+   "tied": [
+    "dyne"
+   ],
+   "ed1": 405,
+   "check": true
+  },
+  {
+   "w": "communicktion",
+   "in": false,
+   "unknown": [
+    "communicktion"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "communication"
+   ],
+   "corr": "communication",
+   "tied": [
+    "communication"
+   ],
+   "ed1": 1213,
+   "check": true
+  },
+  {
+   "w": "porves",
+   "in": false,
+   "unknown": [
+    "porves"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "corves",
+    "pores",
+    "proves"
+   ],
+   "corr": "proves",
+   "tied": [
+    "proves"
+   ],
+   "ed1": 585,
+   "check": true
+  },
+  {
+   "w": "arther",
+   "in": false,
+   "unknown": [
+    "arther"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "aether",
+    "anther",
+    "archer",
+    "arthur",
+    "artier",
+    "farther",
+    "rather"
+   ],
+   "corr": "rather",
+   "tied": [
+    "rather"
+   ],
+   "ed1": 585,
+   "check": true
+  },
+  {
+   "w": "grls",
+   "in": false,
+   "unknown": [
+    "grls"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "gals",
+    "gels",
+    "girls",
+    "gris",
+    "gros",
+    "grus"
+   ],
+   "corr": "girls",
+   "tied": [
+    "girls"
+   ],
+   "ed1": 405,
+   "check": true
+  },
+  {
+   "w": "beolw",
+   "in": false,
+   "unknown": [
+    "beolw"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "below"
+   ],
+   "corr": "below",
+   "tied": [
+    "below"
+   ],
+   "ed1": 495,
+   "check": true
+  },
+  {
+   "w": "ollowed",
+   "in": false,
+   "unknown": [
+    "ollowed"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "allowed",
+    "followed",
+    "hollowed"
+   ],
+   "corr": "allowed",
+   "tied": [
+    "allowed"
+   ],
+   "ed1": 673,
+   "check": true
+  },
+  {
+   "w": "alway",
+   "in": false,
+   "unknown": [
+    "alway"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "allay",
+    "always",
+    "amway",
+    "away",
+    "elway",
+    "galway"
+   ],
+   "corr": "always",
+   "tied": [
+    "always"
+   ],
+   "ed1": 495,
+   "check": true
+  },
+  {
+   "w": "gtota",
+   "in": false,
+   "unknown": [
+    "gtota"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "gotta"
+   ],
+   "corr": "gotta",
+   "tied": [
+    "gotta"
+   ],
+   "ed1": 495,
+   "check": true
+  },
+  {
+   "w": "mall",
+   "in": true,
+   "unknown": [],
+   "freq": 10889,
+   "known": [
+    "mall"
+   ],
+   "cands": [
+    "mall"
+   ],
+   "corr": "mall",
+   "tied": [
+    "mall"
+   ],
+   "ed1": 403,
+   "check": true
+  },
+  {
+   "w": "chasigng",
+   "in": false,
+   "unknown": [
+    "chasigng"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "chasing"
+   ],
+   "corr": "chasing",
+   "tied": [
+    "chasing"
+   ],
+   "ed1": 765,
+   "check": true
+  },
+  {
+   "w": "genetii",
+   "in": false,
+   "unknown": [
+    "genetii"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "genetic"
+   ],
+   "corr": "genetic",
+   "tied": [
+    "genetic"
+   ],
+   "ed1": 673,
+   "check": true
+  },
+  {
+   "w": "nuks",
+   "in": false,
+   "unknown": [
+    "nuks"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "auks",
+    "nu's",
+    "nubs",
+    "nuke",
+    "nukes",
+    "nuns",
+    "nus",
+    "nuts",
+    "yuks"
+   ],
+   "corr": "nuts",
+   "tied": [
+    "nuts"
+   ],
+   "ed1": 405,
+   "check": true
+  },
+  {
+   "w": "lps",
+   "in": false,
+   "unknown": [
+    "lps"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "alps",
+    "l's",
+    "laps",
+    "les",
+    "lips",
+    "lis",
+    "lops",
+    "ls",
+    "ops",
+    "ps",
+    "ups"
+   ],
+   "corr": "lips",
+   "tied": [
+    "lips"
+   ],
+   "ed1": 315,
+   "check": true
+  },
+  {
+   "w": "renmote",
+   "in": false,
+   "unknown": [
+    "renmote"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "remote"
+   ],
+   "corr": "remote",
+   "tied": [
+    "remote"
+   ],
+   "ed1": 675,
+   "check": true
+  },
+  {
+   "w": "statemqent",
+   "in": false,
+   "unknown": [
+    "statemqent"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "statement"
+   ],
+   "corr": "statement",
+   "tied": [
+    "statement"
+   ],
+   "ed1": 945,
+   "check": true
+  },
+  {
+   "w": "ialking",
+   "in": false,
+   "unknown": [
+    "ialking"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "balking",
+    "calking",
+    "talking",
+    "walking"
+   ],
+   "corr": "talking",
+   "tied": [
+    "talking"
+   ],
+   "ed1": 675,
+   "check": true
+  },
+  {
+   "w": "lwoved",
+   "in": false,
+   "unknown": [
+    "lwoved"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "loved"
+   ],
+   "corr": "loved",
+   "tied": [
+    "loved"
+   ],
+   "ed1": 585,
+   "check": true
+  },
+  {
+   "w": "bothbr",
+   "in": false,
+   "unknown": [
+    "bothbr"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "bother"
+   ],
+   "corr": "bother",
+   "tied": [
+    "bother"
+   ],
+   "ed1": 585,
+   "check": true
+  },
+  {
+   "w": "sthrage",
+   "in": false,
+   "unknown": [
+    "sthrage"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "storage"
+   ],
+   "corr": "storage",
+   "tied": [
+    "storage"
+   ],
+   "ed1": 675,
+   "check": true
+  },
+  {
+   "w": "completley",
+   "in": false,
+   "unknown": [
+    "completley"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "completely"
+   ],
+   "corr": "completely",
+   "tied": [
+    "completely"
+   ],
+   "ed1": 945,
+   "check": true
+  },
+  {
+   "w": "thaan",
+   "in": false,
+   "unknown": [
+    "thaan"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "than",
+    "thana"
+   ],
+   "corr": "than",
+   "tied": [
+    "than"
+   ],
+   "ed1": 493,
+   "check": true
+  },
+  {
+   "w": "mail",
+   "in": true,
+   "unknown": [],
+   "freq": 31142,
+   "known": [
+    "mail"
+   ],
+   "cands": [
+    "mail"
+   ],
+   "corr": "mail",
+   "tied": [
+    "mail"
+   ],
+   "ed1": 405,
+   "check": true
+  },
+  {
+   "w": "plvstic",
+   "in": false,
+   "unknown": [
+    "plvstic"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "plastic"
+   ],
+   "corr": "plastic",
+   "tied": [
+    "plastic"
+   ],
+   "ed1": 675,
+   "check": true
+  },
+  {
+   "w": "weaponf",
+   "in": false,
+   "unknown": [
+    "weaponf"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "weapon",
+    "weapons"
+   ],
+   "corr": "weapons",
+   "tied": [
+    "weapons"
+   ],
+   "ed1": 675,
+   "check": true
+  },
+  {
+   "w": "roof",
+   "in": true,
+   "unknown": [],
+   "freq": 36159,
+   "known": [
+    "roof"
+   ],
+   "cands": [
+    "roof"
+   ],
+   "corr": "roof",
+   "tied": [
+    "roof"
+   ],
+   "ed1": 403,
+   "check": true
+  },
+  {
+   "w": "concuentrate",
+   "in": false,
+   "unknown": [
+    "concuentrate"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "concentrate"
+   ],
+   "corr": "concentrate",
+   "tied": [
+    "concentrate"
+   ],
+   "ed1": 1125,
+   "check": true
+  },
+  {
+   "w": "miserbale",
+   "in": false,
+   "unknown": [
+    "miserbale"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "miserable"
+   ],
+   "corr": "miserable",
+   "tied": [
+    "miserable"
+   ],
+   "ed1": 855,
+   "check": true
+  },
+  {
+   "w": "tzngue",
+   "in": false,
+   "unknown": [
+    "tzngue"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "tongue"
+   ],
+   "corr": "tongue",
+   "tied": [
+    "tongue"
+   ],
+   "ed1": 585,
+   "check": true
+  },
+  {
+   "w": "shu",
+   "in": false,
+   "unknown": [
+    "shu"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "sh",
+    "she",
+    "shh",
+    "shul",
+    "shun",
+    "shut",
+    "shy",
+    "sou",
+    "stu",
+    "thu"
+   ],
+   "corr": "she",
+   "tied": [
+    "she"
+   ],
+   "ed1": 315,
+   "check": true
+  },
+  {
+   "w": "squeezv",
+   "in": false,
+   "unknown": [
+    "squeezv"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "squeeze"
+   ],
+   "corr": "squeeze",
+   "tied": [
+    "squeeze"
+   ],
+   "ed1": 673,
+   "check": true
+  },
+  {
+   "w": "olf",
+   "in": false,
+   "unknown": [
+    "olf"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "elf",
+    "golf",
+    "oaf",
+    "of",
+    "off",
+    "ola",
+    "olaf",
+    "old",
+    "olé",
+    "oof",
+    "rolf",
+    "wolf"
+   ],
+   "corr": "of",
+   "tied": [
+    "of"
+   ],
+   "ed1": 315,
+   "check": true
+  },
+  {
+   "w": "sice",
+   "in": false,
+   "unknown": [
+    "sice"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "bice",
+    "dice",
+    "ice",
+    "lice",
+    "mice",
+    "nice",
+    "pice",
+    "rice",
+    "sic",
+    "sick",
+    "sics",
+    "side",
+    "sike",
+    "since",
+    "sine",
+    "sire",
+    "site",
+    "size",
+    "slice",
+    "spice",
+    "syce",
+    "vice"
+   ],
+   "corr": "since",
+   "tied": [
+    "since"
+   ],
+   "ed1": 405,
+   "check": true
+  },
+  {
+   "w": "oplposite",
+   "in": false,
+   "unknown": [
+    "oplposite"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "opposite"
+   ],
+   "corr": "opposite",
+   "tied": [
+    "opposite"
+   ],
+   "ed1": 855,
+   "check": true
+  },
+  {
+   "w": "lavying",
+   "in": false,
+   "unknown": [
+    "lavying"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "laving",
+    "laying",
+    "lazying",
+    "levying"
+   ],
+   "corr": "laying",
+   "tied": [
+    "laying"
+   ],
+   "ed1": 675,
+   "check": true
+  },
+  {
+   "w": "wronsg",
+   "in": false,
+   "unknown": [
+    "wronsg"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "wrong",
+    "wrongs"
+   ],
+   "corr": "wrong",
+   "tied": [
+    "wrong"
+   ],
+   "ed1": 585,
+   "check": true
+  },
+  {
+   "w": "runi",
+   "in": false,
+   "unknown": [
+    "runi"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "rani",
+    "reni",
+    "ruin",
+    "run",
+    "rune",
+    "rung",
+    "runic",
+    "runs",
+    "runt",
+    "uni",
+    "zuni"
+   ],
+   "corr": "run",
+   "tied": [
+    "run"
+   ],
+   "ed1": 405,
+   "check": true
+  },
+  {
+   "w": "circcle",
+   "in": false,
+   "unknown": [
+    "circcle"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "circle"
+   ],
+   "corr": "circle",
+   "tied": [
+    "circle"
+   ],
+   "ed1": 673,
+   "check": true
+  },
+  {
+   "w": "gqoes",
+   "in": false,
+   "unknown": [
+    "gqoes"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "goes"
+   ],
+   "corr": "goes",
+   "tied": [
+    "goes"
+   ],
+   "ed1": 495,
+   "check": true
+  },
+  {
+   "w": "ouoter",
+   "in": false,
+   "unknown": [
+    "ouoter"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "ouster",
+    "outer",
+    "quoter"
+   ],
+   "corr": "outer",
+   "tied": [
+    "outer"
+   ],
+   "ed1": 585,
+   "check": true
+  },
+  {
+   "w": "smlls",
+   "in": false,
+   "unknown": [
+    "smlls"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "sells",
+    "sills",
+    "smalls",
+    "smells"
+   ],
+   "corr": "smells",
+   "tied": [
+    "smells"
+   ],
+   "ed1": 493,
+   "check": true
+  },
+  {
+   "w": "dragge",
+   "in": false,
+   "unknown": [
+    "dragge"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "dragged",
+    "dragger",
+    "draggle",
+    "draggy"
+   ],
+   "corr": "dragged",
+   "tied": [
+    "dragged"
+   ],
+   "ed1": 583,
+   "check": true
+  },
+  {
+   "w": "mlarket",
+   "in": false,
+   "unknown": [
+    "mlarket"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "market"
+   ],
+   "corr": "market",
+   "tied": [
+    "market"
+   ],
+   "ed1": 675,
+   "check": true
+  },
+  {
+   "w": "scial",
+   "in": false,
+   "unknown": [
+    "scial"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "social"
+   ],
+   "corr": "social",
+   "tied": [
+    "social"
+   ],
+   "ed1": 495,
+   "check": true
+  },
+  {
+   "w": "fins",
+   "in": true,
+   "unknown": [],
+   "freq": 1548,
+   "known": [
+    "fins"
+   ],
+   "cands": [
+    "fins"
+   ],
+   "corr": "fins",
+   "tied": [
+    "fins"
+   ],
+   "ed1": 405,
+   "check": true
+  },
+  {
+   "w": "check",
+   "in": true,
+   "unknown": [],
+   "freq": 504604,
+   "known": [
+    "check"
+   ],
+   "cands": [
+    "check"
+   ],
+   "corr": "check",
+   "tied": [
+    "check"
+   ],
+   "ed1": 495,
+   "check": true
+  },
+  {
+   "w": "posisbly",
+   "in": false,
+   "unknown": [
+    "posisbly"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "possibly"
+   ],
+   "corr": "possibly",
+   "tied": [
+    "possibly"
+   ],
+   "ed1": 765,
+   "check": true
+  },
+  {
+   "w": "monvies",
+   "in": false,
+   "unknown": [
+    "monvies"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "monies",
+    "movies"
+   ],
+   "corr": "movies",
+   "tied": [
+    "movies"
+   ],
+   "ed1": 675,
+   "check": true
+  },
+  {
+   "w": "silightly",
+   "in": false,
+   "unknown": [
+    "silightly"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "slightly"
+   ],
+   "corr": "slightly",
+   "tied": [
+    "slightly"
+   ],
+   "ed1": 855,
+   "check": true
+  },
+  {
+   "w": "corl",
+   "in": false,
+   "unknown": [
+    "corl"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "carl",
+    "ceorl",
+    "coal",
+    "coil",
+    "col",
+    "cool",
+    "cor",
+    "cora",
+    "coral",
+    "cord",
+    "core",
+    "corf",
+    "cork",
+    "corm",
+    "corn",
+    "corp",
+    "cory",
+    "cowl",
+    "curl"
+   ],
+   "corr": "cool",
+   "tied": [
+    "cool"
+   ],
+   "ed1": 405,
+   "check": true
+  },
+  {
+   "w": "thin",
+   "in": true,
+   "unknown": [],
+   "freq": 29061,
+   "known": [
+    "thin"
+   ],
+   "cands": [
+    "thin"
+   ],
+   "corr": "thin",
+   "tied": [
+    "thin"
+   ],
+   "ed1": 405,
+   "check": true
+  },
+  {
+   "w": "sangel",
+   "in": false,
+   "unknown": [
+    "sangel"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "angel",
+    "sanger"
+   ],
+   "corr": "angel",
+   "tied": [
+    "angel"
+   ],
+   "ed1": 585,
+   "check": true
+  },
+  {
+   "w": "cnanot",
+   "in": false,
+   "unknown": [
+    "cnanot"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "cannot"
+   ],
+   "corr": "cannot",
+   "tied": [
+    "cannot"
+   ],
+   "ed1": 585,
+   "check": true
+  },
+  {
+   "w": "comv",
+   "in": false,
+   "unknown": [
+    "comv"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "com",
+    "coma",
+    "comb",
+    "come",
+    "como",
+    "comr"
+   ],
+   "corr": "come",
+   "tied": [
+    "come"
+   ],
+   "ed1": 405,
+   "check": true
+  },
+  {
+   "w": "career",
+   "in": true,
+   "unknown": [],
+   "freq": 52458,
+   "known": [
+    "career"
+   ],
+   "cands": [
+    "career"
+   ],
+   "corr": "career",
+   "tied": [
+    "career"
+   ],
+   "ed1": 583,
+   "check": true
+  },
+  {
+   "w": "becae",
+   "in": false,
+   "unknown": [
+    "becae"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "became"
+   ],
+   "corr": "became",
+   "tied": [
+    "became"
+   ],
+   "ed1": 495,
+   "check": true
+  },
+  {
+   "w": "decsribed",
+   "in": false,
+   "unknown": [
+    "decsribed"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "described"
+   ],
+   "corr": "described",
+   "tied": [
+    "described"
+   ],
+   "ed1": 855,
+   "check": true
+  },
+  {
+   "w": "lessoq",
+   "in": false,
+   "unknown": [
+    "lessoq"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "lesson",
+    "lessor"
+   ],
+   "corr": "lesson",
+   "tied": [
+    "lesson"
+   ],
+   "ed1": 583,
+   "check": true
+  },
+  {
+   "w": "taxei",
+   "in": false,
+   "unknown": [
+    "taxei"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "taxed",
+    "taxer",
+    "taxes",
+    "taxi"
+   ],
+   "corr": "taxi",
+   "tied": [
+    "taxi"
+   ],
+   "ed1": 495,
+   "check": true
+  },
+  {
+   "w": "responsibilbty",
+   "in": false,
+   "unknown": [
+    "responsibilbty"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "responsibility"
+   ],
+   "corr": "responsibility",
+   "tied": [
+    "responsibility"
+   ],
+   "ed1": 1305,
+   "check": true
+  },
+  {
+   "w": "stying",
+   "in": false,
+   "unknown": [
+    "stying"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "saying",
+    "shying",
+    "skying",
+    "spying",
+    "staying",
+    "sting",
+    "string",
+    "styling",
+    "tying"
+   ],
+   "corr": "saying",
+   "tied": [
+    "saying"
+   ],
+   "ed1": 585,
+   "check": true
+  },
+  {
+   "w": "somebbdy",
+   "in": false,
+   "unknown": [
+    "somebbdy"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "somebody"
+   ],
+   "corr": "somebody",
+   "tied": [
+    "somebody"
+   ],
+   "ed1": 763,
+   "check": true
+  },
+  {
+   "w": "bheautiful",
+   "in": false,
+   "unknown": [
+    "bheautiful"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "beautiful"
+   ],
+   "corr": "beautiful",
+   "tied": [
+    "beautiful"
+   ],
+   "ed1": 945,
+   "check": true
+  },
+  {
+   "w": "fairl",
+   "in": false,
+   "unknown": [
+    "fairl"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "fail",
+    "fair",
+    "fairly",
+    "fairs",
+    "fairy",
+    "farl"
+   ],
+   "corr": "fair",
+   "tied": [
+    "fair"
+   ],
+   "ed1": 495,
+   "check": true
+  },
+  {
+   "w": "drawsng",
+   "in": false,
+   "unknown": [
+    "drawsng"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "drawing"
+   ],
+   "corr": "drawing",
+   "tied": [
+    "drawing"
+   ],
+   "ed1": 675,
+   "check": true
+  },
+  {
+   "w": "losng",
+   "in": false,
+   "unknown": [
+    "losng"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "long",
+    "losing"
+   ],
+   "corr": "long",
+   "tied": [
+    "long"
+   ],
+   "ed1": 495,
+   "check": true
+  },
+  {
+   "w": "zogether",
+   "in": false,
+   "unknown": [
+    "zogether"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "together"
+   ],
+   "corr": "together",
+   "tied": [
+    "together"
+   ],
+   "ed1": 765,
+   "check": true
+  },
+  {
+   "w": "npolicy",
+   "in": false,
+   "unknown": [
+    "npolicy"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "policy"
+   ],
+   "corr": "policy",
+   "tied": [
+    "policy"
+   ],
+   "ed1": 675,
+   "check": true
+  },
+  {
+   "w": "dynig",
+   "in": false,
+   "unknown": [
+    "dynig"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "dying"
+   ],
+   "corr": "dying",
+   "tied": [
+    "dying"
+   ],
+   "ed1": 495,
+   "check": true
+  },
+  {
+   "w": "colw",
+   "in": false,
+   "unknown": [
+    "colw"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "col",
+    "cola",
+    "cold",
+    "cole",
+    "colo",
+    "cols",
+    "colt",
+    "coly",
+    "cow",
+    "cowl"
+   ],
+   "corr": "cold",
+   "tied": [
+    "cold"
+   ],
+   "ed1": 405,
+   "check": true
+  },
+  {
+   "w": "strying",
+   "in": false,
+   "unknown": [
+    "strying"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "staying",
+    "straying",
+    "string",
+    "trying"
+   ],
+   "corr": "trying",
+   "tied": [
+    "trying"
+   ],
+   "ed1": 675,
+   "check": true
+  },
+  {
+   "w": "jofned",
+   "in": false,
+   "unknown": [
+    "jofned"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "joined"
+   ],
+   "corr": "joined",
+   "tied": [
+    "joined"
+   ],
+   "ed1": 585,
+   "check": true
+  },
+  {
+   "w": "ecided",
+   "in": false,
+   "unknown": [
+    "ecided"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "decided",
+    "elided"
+   ],
+   "corr": "decided",
+   "tied": [
+    "decided"
+   ],
+   "ed1": 585,
+   "check": true
+  },
+  {
+   "w": "mdeia",
+   "in": false,
+   "unknown": [
+    "mdeia"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "media"
+   ],
+   "corr": "media",
+   "tied": [
+    "media"
+   ],
+   "ed1": 495,
+   "check": true
+  },
+  {
+   "w": "ksis",
+   "in": false,
+   "unknown": [
+    "ksis"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "isis",
+    "kiss",
+    "kris",
+    "psis",
+    "sis",
+    "skis"
+   ],
+   "corr": "kiss",
+   "tied": [
+    "kiss"
+   ],
+   "ed1": 405,
+   "check": true
+  },
+  {
+   "w": "spn",
+   "in": false,
+   "unknown": [
+    "spn"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "jpn",
+    "san",
+    "sen",
+    "sin",
+    "sn",
+    "son",
+    "sp",
+    "spa",
+    "span",
+    "spin",
+    "spun",
+    "spy",
+    "sun"
+   ],
+   "corr": "son",
+   "tied": [
+    "son"
+   ],
+   "ed1": 315,
+   "check": true
+  },
+  {
+   "w": "heatt",
+   "in": false,
+   "unknown": [
+    "heatt"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "heart",
+    "heat",
+    "heath",
+    "heats"
+   ],
+   "corr": "heart",
+   "tied": [
+    "heart"
+   ],
+   "ed1": 493,
+   "check": true
+  },
+  {
+   "w": "bumtt",
+   "in": false,
+   "unknown": [
+    "bumtt"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "butt"
+   ],
+   "corr": "butt",
+   "tied": [
+    "butt"
+   ],
+   "ed1": 493,
+   "check": true
+  },
+  {
+   "w": "niche",
+   "in": true,
+   "unknown": [],
+   "freq": 1000,
+   "known": [
+    "niche"
+   ],
+   "cands": [
+    "niche"
+   ],
+   "corr": "niche",
+   "tied": [
+    "niche"
+   ],
+   "ed1": 495,
+   "check": true
+  },
+  {
+   "w": "proprty",
+   "in": false,
+   "unknown": [
+    "proprty"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "property"
+   ],
+   "corr": "property",
+   "tied": [
+    "property"
+   ],
+   "ed1": 675,
+   "check": true
+  },
+  {
+   "w": "crdying",
+   "in": false,
+   "unknown": [
+    "crdying"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "crying"
+   ],
+   "corr": "crying",
+   "tied": [
+    "crying"
+   ],
+   "ed1": 675,
+   "check": true
+  },
+  {
+   "w": "ensue",
+   "in": true,
+   "unknown": [],
+   "freq": 218,
+   "known": [
+    "ensue"
+   ],
+   "cands": [
+    "ensue"
+   ],
+   "corr": "ensue",
+   "tied": [
+    "ensue"
+   ],
+   "ed1": 495,
+   "check": true
+  },
+  {
+   "w": "prlease",
+   "in": false,
+   "unknown": [
+    "prlease"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "please"
+   ],
+   "corr": "please",
+   "tied": [
+    "please"
+   ],
+   "ed1": 675,
+   "check": true
+  },
+  {
+   "w": "bjeyond",
+   "in": false,
+   "unknown": [
+    "bjeyond"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "beyond"
+   ],
+   "corr": "beyond",
+   "tied": [
+    "beyond"
+   ],
+   "ed1": 675,
+   "check": true
+  },
+  {
+   "w": "gewneral",
+   "in": false,
+   "unknown": [
+    "gewneral"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "general"
+   ],
+   "corr": "general",
+   "tied": [
+    "general"
+   ],
+   "ed1": 765,
+   "check": true
+  },
+  {
+   "w": "inferested",
+   "in": false,
+   "unknown": [
+    "inferested"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "interested"
+   ],
+   "corr": "interested",
+   "tied": [
+    "interested"
+   ],
+   "ed1": 945,
+   "check": true
+  },
+  {
+   "w": "hated",
+   "in": true,
+   "unknown": [],
+   "freq": 60056,
+   "known": [
+    "hated"
+   ],
+   "cands": [
+    "hated"
+   ],
+   "corr": "hated",
+   "tied": [
+    "hated"
+   ],
+   "ed1": 495,
+   "check": true
+  },
+  {
+   "w": "assistant",
+   "in": true,
+   "unknown": [],
+   "freq": 34446,
+   "known": [
+    "assistant"
+   ],
+   "cands": [
+    "assistant"
+   ],
+   "corr": "assistant",
+   "tied": [
+    "assistant"
+   ],
+   "ed1": 853,
+   "check": true
+  },
+  {
+   "w": "exach",
+   "in": false,
+   "unknown": [
+    "exach"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "each",
+    "exact",
+    "exarch"
+   ],
+   "corr": "each",
+   "tied": [
+    "each"
+   ],
+   "ed1": 495,
+   "check": true
+  },
+  {
+   "w": "demoq",
+   "in": false,
+   "unknown": [
+    "demoq"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "demo",
+    "demob",
+    "demon",
+    "demos"
+   ],
+   "corr": "demon",
+   "tied": [
+    "demon"
+   ],
+   "ed1": 495,
+   "check": true
+  },
+  {
+   "w": "despre",
+   "in": false,
+   "unknown": [
+    "despre"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "desire"
+   ],
+   "corr": "desire",
+   "tied": [
+    "desire"
+   ],
+   "ed1": 585,
+   "check": true
+  },
+  {
+   "w": "besixes",
+   "in": false,
+   "unknown": [
+    "besixes"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "besides"
+   ],
+   "corr": "besides",
+   "tied": [
+    "besides"
+   ],
+   "ed1": 675,
+   "check": true
+  },
+  {
+   "w": "seasotn",
+   "in": false,
+   "unknown": [
+    "seasotn"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "season"
+   ],
+   "corr": "season",
+   "tied": [
+    "season"
+   ],
+   "ed1": 675,
+   "check": true
+  },
+  {
+   "w": "seader",
+   "in": false,
+   "unknown": [
+    "seader"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "deader",
+    "header",
+    "leader",
+    "reader",
+    "sealer",
+    "seder",
+    "seeder",
+    "sender",
+    "spader"
+   ],
+   "corr": "leader",
+   "tied": [
+    "leader"
+   ],
+   "ed1": 585,
+   "check": true
+  },
+  {
+   "w": "gade",
+   "in": false,
+   "unknown": [
+    "gade"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "bade",
+    "cade",
+    "fade",
+    "gad",
+    "gads",
+    "gage",
+    "gale",
+    "game",
+    "gape",
+    "gate",
+    "gave",
+    "gaze",
+    "gide",
+    "glade",
+    "grade",
+    "hade",
+    "jade",
+    "lade",
+    "made",
+    "sade",
+    "wade"
+   ],
+   "corr": "made",
+   "tied": [
+    "made"
+   ],
+   "ed1": 405,
+   "check": true
+  },
+  {
+   "w": "devdce",
+   "in": false,
+   "unknown": [
+    "devdce"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "device"
+   ],
+   "corr": "device",
+   "tied": [
+    "device"
+   ],
+   "ed1": 585,
+   "check": true
+  },
+  {
+   "w": "deepyl",
+   "in": false,
+   "unknown": [
+    "deepyl"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "deeply"
+   ],
+   "corr": "deeply",
+   "tied": [
+    "deeply"
+   ],
+   "ed1": 583,
+   "check": true
+  },
+  {
+   "w": "wolrd",
+   "in": false,
+   "unknown": [
+    "wolrd"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "wold",
+    "word",
+    "world"
+   ],
+   "corr": "world",
+   "tied": [
+    "world"
+   ],
+   "ed1": 495,
+   "check": true
+  },
+  {
+   "w": "curios",
+   "in": true,
+   "unknown": [],
+   "freq": 91,
+   "known": [
+    "curios"
+   ],
+   "cands": [
+    "curios"
+   ],
+   "corr": "curios",
+   "tied": [
+    "curios"
+   ],
+   "ed1": 585,
+   "check": true
+  },
+  {
+   "w": "stjip",
+   "in": false,
+   "unknown": [
+    "stjip"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "strip"
+   ],
+   "corr": "strip",
+   "tied": [
+    "strip"
+   ],
+   "ed1": 495,
+   "check": true
+  },
+  {
+   "w": "oughmt",
+   "in": false,
+   "unknown": [
+    "oughmt"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "ought"
+   ],
+   "corr": "ought",
+   "tied": [
+    "ought"
+   ],
+   "ed1": 585,
+   "check": true
+  },
+  {
+   "w": "serise",
+   "in": false,
+   "unknown": [
+    "serise"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "cerise",
+    "seise",
+    "series",
+    "serine"
+   ],
+   "corr": "series",
+   "tied": [
+    "series"
+   ],
+   "ed1": 585,
+   "check": true
+  },
+  {
+   "w": "ridiculouv",
+   "in": false,
+   "unknown": [
+    "ridiculouv"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "ridiculous"
+   ],
+   "corr": "ridiculous",
+   "tied": [
+    "ridiculous"
+   ],
+   "ed1": 945,
+   "check": true
+  },
+  {
+   "w": "horsek",
+   "in": false,
+   "unknown": [
+    "horsek"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "horse",
+    "horsed",
+    "horses",
+    "horsey"
+   ],
+   "corr": "horse",
+   "tied": [
+    "horse"
+   ],
+   "ed1": 585,
+   "check": true
+  },
+  {
+   "w": "hiden",
+   "in": false,
+   "unknown": [
+    "hiden"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "biden",
+    "hidden",
+    "hide",
+    "hided",
+    "hider",
+    "hides",
+    "hoiden",
+    "widen"
+   ],
+   "corr": "hide",
+   "tied": [
+    "hide"
+   ],
+   "ed1": 495,
+   "check": true
+  },
+  {
+   "w": "drovc",
+   "in": false,
+   "unknown": [
+    "drovc"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "drove"
+   ],
+   "corr": "drove",
+   "tied": [
+    "drove"
+   ],
+   "ed1": 495,
+   "check": true
+  },
+  {
+   "w": "obok",
+   "in": false,
+   "unknown": [
+    "obok"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "book",
+    "oboe"
+   ],
+   "corr": "book",
+   "tied": [
+    "book"
+   ],
+   "ed1": 405,
+   "check": true
+  },
+  {
+   "w": "cflothes",
+   "in": false,
+   "unknown": [
+    "cflothes"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "clothes"
+   ],
+   "corr": "clothes",
+   "tied": [
+    "clothes"
+   ],
+   "ed1": 765,
+   "check": true
+  },
+  {
+   "w": "modwel",
+   "in": false,
+   "unknown": [
+    "modwel"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "model"
+   ],
+   "corr": "model",
+   "tied": [
+    "model"
+   ],
+   "ed1": 585,
+   "check": true
+  },
+  {
+   "w": "palaced",
+   "in": false,
+   "unknown": [
+    "palaced"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "palace",
+    "palaces",
+    "placed"
+   ],
+   "corr": "placed",
+   "tied": [
+    "placed"
+   ],
+   "ed1": 675,
+   "check": true
+  },
+  {
+   "w": "sttraight",
+   "in": false,
+   "unknown": [
+    "sttraight"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "straight"
+   ],
+   "corr": "straight",
+   "tied": [
+    "straight"
+   ],
+   "ed1": 853,
+   "check": true
+  },
+  {
+   "w": "cptured",
+   "in": false,
+   "unknown": [
+    "cptured"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "captured"
+   ],
+   "corr": "captured",
+   "tied": [
+    "captured"
+   ],
+   "ed1": 675,
+   "check": true
+  },
+  {
+   "w": "nhang",
+   "in": false,
+   "unknown": [
+    "nhang"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "bhang",
+    "chang",
+    "hang",
+    "shang"
+   ],
+   "corr": "hang",
+   "tied": [
+    "hang"
+   ],
+   "ed1": 495,
+   "check": true
+  },
+  {
+   "w": "appoijntment",
+   "in": false,
+   "unknown": [
+    "appoijntment"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "appointment"
+   ],
+   "corr": "appointment",
+   "tied": [
+    "appointment"
+   ],
+   "ed1": 1123,
+   "check": true
+  },
+  {
+   "w": "gamew",
+   "in": false,
+   "unknown": [
+    "gamew"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "game",
+    "gamed",
+    "gamer",
+    "games",
+    "gamey",
+    "gamow"
+   ],
+   "corr": "game",
+   "tied": [
+    "game"
+   ],
+   "ed1": 495,
+   "check": true
+  },
+  {
+   "w": "enmrance",
+   "in": false,
+   "unknown": [
+    "enmrance"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "entrance"
+   ],
+   "corr": "entrance",
+   "tied": [
+    "entrance"
+   ],
+   "ed1": 765,
+   "check": true
+  },
+  {
+   "w": "truns",
+   "in": false,
+   "unknown": [
+    "truns"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "runs",
+    "trues",
+    "trugs",
+    "trunk",
+    "trunks",
+    "truss",
+    "tuns",
+    "turns"
+   ],
+   "corr": "turns",
+   "tied": [
+    "turns"
+   ],
+   "ed1": 495,
+   "check": true
+  },
+  {
+   "w": "magiwcal",
+   "in": false,
+   "unknown": [
+    "magiwcal"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "magical"
+   ],
+   "corr": "magical",
+   "tied": [
+    "magical"
+   ],
+   "ed1": 765,
+   "check": true
+  },
+  {
+   "w": "situaiton",
+   "in": false,
+   "unknown": [
+    "situaiton"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "situation"
+   ],
+   "corr": "situation",
+   "tied": [
+    "situation"
+   ],
+   "ed1": 855,
+   "check": true
+  },
+  {
+   "w": "blals",
+   "in": false,
+   "unknown": [
+    "blals"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "baals",
+    "balls",
+    "blabs",
+    "blags",
+    "blahs",
+    "blats"
+   ],
+   "corr": "balls",
+   "tied": [
+    "balls"
+   ],
+   "ed1": 495,
+   "check": true
+  },
+  {
+   "w": "retutn",
+   "in": false,
+   "unknown": [
+    "retutn"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "return"
+   ],
+   "corr": "return",
+   "tied": [
+    "return"
+   ],
+   "ed1": 585,
+   "check": true
+  },
+  {
+   "w": "existenqe",
+   "in": false,
+   "unknown": [
+    "existenqe"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "existence"
+   ],
+   "corr": "existence",
+   "tied": [
+    "existence"
+   ],
+   "ed1": 855,
+   "check": true
+  },
+  {
+   "w": "bezings",
+   "in": false,
+   "unknown": [
+    "bezings"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "beings"
+   ],
+   "corr": "beings",
+   "tied": [
+    "beings"
+   ],
+   "ed1": 675,
+   "check": true
+  },
+  {
+   "w": "whoie",
+   "in": false,
+   "unknown": [
+    "whoie"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "whole",
+    "whore",
+    "whose"
+   ],
+   "corr": "whole",
+   "tied": [
+    "whole"
+   ],
+   "ed1": 495,
+   "check": true
+  },
+  {
+   "w": "chaht",
+   "in": false,
+   "unknown": [
+    "chaht"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "chant",
+    "chapt",
+    "chart",
+    "chat"
+   ],
+   "corr": "chat",
+   "tied": [
+    "chat"
+   ],
+   "ed1": 495,
+   "check": true
+  },
+  {
+   "w": "sperad",
+   "in": false,
+   "unknown": [
+    "sperad"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "spread"
+   ],
+   "corr": "spread",
+   "tied": [
+    "spread"
+   ],
+   "ed1": 585,
+   "check": true
+  },
+  {
+   "w": "lfarned",
+   "in": false,
+   "unknown": [
+    "lfarned"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "learned"
+   ],
+   "corr": "learned",
+   "tied": [
+    "learned"
+   ],
+   "ed1": 675,
+   "check": true
+  },
+  {
+   "w": "xeecutive",
+   "in": false,
+   "unknown": [
+    "xeecutive"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "executive"
+   ],
+   "corr": "executive",
+   "tied": [
+    "executive"
+   ],
+   "ed1": 853,
+   "check": true
+  },
+  {
+   "w": "bravue",
+   "in": false,
+   "unknown": [
+    "bravue"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "braque",
+    "brave"
+   ],
+   "corr": "brave",
+   "tied": [
+    "brave"
+   ],
+   "ed1": 585,
+   "check": true
+  },
+  {
+   "w": "healhty",
+   "in": false,
+   "unknown": [
+    "healhty"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "healthy"
+   ],
+   "corr": "healthy",
+   "tied": [
+    "healthy"
+   ],
+   "ed1": 675,
+   "check": true
+  },
+  {
+   "w": "pipa",
+   "in": false,
+   "unknown": [
+    "pipa"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "nipa",
+    "papa",
+    "pica",
+    "pika",
+    "pima",
+    "pip",
+    "pipe",
+    "pips",
+    "pisa",
+    "pita",
+    "pupa"
+   ],
+   "corr": "pipe",
+   "tied": [
+    "pipe"
+   ],
+   "ed1": 405,
+   "check": true
+  },
+  {
+   "w": "bod",
+   "in": true,
+   "unknown": [],
+   "freq": 559,
+   "known": [
+    "bod"
+   ],
+   "cands": [
+    "bod"
+   ],
+   "corr": "bod",
+   "tied": [
+    "bod"
+   ],
+   "ed1": 315,
+   "check": true
+  },
+  {
+   "w": "cnnected",
+   "in": false,
+   "unknown": [
+    "cnnected"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "connected"
+   ],
+   "corr": "connected",
+   "tied": [
+    "connected"
+   ],
+   "ed1": 763,
+   "check": true
+  },
+  {
+   "w": "surwrise",
+   "in": false,
+   "unknown": [
+    "surwrise"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "surprise"
+   ],
+   "corr": "surprise",
+   "tied": [
+    "surprise"
+   ],
+   "ed1": 765,
+   "check": true
+  },
+  {
+   "w": "giry",
+   "in": false,
+   "unknown": [
+    "giry"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "airy",
+    "gary",
+    "gird",
+    "girl",
+    "girly",
+    "giro",
+    "girt",
+    "gory",
+    "miry",
+    "wiry"
+   ],
+   "corr": "girl",
+   "tied": [
+    "girl"
+   ],
+   "ed1": 405,
+   "check": true
+  },
+  {
+   "w": "gquilty",
+   "in": false,
+   "unknown": [
+    "gquilty"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "guilty"
+   ],
+   "corr": "guilty",
+   "tied": [
+    "guilty"
+   ],
+   "ed1": 675,
+   "check": true
+  },
+  {
+   "w": "lize",
+   "in": false,
+   "unknown": [
+    "lize"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "bize",
+    "laze",
+    "lice",
+    "lie",
+    "life",
+    "like",
+    "lime",
+    "line",
+    "lire",
+    "lite",
+    "live",
+    "liz",
+    "liza",
+    "mize",
+    "size"
+   ],
+   "corr": "like",
+   "tied": [
+    "like"
+   ],
+   "ed1": 405,
+   "check": true
+  },
+  {
+   "w": "carefl",
+   "in": false,
+   "unknown": [
+    "carefl"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "careful"
+   ],
+   "corr": "careful",
+   "tied": [
+    "careful"
+   ],
+   "ed1": 585,
+   "check": true
+  },
+  {
+   "w": "deert",
+   "in": false,
+   "unknown": [
+    "deert"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "deer",
+    "deere",
+    "deers",
+    "desert"
+   ],
+   "corr": "desert",
+   "tied": [
+    "desert"
+   ],
+   "ed1": 493,
+   "check": true
+  },
+  {
+   "w": "figuer",
+   "in": false,
+   "unknown": [
+    "figuer"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "figure",
+    "figurer"
+   ],
+   "corr": "figure",
+   "tied": [
+    "figure"
+   ],
+   "ed1": 585,
+   "check": true
+  },
+  {
+   "w": "bursh",
+   "in": false,
+   "unknown": [
+    "bursh"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "brush",
+    "burch",
+    "burgh",
+    "burs",
+    "bursa",
+    "burse",
+    "burst",
+    "bush"
+   ],
+   "corr": "brush",
+   "tied": [
+    "brush"
+   ],
+   "ed1": 495,
+   "check": true
+  },
+  {
+   "w": "tapf",
+   "in": false,
+   "unknown": [
+    "tapf"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "taif",
+    "tap",
+    "tape",
+    "taps"
+   ],
+   "corr": "tape",
+   "tied": [
+    "tape"
+   ],
+   "ed1": 405,
+   "check": true
+  },
+  {
+   "w": "appera",
+   "in": false,
+   "unknown": [
+    "appera"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "appear"
+   ],
+   "corr": "appear",
+   "tied": [
+    "appear"
+   ],
+   "ed1": 583,
+   "check": true
+  },
+  {
+   "w": "soiety",
+   "in": false,
+   "unknown": [
+    "soiety"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "moiety",
+    "society"
+   ],
+   "corr": "society",
+   "tied": [
+    "society"
+   ],
+   "ed1": 585,
+   "check": true
+  },
+  {
+   "w": "statrted",
+   "in": false,
+   "unknown": [
+    "statrted"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "started"
+   ],
+   "corr": "started",
+   "tied": [
+    "started"
+   ],
+   "ed1": 765,
+   "check": true
+  },
+  {
+   "w": "lyake",
+   "in": false,
+   "unknown": [
+    "lyake"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "lake"
+   ],
+   "corr": "lake",
+   "tied": [
+    "lake"
+   ],
+   "ed1": 495,
+   "check": true
+  },
+  {
+   "w": "heaiy",
+   "in": false,
+   "unknown": [
+    "heaiy"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "heady",
+    "heavy"
+   ],
+   "corr": "heavy",
+   "tied": [
+    "heavy"
+   ],
+   "ed1": 495,
+   "check": true
+  },
+  {
+   "w": "shti",
+   "in": false,
+   "unknown": [
+    "shti"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "sati",
+    "shit",
+    "shtik"
+   ],
+   "corr": "shit",
+   "tied": [
+    "shit"
+   ],
+   "ed1": 405,
+   "check": true
+  },
+  {
+   "w": "rhmarkable",
+   "in": false,
+   "unknown": [
+    "rhmarkable"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "remarkable"
+   ],
+   "corr": "remarkable",
+   "tied": [
+    "remarkable"
+   ],
+   "ed1": 945,
+   "check": true
+  },
+  {
+   "w": "ticekts",
+   "in": false,
+   "unknown": [
+    "ticekts"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "tickets"
+   ],
+   "corr": "tickets",
+   "tied": [
+    "tickets"
+   ],
+   "ed1": 675,
+   "check": true
+  },
+  {
+   "w": "efish",
+   "in": false,
+   "unknown": [
+    "efish"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "elfish",
+    "fish"
+   ],
+   "corr": "fish",
+   "tied": [
+    "fish"
+   ],
+   "ed1": 495,
+   "check": true
+  },
+  {
+   "w": "eitheer",
+   "in": false,
+   "unknown": [
+    "eitheer"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "either"
+   ],
+   "corr": "either",
+   "tied": [
+    "either"
+   ],
+   "ed1": 673,
+   "check": true
+  },
+  {
+   "w": "cloisng",
+   "in": false,
+   "unknown": [
+    "cloisng"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "closing"
+   ],
+   "corr": "closing",
+   "tied": [
+    "closing"
+   ],
+   "ed1": 675,
+   "check": true
+  },
+  {
+   "w": "aomng",
+   "in": false,
+   "unknown": [
+    "aomng"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "among"
+   ],
+   "corr": "among",
+   "tied": [
+    "among"
+   ],
+   "ed1": 495,
+   "check": true
+  },
+  {
+   "w": "bxutter",
+   "in": false,
+   "unknown": [
+    "bxutter"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "butter"
+   ],
+   "corr": "butter",
+   "tied": [
+    "butter"
+   ],
+   "ed1": 673,
+   "check": true
+  },
+  {
+   "w": "vsit",
+   "in": false,
+   "unknown": [
+    "vsit"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "sit",
+    "visit"
+   ],
+   "corr": "sit",
+   "tied": [
+    "sit"
+   ],
+   "ed1": 405,
+   "check": true
+  },
+  {
+   "w": "sqa",
+   "in": false,
+   "unknown": [
+    "sqa"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "sea",
+    "ska",
+    "spa",
+    "sq",
+    "sra",
+    "sta"
+   ],
+   "corr": "sea",
+   "tied": [
+    "sea"
+   ],
+   "ed1": 315,
+   "check": true
+  },
+  {
+   "w": "pals",
+   "in": true,
+   "unknown": [],
+   "freq": 6288,
+   "known": [
+    "pals"
+   ],
+   "cands": [
+    "pals"
+   ],
+   "corr": "pals",
+   "tied": [
+    "pals"
+   ],
+   "ed1": 405,
+   "check": true
+  },
+  {
+   "w": "fsrgent",
+   "in": false,
+   "unknown": [
+    "fsrgent"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "argent",
+    "ferment",
+    "fervent",
+    "forget",
+    "forwent",
+    "fulgent",
+    "margent",
+    "sargent",
+    "turgent",
+    "urgent"
+   ],
+   "corr": "forget",
+   "tied": [
+    "forget"
+   ],
+   "ed1": 675,
+   "check": true
+  },
+  {
+   "w": "hlife",
+   "in": false,
+   "unknown": [
+    "hlife"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "life"
+   ],
+   "corr": "life",
+   "tied": [
+    "life"
+   ],
+   "ed1": 495,
+   "check": true
+  },
+  {
+   "w": "honetsqly",
+   "in": false,
+   "unknown": [
+    "honetsqly"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "honestly"
+   ],
+   "corr": "honestly",
+   "tied": [
+    "honestly"
+   ],
+   "ed1": 855,
+   "check": true
+  },
+  {
+   "w": "ujioned",
+   "in": false,
+   "unknown": [
+    "ujioned"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "joined",
+    "unboned",
+    "unironed"
+   ],
+   "corr": "joined",
+   "tied": [
+    "joined"
+   ],
+   "ed1": 675,
+   "check": true
+  },
+  {
+   "w": "feach",
+   "in": false,
+   "unknown": [
+    "feach"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "beach",
+    "each",
+    "fetch",
+    "leach",
+    "peach",
+    "reach",
+    "teach"
+   ],
+   "corr": "each",
+   "tied": [
+    "each"
+   ],
+   "ed1": 495,
+   "check": true
+  },
+  {
+   "w": "degtere",
+   "in": false,
+   "unknown": [
+    "degtere"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "deere",
+    "defter",
+    "degree",
+    "denture",
+    "deter",
+    "deterge",
+    "deters",
+    "dexter"
+   ],
+   "corr": "degree",
+   "tied": [
+    "degree"
+   ],
+   "ed1": 675,
+   "check": true
+  },
+  {
+   "w": "sot",
+   "in": true,
+   "unknown": [],
+   "freq": 190,
+   "known": [
+    "sot"
+   ],
+   "cands": [
+    "sot"
+   ],
+   "corr": "sot",
+   "tied": [
+    "sot"
+   ],
+   "ed1": 315,
+   "check": true
+  },
+  {
+   "w": "friensqip",
+   "in": false,
+   "unknown": [
+    "friensqip"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "friendship"
+   ],
+   "corr": "friendship",
+   "tied": [
+    "friendship"
+   ],
+   "ed1": 855,
+   "check": true
+  },
+  {
+   "w": "tddl",
+   "in": false,
+   "unknown": [
+    "tddl"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "add",
+    "addle",
+    "adds",
+    "del",
+    "dkl",
+    "edda",
+    "eddo",
+    "eddy",
+    "idol",
+    "idyl",
+    "odd",
+    "oddly",
+    "odds",
+    "odyl",
+    "taal",
+    "tad",
+    "tads",
+    "tael",
+    "tail",
+    "tall",
+    "teal",
+    "ted",
+    "teddy",
+    "teds",
+    "tell",
+    "tidal",
+    "tiddly",
+    "tide",
+    "tidy",
+    "til",
+    "till",
+    "tl",
+    "tod",
+    "todd",
+    "toddle",
+    "toddy",
+    "tody",
+    "toil",
+    "told",
+    "toll",
+    "tool",
+    "toul",
+    "tull"
+   ],
+   "corr": "tell",
+   "tied": [
+    "tell"
+   ],
+   "ed1": 403,
+   "check": true
+  },
+  {
+   "w": "oth",
+   "in": false,
+   "unknown": [
+    "oth"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "both",
+    "coth",
+    "doth",
+    "eth",
+    "goth",
+    "loth",
+    "moth",
+    "nth",
+    "oath",
+    "och",
+    "oh",
+    "ooh",
+    "orth",
+    "roth",
+    "th"
+   ],
+   "corr": "both",
+   "tied": [
+    "both"
+   ],
+   "ed1": 315,
+   "check": true
+  },
+  {
+   "w": "ponit",
+   "in": false,
+   "unknown": [
+    "ponit"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "point",
+    "posit"
+   ],
+   "corr": "point",
+   "tied": [
+    "point"
+   ],
+   "ed1": 495,
+   "check": true
+  },
+  {
+   "w": "ois",
+   "in": false,
+   "unknown": [
+    "ois"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "ais",
+    "bis",
+    "dis",
+    "his",
+    "is",
+    "lis",
+    "lois",
+    "o's",
+    "obis",
+    "odis",
+    "ohs",
+    "oi",
+    "oik",
+    "oiks",
+    "oil",
+    "oils",
+    "oise",
+    "oks",
+    "oms",
+    "ops",
+    "os",
+    "otis",
+    "pis",
+    "sis",
+    "wis",
+    "xis"
+   ],
+   "corr": "is",
+   "tied": [
+    "is"
+   ],
+   "ed1": 315,
+   "check": true
+  },
+  {
+   "w": "enery",
+   "in": false,
+   "unknown": [
+    "enery"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "eery",
+    "emery",
+    "enemy",
+    "energy",
+    "entry",
+    "every",
+    "venery"
+   ],
+   "corr": "every",
+   "tied": [
+    "every"
+   ],
+   "ed1": 495,
+   "check": true
+  },
+  {
+   "w": "approriatd",
+   "in": false,
+   "unknown": [
+    "approriatd"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "appropriate",
+    "appropriated"
+   ],
+   "corr": "appropriate",
+   "tied": [
+    "appropriate"
+   ],
+   "ed1": 943,
+   "check": true
+  },
+  {
+   "w": "qtims",
+   "in": false,
+   "unknown": [
+    "qtims"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "aims",
+    "atoms",
+    "brims",
+    "dims",
+    "hims",
+    "items",
+    "maims",
+    "otis",
+    "quids",
+    "quins",
+    "quips",
+    "quits",
+    "reims",
+    "rims",
+    "shims",
+    "sims",
+    "skims",
+    "slims",
+    "stems",
+    "sties",
+    "stirs",
+    "swims",
+    "tams",
+    "ti's",
+    "tics",
+    "ties",
+    "tim",
+    "tim's",
+    "time",
+    "times",
+    "tins",
+    "tips",
+    "tits",
+    "toms",
+    "trims",
+    "tums",
+    "whims"
+   ],
+   "corr": "time",
+   "tied": [
+    "time"
+   ],
+   "ed1": 495,
+   "check": true
+  },
+  {
+   "w": "wors",
+   "in": false,
+   "unknown": [
+    "wors"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "bors",
+    "kors",
+    "mors",
+    "tors",
+    "wars",
+    "woes",
+    "wogs",
+    "woks",
+    "woos",
+    "wops",
+    "word",
+    "words",
+    "wore",
+    "work",
+    "works",
+    "worm",
+    "worms",
+    "worn",
+    "worse",
+    "worst",
+    "wort",
+    "wows"
+   ],
+   "corr": "work",
+   "tied": [
+    "work"
+   ],
+   "ed1": 405,
+   "check": true
+  },
+  {
+   "w": "illegarl",
+   "in": false,
+   "unknown": [
+    "illegarl"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "illegal"
+   ],
+   "corr": "illegal",
+   "tied": [
+    "illegal"
+   ],
+   "ed1": 763,
+   "check": true
+  },
+  {
+   "w": "aucrse",
+   "in": false,
+   "unknown": [
+    "aucrse"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "accrue",
+    "accuse",
+    "acre",
+    "acres",
+    "aurae",
+    "averse",
+    "burse",
+    "carse",
+    "curse",
+    "lucre",
+    "mucose",
+    "nurse",
+    "purse",
+    "sucrase",
+    "sucre",
+    "sucres",
+    "sucrose"
+   ],
+   "corr": "nurse",
+   "tied": [
+    "nurse"
+   ],
+   "ed1": 585,
+   "check": true
+  },
+  {
+   "w": "rerms",
+   "in": false,
+   "unknown": [
+    "rerms"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "berms",
+    "germs",
+    "perms",
+    "reams",
+    "rearms",
+    "reims",
+    "rems",
+    "terms"
+   ],
+   "corr": "terms",
+   "tied": [
+    "terms"
+   ],
+   "ed1": 495,
+   "check": true
+  },
+  {
+   "w": "trictt",
+   "in": false,
+   "unknown": [
+    "trictt"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "tricot"
+   ],
+   "corr": "tricot",
+   "tied": [
+    "tricot"
+   ],
+   "ed1": 583,
+   "check": true
+  },
+  {
+   "w": "boey",
+   "in": false,
+   "unknown": [
+    "boey"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "bey",
+    "body",
+    "boer",
+    "bogey",
+    "bogy",
+    "boney",
+    "bony",
+    "boxy",
+    "boy",
+    "joey",
+    "obey"
+   ],
+   "corr": "body",
+   "tied": [
+    "body"
+   ],
+   "ed1": 405,
+   "check": true
+  },
+  {
+   "w": "ugmrade",
+   "in": false,
+   "unknown": [
+    "ugmrade"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "aggrade",
+    "comrade",
+    "grade",
+    "unmade",
+    "upgrade"
+   ],
+   "corr": "grade",
+   "tied": [
+    "grade"
+   ],
+   "ed1": 675,
+   "check": true
+  },
+  {
+   "w": "acsed",
+   "in": false,
+   "unknown": [
+    "acsed"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "aced",
+    "ached",
+    "acned",
+    "acred",
+    "acted",
+    "arsed",
+    "cased"
+   ],
+   "corr": "acted",
+   "tied": [
+    "acted"
+   ],
+   "ed1": 495,
+   "check": true
+  },
+  {
+   "w": "pzza",
+   "in": false,
+   "unknown": [
+    "pzza"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "pizza"
+   ],
+   "corr": "pizza",
+   "tied": [
+    "pizza"
+   ],
+   "ed1": 403,
+   "check": true
+  },
+  {
+   "w": "sroved",
+   "in": false,
+   "unknown": [
+    "sroved"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "proved",
+    "roved",
+    "shoved"
+   ],
+   "corr": "proved",
+   "tied": [
+    "proved"
+   ],
+   "ed1": 585,
+   "check": true
+  },
+  {
+   "w": "vote",
+   "in": true,
+   "unknown": [],
+   "freq": 59794,
+   "known": [
+    "vote"
+   ],
+   "cands": [
+    "vote"
+   ],
+   "corr": "vote",
+   "tied": [
+    "vote"
+   ],
+   "ed1": 405,
+   "check": true
+  },
+  {
+   "w": "pilgs",
+   "in": false,
+   "unknown": [
+    "pilgs"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "pigs",
+    "piles",
+    "pills",
+    "pings"
+   ],
+   "corr": "pills",
+   "tied": [
+    "pills"
+   ],
+   "ed1": 495,
+   "check": true
+  },
+  {
+   "w": "jbou",
+   "in": false,
+   "unknown": [
+    "jbou"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "about",
+    "bijou",
+    "blu",
+    "boa",
+    "bob",
+    "bod",
+    "bog",
+    "bol",
+    "bon",
+    "boo",
+    "bop",
+    "boru",
+    "bout",
+    "bow",
+    "box",
+    "boy",
+    "boz",
+    "btu",
+    "chou",
+    "dou",
+    "ebon",
+    "fou",
+    "ibo",
+    "jabot",
+    "jehu",
+    "jesu",
+    "jo",
+    "job",
+    "jobs",
+    "joe",
+    "jog",
+    "jon",
+    "jook",
+    "jor",
+    "jos",
+    "jot",
+    "joy",
+    "juju",
+    "lou",
+    "meou",
+    "oboe",
+    "sou",
+    "thou",
+    "you"
+   ],
+   "corr": "you",
+   "tied": [
+    "you"
+   ],
+   "ed1": 405,
+   "check": true
+  },
+  {
+   "w": "aqpuar",
+   "in": false,
+   "unknown": [
+    "aqpuar"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "appear",
+    "aqua",
+    "aquae",
+    "aquas"
+   ],
+   "corr": "appear",
+   "tied": [
+    "appear"
+   ],
+   "ed1": 585,
+   "check": true
+  },
+  {
+   "w": "normeallj",
+   "in": false,
+   "unknown": [
+    "normeallj"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "normally"
+   ],
+   "corr": "normally",
+   "tied": [
+    "normally"
+   ],
+   "ed1": 853,
+   "check": true
+  },
+  {
+   "w": "shouhledr",
+   "in": false,
+   "unknown": [
+    "shouhledr"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "shoulder"
+   ],
+   "corr": "shoulder",
+   "tied": [
+    "shoulder"
+   ],
+   "ed1": 855,
+   "check": true
+  },
+  {
+   "w": "tbuoght",
+   "in": false,
+   "unknown": [
+    "tbuoght"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "bought",
+    "taught",
+    "thought"
+   ],
+   "corr": "thought",
+   "tied": [
+    "thought"
+   ],
+   "ed1": 675,
+   "check": true
+  },
+  {
+   "w": "uevlry",
+   "in": false,
+   "unknown": [
+    "uevlry"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "devilry",
+    "every",
+    "revelry",
+    "revery"
+   ],
+   "corr": "every",
+   "tied": [
+    "every"
+   ],
+   "ed1": 585,
+   "check": true
+  },
+  {
+   "w": "bodi",
+   "in": false,
+   "unknown": [
+    "bodi"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "bod",
+    "bode",
+    "bods",
+    "body",
+    "jodi",
+    "lodi",
+    "nodi"
+   ],
+   "corr": "body",
+   "tied": [
+    "body"
+   ],
+   "ed1": 405,
+   "check": true
+  },
+  {
+   "w": "egxaminu",
+   "in": false,
+   "unknown": [
+    "egxaminu"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "examine"
+   ],
+   "corr": "examine",
+   "tied": [
+    "examine"
+   ],
+   "ed1": 765,
+   "check": true
+  },
+  {
+   "w": "caridy",
+   "in": false,
+   "unknown": [
+    "caridy"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "acarid",
+    "acarids",
+    "acrid",
+    "acridly",
+    "arid",
+    "aridly",
+    "caddy",
+    "cagily",
+    "caird",
+    "candy",
+    "carbide",
+    "carboy",
+    "card",
+    "cardie",
+    "cardin",
+    "cards",
+    "cared",
+    "carey",
+    "caria",
+    "carib",
+    "caribs",
+    "caries",
+    "carina",
+    "caring",
+    "carly",
+    "carney",
+    "carnify",
+    "carny",
+    "carry",
+    "cary",
+    "cavity",
+    "charily",
+    "charity",
+    "clarify",
+    "clarity",
+    "corody",
+    "curdy",
+    "hardy",
+    "lardy",
+    "parity",
+    "parody",
+    "rarify",
+    "rarity",
+    "scarify",
+    "scarily",
+    "tardy",
+    "warily"
+   ],
+   "corr": "carry",
+   "tied": [
+    "carry"
+   ],
+   "ed1": 585,
+   "check": true
+  },
+  {
+   "w": "faic",
+   "in": false,
+   "unknown": [
+    "faic"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "fail",
+    "fain",
+    "fair",
+    "laic"
+   ],
+   "corr": "fair",
+   "tied": [
+    "fair"
+   ],
+   "ed1": 405,
+   "check": true
+  },
+  {
+   "w": "incdreldibly",
+   "in": false,
+   "unknown": [
+    "incdreldibly"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "incredibly"
+   ],
+   "corr": "incredibly",
+   "tied": [
+    "incredibly"
+   ],
+   "ed1": 1125,
+   "check": true
+  },
+  {
+   "w": "tesmtiing",
+   "in": false,
+   "unknown": [
+    "tesmtiing"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "testing"
+   ],
+   "corr": "testing",
+   "tied": [
+    "testing"
+   ],
+   "ed1": 853,
+   "check": true
+  },
+  {
+   "w": "hsel",
+   "in": false,
+   "unknown": [
+    "hsel"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "heel",
+    "hel"
+   ],
+   "corr": "heel",
+   "tied": [
+    "heel"
+   ],
+   "ed1": 405,
+   "check": true
+  },
+  {
+   "w": "connecseb",
+   "in": false,
+   "unknown": [
+    "connecseb"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "connected",
+    "connecter"
+   ],
+   "corr": "connected",
+   "tied": [
+    "connected"
+   ],
+   "ed1": 853,
+   "check": true
+  },
+  {
+   "w": "hoolk",
+   "in": false,
+   "unknown": [
+    "hoolk"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "hook"
+   ],
+   "corr": "hook",
+   "tied": [
+    "hook"
+   ],
+   "ed1": 493,
+   "check": true
+  },
+  {
+   "w": "birthkhay",
+   "in": false,
+   "unknown": [
+    "birthkhay"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "birthday"
+   ],
+   "corr": "birthday",
+   "tied": [
+    "birthday"
+   ],
+   "ed1": 855,
+   "check": true
+  },
+  {
+   "w": "nudefr",
+   "in": false,
+   "unknown": [
+    "nudefr"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "nuder"
+   ],
+   "corr": "nuder",
+   "tied": [
+    "nuder"
+   ],
+   "ed1": 585,
+   "check": true
+  },
+  {
+   "w": "smoiinog",
+   "in": false,
+   "unknown": [
+    "smoiinog"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "smoking"
+   ],
+   "corr": "smoking",
+   "tied": [
+    "smoking"
+   ],
+   "ed1": 763,
+   "check": true
+  },
+  {
+   "w": "lfav",
+   "in": false,
+   "unknown": [
+    "lfav"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "lav"
+   ],
+   "corr": "lav",
+   "tied": [
+    "lav"
+   ],
+   "ed1": 405,
+   "check": true
+  },
+  {
+   "w": "ymornig",
+   "in": false,
+   "unknown": [
+    "ymornig"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "morning"
+   ],
+   "corr": "morning",
+   "tied": [
+    "morning"
+   ],
+   "ed1": 675,
+   "check": true
+  },
+  {
+   "w": "les",
+   "in": true,
+   "unknown": [],
+   "freq": 4416,
+   "known": [
+    "les"
+   ],
+   "cands": [
+    "les"
+   ],
+   "corr": "les",
+   "tied": [
+    "les"
+   ],
+   "ed1": 315,
+   "check": true
+  },
+  {
+   "w": "otjuta",
+   "in": false,
+   "unknown": [
+    "otjuta"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "outta"
+   ],
+   "corr": "outta",
+   "tied": [
+    "outta"
+   ],
+   "ed1": 585,
+   "check": true
+  },
+  {
+   "w": "wyling",
+   "in": false,
+   "unknown": [
+    "wyling"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "waling",
+    "wiling"
+   ],
+   "corr": "wiling",
+   "tied": [
+    "wiling"
+   ],
+   "ed1": 585,
+   "check": true
+  },
+  {
+   "w": "gtamered",
+   "in": false,
+   "unknown": [
+    "gtamered"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "gathered",
+    "glamored",
+    "stammered",
+    "tampered",
+    "tapered"
+   ],
+   "corr": "gathered",
+   "tied": [
+    "gathered"
+   ],
+   "ed1": 765,
+   "check": true
+  },
+  {
+   "w": "moprtant",
+   "in": false,
+   "unknown": [
+    "moprtant"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "important",
+    "mordant"
+   ],
+   "corr": "important",
+   "tied": [
+    "important"
+   ],
+   "ed1": 765,
+   "check": true
+  },
+  {
+   "w": "cotactedd",
+   "in": false,
+   "unknown": [
+    "cotactedd"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "coacted",
+    "contacted"
+   ],
+   "corr": "contacted",
+   "tied": [
+    "contacted"
+   ],
+   "ed1": 853,
+   "check": true
+  },
+  {
+   "w": "upnc",
+   "in": false,
+   "unknown": [
+    "upnc"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "apoc",
+    "banc",
+    "epic",
+    "inc",
+    "jpn",
+    "pec",
+    "pfc",
+    "pic",
+    "pun",
+    "punch",
+    "pune",
+    "pung",
+    "punic",
+    "punk",
+    "puns",
+    "punt",
+    "puny",
+    "spec",
+    "spic",
+    "sync",
+    "ulna",
+    "una",
+    "uni",
+    "up",
+    "upas",
+    "updo",
+    "upend",
+    "upon",
+    "ups",
+    "uric",
+    "urn",
+    "urns",
+    "zinc"
+   ],
+   "corr": "up",
+   "tied": [
+    "up"
+   ],
+   "ed1": 405,
+   "check": true
+  },
+  {
+   "w": "mmedvcal",
+   "in": false,
+   "unknown": [
+    "mmedvcal"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "medical"
+   ],
+   "corr": "medical",
+   "tied": [
+    "medical"
+   ],
+   "ed1": 763,
+   "check": true
+  },
+  {
+   "w": "foight",
+   "in": false,
+   "unknown": [
+    "foight"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "fight",
+    "flight",
+    "fought",
+    "fright"
+   ],
+   "corr": "fight",
+   "tied": [
+    "fight"
+   ],
+   "ed1": 585,
+   "check": true
+  },
+  {
+   "w": "ugoe",
+   "in": false,
+   "unknown": [
+    "ugoe"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "age",
+    "agee",
+    "ago",
+    "agog",
+    "agon",
+    "agone",
+    "ague",
+    "aloe",
+    "bugle",
+    "doe",
+    "doge",
+    "ego",
+    "egos",
+    "floe",
+    "foe",
+    "froe",
+    "fugue",
+    "ge",
+    "gee",
+    "geo",
+    "gie",
+    "go",
+    "goa",
+    "gob",
+    "god",
+    "goer",
+    "goes",
+    "gog",
+    "gone",
+    "goo",
+    "gore",
+    "got",
+    "gov",
+    "goy",
+    "gte",
+    "hoe",
+    "huge",
+    "hugo",
+    "igor",
+    "joe",
+    "loge",
+    "luge",
+    "lugo",
+    "moe",
+    "noe",
+    "oboe",
+    "oe",
+    "ogee",
+    "ogle",
+    "ogre",
+    "poe",
+    "roe",
+    "rugose",
+    "shoe",
+    "sloe",
+    "toe",
+    "udo",
+    "ugh",
+    "ugli",
+    "ugly",
+    "upon",
+    "urge",
+    "use",
+    "ute",
+    "voe",
+    "woe",
+    "yugo",
+    "zoe"
+   ],
+   "corr": "got",
+   "tied": [
+    "got"
+   ],
+   "ed1": 405,
+   "check": true
+  },
+  {
+   "w": "wide",
+   "in": true,
+   "unknown": [],
+   "freq": 41498,
+   "known": [
+    "wide"
+   ],
+   "cands": [
+    "wide"
+   ],
+   "corr": "wide",
+   "tied": [
+    "wide"
+   ],
+   "ed1": 405,
+   "check": true
+  },
+  {
+   "w": "feeding",
+   "in": true,
+   "unknown": [],
+   "freq": 29137,
+   "known": [
+    "feeding"
+   ],
+   "cands": [
+    "feeding"
+   ],
+   "corr": "feeding",
+   "tied": [
+    "feeding"
+   ],
+   "ed1": 673,
+   "check": true
+  },
+  {
+   "w": "signs",
+   "in": true,
+   "unknown": [],
+   "freq": 45490,
+   "known": [
+    "signs"
+   ],
+   "cands": [
+    "signs"
+   ],
+   "corr": "signs",
+   "tied": [
+    "signs"
+   ],
+   "ed1": 495,
+   "check": true
+  },
+  {
+   "w": "shining",
+   "in": true,
+   "unknown": [],
+   "freq": 21696,
+   "known": [
+    "shining"
+   ],
+   "cands": [
+    "shining"
+   ],
+   "corr": "shining",
+   "tied": [
+    "shining"
+   ],
+   "ed1": 675,
+   "check": true
+  },
+  {
+   "w": "kicking",
+   "in": true,
+   "unknown": [],
+   "freq": 29443,
+   "known": [
+    "kicking"
+   ],
+   "cands": [
+    "kicking"
+   ],
+   "corr": "kicking",
+   "tied": [
+    "kicking"
+   ],
+   "ed1": 675,
+   "check": true
+  },
+  {
+   "w": "toilet",
+   "in": true,
+   "unknown": [],
+   "freq": 31854,
+   "known": [
+    "toilet"
+   ],
+   "cands": [
+    "toilet"
+   ],
+   "corr": "toilet",
+   "tied": [
+    "toilet"
+   ],
+   "ed1": 585,
+   "check": true
+  },
+  {
+   "w": "beauty",
+   "in": true,
+   "unknown": [],
+   "freq": 58786,
+   "known": [
+    "beauty"
+   ],
+   "cands": [
+    "beauty"
+   ],
+   "corr": "beauty",
+   "tied": [
+    "beauty"
+   ],
+   "ed1": 585,
+   "check": true
+  },
+  {
+   "w": "whom",
+   "in": true,
+   "unknown": [],
+   "freq": 72712,
+   "known": [
+    "whom"
+   ],
+   "cands": [
+    "whom"
+   ],
+   "corr": "whom",
+   "tied": [
+    "whom"
+   ],
+   "ed1": 405,
+   "check": true
+  },
+  {
+   "w": "judging",
+   "in": true,
+   "unknown": [],
+   "freq": 20752,
+   "known": [
+    "judging"
+   ],
+   "cands": [
+    "judging"
+   ],
+   "corr": "judging",
+   "tied": [
+    "judging"
+   ],
+   "ed1": 675,
+   "check": true
+  },
+  {
+   "w": "helping",
+   "in": true,
+   "unknown": [],
+   "freq": 123415,
+   "known": [
+    "helping"
+   ],
+   "cands": [
+    "helping"
+   ],
+   "corr": "helping",
+   "tied": [
+    "helping"
+   ],
+   "ed1": 675,
+   "check": true
+  },
+  {
+   "w": "street",
+   "in": true,
+   "unknown": [],
+   "freq": 108682,
+   "known": [
+    "street"
+   ],
+   "cands": [
+    "street"
+   ],
+   "corr": "street",
+   "tied": [
+    "street"
+   ],
+   "ed1": 583,
+   "check": true
+  },
+  {
+   "w": "defend",
+   "in": true,
+   "unknown": [],
+   "freq": 56295,
+   "known": [
+    "defend"
+   ],
+   "cands": [
+    "defend"
+   ],
+   "corr": "defend",
+   "tied": [
+    "defend"
+   ],
+   "ed1": 585,
+   "check": true
+  },
+  {
+   "w": "thick",
+   "in": true,
+   "unknown": [],
+   "freq": 24237,
+   "known": [
+    "thick"
+   ],
+   "cands": [
+    "thick"
+   ],
+   "corr": "thick",
+   "tied": [
+    "thick"
+   ],
+   "ed1": 495,
+   "check": true
+  },
+  {
+   "w": "nothing",
+   "in": true,
+   "unknown": [],
+   "freq": 1287588,
+   "known": [
+    "nothing"
+   ],
+   "cands": [
+    "nothing"
+   ],
+   "corr": "nothing",
+   "tied": [
+    "nothing"
+   ],
+   "ed1": 675,
+   "check": true
+  },
+  {
+   "w": "both",
+   "in": true,
+   "unknown": [],
+   "freq": 701860,
+   "known": [
+    "both"
+   ],
+   "cands": [
+    "both"
+   ],
+   "corr": "both",
+   "tied": [
+    "both"
+   ],
+   "ed1": 405,
+   "check": true
+  },
+  {
+   "w": "cares",
+   "in": true,
+   "unknown": [],
+   "freq": 50442,
+   "known": [
+    "cares"
+   ],
+   "cands": [
+    "cares"
+   ],
+   "corr": "cares",
+   "tied": [
+    "cares"
+   ],
+   "ed1": 495,
+   "check": true
+  },
+  {
+   "w": "confirmed",
+   "in": true,
+   "unknown": [],
+   "freq": 30432,
+   "known": [
+    "confirmed"
+   ],
+   "cands": [
+    "confirmed"
+   ],
+   "corr": "confirmed",
+   "tied": [
+    "confirmed"
+   ],
+   "ed1": 855,
+   "check": true
+  },
+  {
+   "w": "screwed",
+   "in": true,
+   "unknown": [],
+   "freq": 53584,
+   "known": [
+    "screwed"
+   ],
+   "cands": [
+    "screwed"
+   ],
+   "corr": "screwed",
+   "tied": [
+    "screwed"
+   ],
+   "ed1": 675,
+   "check": true
+  },
+  {
+   "w": "wiped",
+   "in": true,
+   "unknown": [],
+   "freq": 24139,
+   "known": [
+    "wiped"
+   ],
+   "cands": [
+    "wiped"
+   ],
+   "corr": "wiped",
+   "tied": [
+    "wiped"
+   ],
+   "ed1": 495,
+   "check": true
+  },
+  {
+   "w": "hung",
+   "in": true,
+   "unknown": [],
+   "freq": 47692,
+   "known": [
+    "hung"
+   ],
+   "cands": [
+    "hung"
+   ],
+   "corr": "hung",
+   "tied": [
+    "hung"
+   ],
+   "ed1": 405,
+   "check": true
+  },
+  {
+   "w": "noble",
+   "in": true,
+   "unknown": [],
+   "freq": 35780,
+   "known": [
+    "noble"
+   ],
+   "cands": [
+    "noble"
+   ],
+   "corr": "noble",
+   "tied": [
+    "noble"
+   ],
+   "ed1": 495,
+   "check": true
+  },
+  {
+   "w": "wearing",
+   "in": true,
+   "unknown": [],
+   "freq": 180113,
+   "known": [
+    "wearing"
+   ],
+   "cands": [
+    "wearing"
+   ],
+   "corr": "wearing",
+   "tied": [
+    "wearing"
+   ],
+   "ed1": 675,
+   "check": true
+  },
+  {
+   "w": "firm",
+   "in": true,
+   "unknown": [],
+   "freq": 37598,
+   "known": [
+    "firm"
+   ],
+   "cands": [
+    "firm"
+   ],
+   "corr": "firm",
+   "tied": [
+    "firm"
+   ],
+   "ed1": 405,
+   "check": true
+  },
+  {
+   "w": "sometimes",
+   "in": true,
+   "unknown": [],
+   "freq": 303603,
+   "known": [
+    "sometimes"
+   ],
+   "cands": [
+    "sometimes"
+   ],
+   "corr": "sometimes",
+   "tied": [
+    "sometimes"
+   ],
+   "ed1": 855,
+   "check": true
+  },
+  {
+   "w": "vast",
+   "in": true,
+   "unknown": [],
+   "freq": 21811,
+   "known": [
+    "vast"
+   ],
+   "cands": [
+    "vast"
+   ],
+   "corr": "vast",
+   "tied": [
+    "vast"
+   ],
+   "ed1": 405,
+   "check": true
+  },
+  {
+   "w": "sexual",
+   "in": true,
+   "unknown": [],
+   "freq": 62277,
+   "known": [
+    "sexual"
+   ],
+   "cands": [
+    "sexual"
+   ],
+   "corr": "sexual",
+   "tied": [
+    "sexual"
+   ],
+   "ed1": 585,
+   "check": true
+  },
+  {
+   "w": "failure",
+   "in": true,
+   "unknown": [],
+   "freq": 22910,
+   "known": [
+    "failure"
+   ],
+   "cands": [
+    "failure"
+   ],
+   "corr": "failure",
+   "tied": [
+    "failure"
+   ],
+   "ed1": 675,
+   "check": true
+  },
+  {
+   "w": "massive",
+   "in": true,
+   "unknown": [],
+   "freq": 39913,
+   "known": [
+    "massive"
+   ],
+   "cands": [
+    "massive"
+   ],
+   "corr": "massive",
+   "tied": [
+    "massive"
+   ],
+   "ed1": 673,
+   "check": true
+  },
+  {
+   "w": "currently",
+   "in": true,
+   "unknown": [],
+   "freq": 30015,
+   "known": [
+    "currently"
+   ],
+   "cands": [
+    "currently"
+   ],
+   "corr": "currently",
+   "tied": [
+    "currently"
+   ],
+   "ed1": 853,
+   "check": true
+  },
+  {
+   "w": "moment",
+   "in": true,
+   "unknown": [],
+   "freq": 219100,
+   "known": [
+    "moment"
+   ],
+   "cands": [
+    "moment"
+   ],
+   "corr": "moment",
+   "tied": [
+    "moment"
+   ],
+   "ed1": 585,
+   "check": true
+  },
+  {
+   "w": "beutiful",
+   "in": false,
+   "unknown": [
+    "beutiful"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "beautiful"
+   ],
+   "corr": "beautiful",
+   "tied": [
+    "beautiful"
+   ],
+   "ed1": 765,
+   "check": true
+  },
+  {
+   "w": "definately",
+   "in": false,
+   "unknown": [
+    "definately"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "definitely"
+   ],
+   "corr": "definitely",
+   "tied": [
+    "definitely"
+   ],
+   "ed1": 945,
+   "check": true
+  },
+  {
+   "w": "recieve",
+   "in": false,
+   "unknown": [
+    "recieve"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "receive",
+    "relieve"
+   ],
+   "corr": "receive",
+   "tied": [
+    "receive"
+   ],
+   "ed1": 675,
+   "check": true
+  },
+  {
+   "w": "streetwear",
+   "in": false,
+   "unknown": [
+    "streetwear"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "streetcar"
+   ],
+   "corr": "streetcar",
+   "tied": [
+    "streetcar"
+   ],
+   "ed1": 943,
+   "check": true
+  },
+  {
+   "w": "malefashionadvice",
+   "in": false,
+   "unknown": [
+    "malefashionadvice"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": null,
+   "corr": null,
+   "tied": [],
+   "ed1": 1575,
+   "check": true
+  },
+  {
+   "w": "ootd",
+   "in": false,
+   "unknown": [
+    "ootd"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "ootid"
+   ],
+   "corr": "ootid",
+   "tied": [
+    "ootid"
+   ],
+   "ed1": 403,
+   "check": true
+  },
+  {
+   "w": "uniqlo",
+   "in": false,
+   "unknown": [
+    "uniqlo"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "unique"
+   ],
+   "corr": "unique",
+   "tied": [
+    "unique"
+   ],
+   "ed1": 585,
+   "check": true
+  },
+  {
+   "w": "selvedge",
+   "in": true,
+   "unknown": [],
+   "freq": 50,
+   "known": [
+    "selvedge"
+   ],
+   "cands": [
+    "selvedge"
+   ],
+   "corr": "selvedge",
+   "tied": [
+    "selvedge"
+   ],
+   "ed1": 765,
+   "check": true
+  },
+  {
+   "w": "jacket",
+   "in": true,
+   "unknown": [],
+   "freq": 23465,
+   "known": [
+    "jacket"
+   ],
+   "cands": [
+    "jacket"
+   ],
+   "corr": "jacket",
+   "tied": [
+    "jacket"
+   ],
+   "ed1": 585,
+   "check": true
+  },
+  {
+   "w": "loafer",
+   "in": true,
+   "unknown": [],
+   "freq": 367,
+   "known": [
+    "loafer"
+   ],
+   "cands": [
+    "loafer"
+   ],
+   "corr": "loafer",
+   "tied": [
+    "loafer"
+   ],
+   "ed1": 585,
+   "check": true
+  },
+  {
+   "w": "oxfrod",
+   "in": false,
+   "unknown": [
+    "oxfrod"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "oxford"
+   ],
+   "corr": "oxford",
+   "tied": [
+    "oxford"
+   ],
+   "ed1": 585,
+   "check": true
+  },
+  {
+   "w": "chinoes",
+   "in": false,
+   "unknown": [
+    "chinoes"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "chigoes",
+    "chines",
+    "chino's",
+    "chinos"
+   ],
+   "corr": "chinos",
+   "tied": [
+    "chinos"
+   ],
+   "ed1": 675,
+   "check": true
+  },
+  {
+   "w": "123",
+   "in": false,
+   "unknown": [],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "123"
+   ],
+   "corr": "123",
+   "tied": [
+    "123"
+   ],
+   "ed1": 1,
+   "check": false
+  },
+  {
+   "w": "1e5",
+   "in": false,
+   "unknown": [],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "1e5"
+   ],
+   "corr": "1e5",
+   "tied": [
+    "1e5"
+   ],
+   "ed1": 1,
+   "check": false
+  },
+  {
+   "w": "nan",
+   "in": true,
+   "unknown": [],
+   "freq": 50,
+   "known": [
+    "nan"
+   ],
+   "cands": [
+    "nan"
+   ],
+   "corr": "nan",
+   "tied": [
+    "nan"
+   ],
+   "ed1": 315,
+   "check": true
+  },
+  {
+   "w": "inf",
+   "in": true,
+   "unknown": [],
+   "freq": 86,
+   "known": [
+    "inf"
+   ],
+   "cands": [
+    "inf"
+   ],
+   "corr": "inf",
+   "tied": [
+    "inf"
+   ],
+   "ed1": 315,
+   "check": true
+  },
+  {
+   "w": "Infinity",
+   "in": true,
+   "unknown": [],
+   "freq": 2290,
+   "known": [
+    "infinity"
+   ],
+   "cands": [
+    "Infinity"
+   ],
+   "corr": "Infinity",
+   "tied": [
+    "Infinity"
+   ],
+   "ed1": 765,
+   "check": true
+  },
+  {
+   "w": "a",
+   "in": true,
+   "unknown": [],
+   "freq": 48779620,
+   "known": [
+    "a"
+   ],
+   "cands": [
+    "a"
+   ],
+   "corr": "a",
+   "tied": [
+    "a"
+   ],
+   "ed1": 135,
+   "check": true
+  },
+  {
+   "w": "!",
+   "in": false,
+   "unknown": [],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "!"
+   ],
+   "corr": "!",
+   "tied": [
+    "!"
+   ],
+   "ed1": 1,
+   "check": false
+  },
+  {
+   "w": "x'y",
+   "in": false,
+   "unknown": [
+    "x'y"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "x's"
+   ],
+   "corr": "x's",
+   "tied": [
+    "x's"
+   ],
+   "ed1": 315,
+   "check": true
+  },
+  {
+   "w": "isn't",
+   "in": true,
+   "unknown": [],
+   "freq": 1156020,
+   "known": [
+    "isn't"
+   ],
+   "cands": [
+    "isn't"
+   ],
+   "corr": "isn't",
+   "tied": [
+    "isn't"
+   ],
+   "ed1": 495,
+   "check": true
+  },
+  {
+   "w": "café",
+   "in": true,
+   "unknown": [],
+   "freq": 50,
+   "known": [
+    "café"
+   ],
+   "cands": [
+    "café"
+   ],
+   "corr": "café",
+   "tied": [
+    "café"
+   ],
+   "ed1": 405,
+   "check": true
+  },
+  {
+   "w": "café",
+   "in": false,
+   "unknown": [
+    "café"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "caber",
+    "cade",
+    "cadet",
+    "caen",
+    "caff",
+    "caffs",
+    "café",
+    "cafés",
+    "cage",
+    "caged",
+    "cager",
+    "cages",
+    "cagey",
+    "cake",
+    "caked",
+    "cakes",
+    "cakey",
+    "caleb",
+    "came",
+    "camel",
+    "cameo",
+    "cane",
+    "canea",
+    "caned",
+    "caner",
+    "canes",
+    "cape",
+    "caped",
+    "capek",
+    "caper",
+    "capes",
+    "capet",
+    "care",
+    "cared",
+    "carer",
+    "cares",
+    "caret",
+    "carew",
+    "carey",
+    "case",
+    "cased",
+    "cases",
+    "casey",
+    "cate",
+    "cater",
+    "cave",
+    "caved",
+    "caver",
+    "caves",
+    "cawed",
+    "cayes",
+    "chafe",
+    "chafed",
+    "chafer",
+    "chafes",
+    "safe",
+    "safer",
+    "safes",
+    "wafer"
+   ],
+   "corr": "café",
+   "tied": [
+    "café"
+   ],
+   "ed1": 497,
+   "check": true
+  },
+  {
+   "w": "Zzzzzzzzzzzzzzzzzzzzzz",
+   "in": false,
+   "unknown": [
+    "zzzzzzzzzzzzzzzzzzzzzz"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": null,
+   "corr": null,
+   "tied": [],
+   "ed1": 1983,
+   "check": true
+  },
+  {
+   "w": "q",
+   "in": true,
+   "unknown": [],
+   "freq": 50,
+   "known": [
+    "q"
+   ],
+   "cands": [
+    "q"
+   ],
+   "corr": "q",
+   "tied": [
+    "q"
+   ],
+   "ed1": 135,
+   "check": true
+  },
+  {
+   "w": "qq",
+   "in": true,
+   "unknown": [],
+   "freq": 50,
+   "known": [
+    "qq"
+   ],
+   "cands": [
+    "qq"
+   ],
+   "corr": "qq",
+   "tied": [
+    "qq"
+   ],
+   "ed1": 223,
+   "check": true
+  },
+  {
+   "w": "qzx",
+   "in": false,
+   "unknown": [
+    "qzx"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "ax",
+    "azo",
+    "bax",
+    "box",
+    "cox",
+    "dix",
+    "dux",
+    "ex",
+    "ez",
+    "fax",
+    "fix",
+    "fox",
+    "hex",
+    "hz",
+    "kex",
+    "lax",
+    "lox",
+    "lux",
+    "lx",
+    "lyx",
+    "max",
+    "mex",
+    "mix",
+    "nix",
+    "nyx",
+    "ox",
+    "oz",
+    "pax",
+    "pix",
+    "pox",
+    "pyx",
+    "q",
+    "qi",
+    "qom",
+    "qq",
+    "qua",
+    "que",
+    "qum",
+    "rex",
+    "rx",
+    "sax",
+    "sex",
+    "six",
+    "sox",
+    "tax",
+    "tex",
+    "tux",
+    "uzi",
+    "vex",
+    "wax",
+    "x",
+    "z",
+    "zn",
+    "zr",
+    "zs",
+    "zzz"
+   ],
+   "corr": "six",
+   "tied": [
+    "six"
+   ],
+   "ed1": 315,
+   "check": true
+  },
+  {
+   "w": "teh",
+   "in": false,
+   "unknown": [
+    "teh"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "eh",
+    "eth",
+    "neh",
+    "te",
+    "tea",
+    "ted",
+    "tee",
+    "ten",
+    "tet",
+    "teth",
+    "tex",
+    "th",
+    "the"
+   ],
+   "corr": "the",
+   "tied": [
+    "the"
+   ],
+   "ed1": 315,
+   "check": true
+  },
+  {
+   "w": "adn",
+   "in": false,
+   "unknown": [
+    "adn"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "ad",
+    "ada",
+    "adan",
+    "add",
+    "aden",
+    "adm",
+    "ado",
+    "ads",
+    "adz",
+    "ain",
+    "an",
+    "and",
+    "ann",
+    "awn",
+    "dan"
+   ],
+   "corr": "and",
+   "tied": [
+    "and"
+   ],
+   "ed1": 315,
+   "check": true
+  },
+  {
+   "w": "thier",
+   "in": false,
+   "unknown": [
+    "thier"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "shier",
+    "their",
+    "thief",
+    "thieu",
+    "tier",
+    "trier"
+   ],
+   "corr": "their",
+   "tied": [
+    "their"
+   ],
+   "ed1": 495,
+   "check": true
+  },
+  {
+   "w": "wich",
+   "in": false,
+   "unknown": [
+    "wich"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "mich",
+    "rich",
+    "which",
+    "wick",
+    "winch",
+    "wish",
+    "witch",
+    "with"
+   ],
+   "corr": "with",
+   "tied": [
+    "with"
+   ],
+   "ed1": 405,
+   "check": true
+  },
+  {
+   "w": "ths",
+   "in": false,
+   "unknown": [
+    "ths"
+   ],
+   "freq": 0,
+   "known": [],
+   "cands": [
+    "hts",
+    "ohs",
+    "t's",
+    "th",
+    "th's",
+    "the",
+    "this",
+    "tho",
+    "thu",
+    "thus",
+    "thy",
+    "ts"
+   ],
+   "corr": "the",
+   "tied": [
+    "the"
+   ],
+   "ed1": 315,
+   "check": true
+  }
+ ],
+ "freq_samples": [
+  [
+   "macedon's",
+   50
+  ],
+  [
+   "dakota's",
+   50
+  ],
+  [
+   "parliamentary",
+   1236
+  ],
+  [
+   "immoral",
+   2797
+  ],
+  [
+   "scrutator",
+   50
+  ],
+  [
+   "baluchis",
+   50
+  ],
+  [
+   "oka's",
+   50
+  ],
+  [
+   "adjuncts",
+   50
+  ],
+  [
+   "phyllotaxes",
+   50
+  ],
+  [
+   "approver",
+   50
+  ],
+  [
+   "gang's",
+   2418
+  ],
+  [
+   "sumgait's",
+   50
+  ],
+  [
+   "troubleshooters",
+   50
+  ],
+  [
+   "topdressings",
+   50
+  ],
+  [
+   "bootees",
+   50
+  ],
+  [
+   "urquhart",
+   50
+  ],
+  [
+   "bookstore's",
+   50
+  ],
+  [
+   "steeling",
+   80
+  ],
+  [
+   "nutmegs",
+   50
+  ],
+  [
+   "neutrons",
+   524
+  ],
+  [
+   "shakers",
+   407
+  ],
+  [
+   "backup's",
+   364
+  ],
+  [
+   "blowsiest",
+   50
+  ],
+  [
+   "abate",
+   276
+  ],
+  [
+   "analog's",
+   50
+  ],
+  [
+   "synchs",
+   50
+  ],
+  [
+   "gabfest's",
+   50
+  ],
+  [
+   "vigilantist",
+   50
+  ],
+  [
+   "cooperate",
+   11101
+  ],
+  [
+   "overdetailed",
+   50
+  ],
+  [
+   "initiative",
+   3642
+  ],
+  [
+   "sofabed",
+   50
+  ],
+  [
+   "toothpastes",
+   50
+  ],
+  [
+   "golfer",
+   696
+  ],
+  [
+   "hitcher's",
+   50
+  ],
+  [
+   "kibble",
+   200
+  ],
+  [
+   "bookplate's",
+   50
+  ],
+  [
+   "buzzers",
+   312
+  ],
+  [
+   "zinovievsk",
+   50
+  ],
+  [
+   "jewelweed",
+   50
+  ],
+  [
+   "materialization",
+   126
+  ],
+  [
+   "middies",
+   50
+  ],
+  [
+   "preservatives",
+   210
+  ],
+  [
+   "sarangi",
+   50
+  ],
+  [
+   "autobiographies",
+   50
+  ],
+  [
+   "reproduced",
+   579
+  ],
+  [
+   "pompons",
+   50
+  ],
+  [
+   "tarantino's",
+   50
+  ],
+  [
+   "mailbags",
+   50
+  ],
+  [
+   "foregathers",
+   50
+  ],
+  [
+   "flogging's",
+   50
+  ],
+  [
+   "federalist",
+   50
+  ],
+  [
+   "incommensurate",
+   50
+  ],
+  [
+   "akmolinsk",
+   50
+  ],
+  [
+   "planometer",
+   50
+  ],
+  [
+   "sunstroke's",
+   50
+  ],
+  [
+   "arno",
+   50
+  ],
+  [
+   "rubbernecked",
+   50
+  ],
+  [
+   "adumbrates",
+   50
+  ],
+  [
+   "incombustibility",
+   50
+  ],
+  [
+   "puller",
+   126
+  ],
+  [
+   "alliterate",
+   50
+  ],
+  [
+   "varro",
+   50
+  ],
+  [
+   "biennials",
+   50
+  ],
+  [
+   "watermelons",
+   357
+  ],
+  [
+   "wingless",
+   122
+  ],
+  [
+   "pickup",
+   8184
+  ],
+  [
+   "predictably",
+   275
+  ],
+  [
+   "drug's",
+   412
+  ],
+  [
+   "cecum",
+   54
+  ],
+  [
+   "reconsolidate",
+   50
+  ],
+  [
+   "graveclothes",
+   50
+  ],
+  [
+   "upping",
+   1049
+  ],
+  [
+   "awaking",
+   71
+  ],
+  [
+   "gestating",
+   113
+  ],
+  [
+   "chigger",
+   57
+  ],
+  [
+   "hurtfulness's",
+   50
+  ],
+  [
+   "aerification",
+   50
+  ],
+  [
+   "foal",
+   501
+  ],
+  [
+   "workmen",
+   1153
+  ],
+  [
+   "people",
+   2093102
+  ],
+  [
+   "outsmarts",
+   94
+  ],
+  [
+   "theatre",
+   10169
+  ],
+  [
+   "apollos",
+   50
+  ],
+  [
+   "etta",
+   55
+  ],
+  [
+   "deforms",
+   85
+  ],
+  [
+   "choiseul",
+   50
+  ],
+  [
+   "mercado's",
+   50
+  ],
+  [
+   "classicizes",
+   50
+  ],
+  [
+   "swimwear",
+   168
+  ],
+  [
+   "cannery's",
+   50
+  ],
+  [
+   "chardonnay",
+   512
+  ],
+  [
+   "consecutively",
+   155
+  ],
+  [
+   "reincorporates",
+   50
+  ],
+  [
+   "artist's",
+   2231
+  ],
+  [
+   "fewness's",
+   50
+  ],
+  [
+   "petite's",
+   50
+  ],
+  [
+   "pebbled",
+   50
+  ],
+  [
+   "femaleness's",
+   50
+  ],
+  [
+   "mantelshelves",
+   50
+  ],
+  [
+   "very",
+   2857442
+  ],
+  [
+   "menial",
+   927
+  ],
+  [
+   "blandisher",
+   50
+  ],
+  [
+   "bogeys",
+   590
+  ],
+  [
+   "porters",
+   1059
+  ],
+  [
+   "temperance",
+   733
+  ],
+  [
+   "pintles",
+   50
+  ],
+  [
+   "raymundo",
+   50
+  ],
+  [
+   "gegenschein",
+   50
+  ],
+  [
+   "reaps",
+   205
+  ],
+  [
+   "unreasonable",
+   3324
+  ],
+  [
+   "reinforces",
+   445
+  ],
+  [
+   "specters",
+   99
+  ],
+  [
+   "nepali",
+   50
+  ],
+  [
+   "sociobiologically",
+   50
+  ],
+  [
+   "underplaying",
+   50
+  ],
+  [
+   "maliciously",
+   415
+  ],
+  [
+   "tungus",
+   50
+  ],
+  [
+   "irretentive",
+   50
+  ],
+  [
+   "serins",
+   50
+  ],
+  [
+   "compassionate",
+   2893
+  ],
+  [
+   "spencerian",
+   50
+  ],
+  [
+   "immovability's",
+   50
+  ],
+  [
+   "shave",
+   16670
+  ],
+  [
+   "nameplates",
+   50
+  ],
+  [
+   "roughening",
+   50
+  ],
+  [
+   "mafficking",
+   50
+  ],
+  [
+   "cobwebby",
+   53
+  ],
+  [
+   "dematerializing",
+   50
+  ],
+  [
+   "equivocatory",
+   50
+  ],
+  [
+   "coexecutor",
+   50
+  ],
+  [
+   "indifference",
+   1685
+  ],
+  [
+   "pivoted",
+   56
+  ],
+  [
+   "jibe",
+   227
+  ],
+  [
+   "repels",
+   539
+  ],
+  [
+   "smegmas",
+   50
+  ],
+  [
+   "unsay",
+   92
+  ],
+  [
+   "victim",
+   71833
+  ],
+  [
+   "immurements",
+   50
+  ],
+  [
+   "inciter",
+   50
+  ],
+  [
+   "centavo's",
+   50
+  ],
+  [
+   "trafficator",
+   50
+  ],
+  [
+   "unreels",
+   50
+  ],
+  [
+   "tientsin",
+   50
+  ],
+  [
+   "bathmats",
+   50
+  ],
+  [
+   "schemed",
+   369
+  ],
+  [
+   "lutetium's",
+   50
+  ],
+  [
+   "realizes",
+   7038
+  ],
+  [
+   "supercilious",
+   145
+  ],
+  [
+   "clamp",
+   2711
+  ],
+  [
+   "tamil's",
+   50
+  ],
+  [
+   "billfold's",
+   50
+  ],
+  [
+   "haws",
+   50
+  ],
+  [
+   "arteriosclerosis's",
+   50
+  ],
+  [
+   "flowage",
+   50
+  ],
+  [
+   "certitude's",
+   50
+  ],
+  [
+   "chinooks",
+   50
+  ],
+  [
+   "pendent",
+   102
+  ],
+  [
+   "peddle",
+   1427
+  ],
+  [
+   "nitrate",
+   1393
+  ],
+  [
+   "marination",
+   50
+  ],
+  [
+   "chilblain",
+   50
+  ],
+  [
+   "incineration",
+   288
+  ],
+  [
+   "faisalabad",
+   50
+  ],
+  [
+   "walkers",
+   2941
+  ],
+  [
+   "teide",
+   50
+  ],
+  [
+   "decanters",
+   50
+  ],
+  [
+   "mohacs",
+   50
+  ],
+  [
+   "nettling",
+   50
+  ],
+  [
+   "inscrutability's",
+   50
+  ],
+  [
+   "spongin",
+   50
+  ],
+  [
+   "seamanlike",
+   50
+  ],
+  [
+   "backstabbing",
+   1351
+  ],
+  [
+   "subsequent",
+   2862
+  ],
+  [
+   "romanesque's",
+   50
+  ],
+  [
+   "bafflers",
+   50
+  ],
+  [
+   "prickle's",
+   50
+  ],
+  [
+   "apprentice's",
+   66
+  ],
+  [
+   "facility",
+   19138
+  ],
+  [
+   "compendiousness",
+   50
+  ],
+  [
+   "khoikhoi's",
+   50
+  ],
+  [
+   "encircle",
+   517
+  ],
+  [
+   "hygienically",
+   89
+  ],
+  [
+   "stereographic",
+   50
+  ],
+  [
+   "propellers",
+   459
+  ],
+  [
+   "weevilly",
+   50
+  ],
+  [
+   "disses",
+   102
+  ],
+  [
+   "jeweled",
+   358
+  ],
+  [
+   "shockability",
+   50
+  ],
+  [
+   "bromism",
+   50
+  ],
+  [
+   "smokiest",
+   50
+  ],
+  [
+   "caesareans",
+   50
+  ],
+  [
+   "fabric",
+   8783
+  ],
+  [
+   "midway's",
+   50
+  ],
+  [
+   "reprint",
+   206
+  ],
+  [
+   "chippendale",
+   50
+  ],
+  [
+   "revisionists",
+   50
+  ],
+  [
+   "viewpoints",
+   202
+  ],
+  [
+   "concocter",
+   50
+  ],
+  [
+   "sexlessnesses",
+   50
+  ],
+  [
+   "sintering",
+   50
+  ],
+  [
+   "pantomimist's",
+   50
+  ],
+  [
+   "interchangeable",
+   250
+  ],
+  [
+   "jevons",
+   50
+  ],
+  [
+   "bundesbank's",
+   50
+  ],
+  [
+   "potency",
+   546
+  ],
+  [
+   "geek's",
+   122
+  ],
+  [
+   "astute",
+   1257
+  ],
+  [
+   "stellarator",
+   50
+  ],
+  [
+   "streetlight",
+   346
+  ],
+  [
+   "speck's",
+   50
+  ],
+  [
+   "laxness",
+   50
+  ],
+  [
+   "diatomaceous",
+   131
+  ],
+  [
+   "singes",
+   50
+  ],
+  [
+   "hopewell's",
+   50
+  ],
+  [
+   "sita",
+   73
+  ],
+  [
+   "supercharger",
+   116
+  ],
+  [
+   "mafia",
+   3378
+  ],
+  [
+   "hagride",
+   50
+  ],
+  [
+   "headman",
+   374
+  ],
+  [
+   "recirculation",
+   50
+  ],
+  [
+   "suitableness's",
+   50
+  ],
+  [
+   "tapster",
+   50
+  ],
+  [
+   "clicker's",
+   50
+  ],
+  [
+   "pennons",
+   50
+  ],
+  [
+   "contentedness's",
+   50
+  ],
+  [
+   "cargoes",
+   186
+  ],
+  [
+   "filament",
+   341
+  ],
+  [
+   "boated",
+   50
+  ],
+  [
+   "unreproved",
+   50
+  ],
+  [
+   "ovotestis",
+   50
+  ],
+  [
+   "lakefronts",
+   50
+  ],
+  [
+   "hardstand's",
+   50
+  ],
+  [
+   "pediatrician's",
+   173
+  ],
+  [
+   "epigraphs",
+   50
+  ],
+  [
+   "evenness",
+   50
+  ],
+  [
+   "extracurricular",
+   1634
+  ],
+  [
+   "cyclopes's",
+   50
+  ],
+  [
+   "haunch",
+   134
+  ],
+  [
+   "corset",
+   809
+  ],
+  [
+   "aligarh",
+   50
+  ],
+  [
+   "kovrov",
+   50
+  ],
+  [
+   "infinite's",
+   50
+  ],
+  [
+   "stoutly",
+   50
+  ],
+  [
+   "fivers",
+   50
+  ],
+  [
+   "croquet",
+   783
+  ],
+  [
+   "bogus",
+   3776
+  ],
+  [
+   "typesetters",
+   50
+  ],
+  [
+   "kaolin",
+   50
+  ],
+  [
+   "pakistani's",
+   50
+  ],
+  [
+   "lipstick's",
+   169
+  ],
+  [
+   "reexamination",
+   50
+  ],
+  [
+   "grouper's",
+   50
+  ],
+  [
+   "dulles",
+   213
+  ],
+  [
+   "denoted",
+   75
+  ],
+  [
+   "terai",
+   50
+  ],
+  [
+   "pvc's",
+   50
+  ],
+  [
+   "shorthand",
+   811
+  ],
+  [
+   "curvatures",
+   50
+  ],
+  [
+   "log",
+   16133
+  ],
+  [
+   "dumbwaiter's",
+   50
+  ],
+  [
+   "daydreamer",
+   50
+  ],
+  [
+   "showery",
+   50
+  ],
+  [
+   "reinterpret",
+   57
+  ],
+  [
+   "marlyn",
+   50
+  ],
+  [
+   "mind",
+   508581
+  ],
+  [
+   "effs",
+   50
+  ],
+  [
+   "girlhood's",
+   50
+  ],
+  [
+   "fluoridates",
+   50
+  ],
+  [
+   "complexly",
+   50
+  ],
+  [
+   "hostler",
+   50
+  ],
+  [
+   "sturdier",
+   147
+  ],
+  [
+   "naturalized",
+   295
+  ],
+  [
+   "scripted",
+   575
+  ],
+  [
+   "invariant",
+   50
+  ],
+  [
+   "fliest",
+   50
+  ],
+  [
+   "swagger's",
+   58
+  ],
+  [
+   "pantywaist",
+   50
+  ],
+  [
+   "cannonfodder",
+   50
+  ],
+  [
+   "needlepoint",
+   335
+  ],
+  [
+   "pathway",
+   1474
+  ],
+  [
+   "pedestal's",
+   50
+  ],
+  [
+   "paganini",
+   50
+  ],
+  [
+   "genius",
+   24386
+  ],
+  [
+   "exorcizing",
+   50
+  ],
+  [
+   "mythologer",
+   50
+  ],
+  [
+   "hockshops",
+   50
+  ],
+  [
+   "dot",
+   6416
+  ],
+  [
+   "dahabeah",
+   50
+  ],
+  [
+   "urges",
+   2058
+  ],
+  [
+   "damocles",
+   60
+  ],
+  [
+   "putrescence",
+   50
+  ],
+  [
+   "hemolyses",
+   50
+  ],
+  [
+   "territorial",
+   2435
+  ],
+  [
+   "resat",
+   50
+  ],
+  [
+   "incorruptibility",
+   50
+  ],
+  [
+   "pyongyang's",
+   50
+  ],
+  [
+   "headquarters's",
+   50
+  ],
+  [
+   "parochially",
+   50
+  ],
+  [
+   "paradoxes",
+   271
+  ],
+  [
+   "call",
+   1724756
+  ],
+  [
+   "broadsword's",
+   50
+  ],
+  [
+   "limousin",
+   50
+  ],
+  [
+   "lavash",
+   50
+  ],
+  [
+   "windowlight",
+   50
+  ],
+  [
+   "bikini's",
+   50
+  ],
+  [
+   "basinal",
+   50
+  ],
+  [
+   "chelmsford's",
+   50
+  ],
+  [
+   "anorectic",
+   50
+  ],
+  [
+   "breeders",
+   427
+  ],
+  [
+   "seed's",
+   79
+  ],
+  [
+   "horridnesses",
+   50
+  ],
+  [
+   "glottochronologies",
+   50
+  ],
+  [
+   "hogs",
+   1603
+  ],
+  [
+   "errhine",
+   50
+  ],
+  [
+   "cholecystectomy",
+   50
+  ],
+  [
+   "cachinnates",
+   50
+  ],
+  [
+   "companionway",
+   50
+  ],
+  [
+   "mews",
+   179
+  ],
+  [
+   "vacationist's",
+   50
+  ],
+  [
+   "arnulfo's",
+   50
+  ],
+  [
+   "node",
+   1168
+  ],
+  [
+   "lamb",
+   10215
+  ],
+  [
+   "deceased",
+   9397
+  ],
+  [
+   "roiled",
+   50
+  ],
+  [
+   "reclined",
+   99
+  ],
+  [
+   "ultimate",
+   25485
+  ],
+  [
+   "chrysalid",
+   50
+  ],
+  [
+   "preterm",
+   82
+  ],
+  [
+   "ramequin",
+   50
+  ],
+  [
+   "communistically",
+   50
+  ],
+  [
+   "scabiouses",
+   50
+  ],
+  [
+   "doubtless",
+   1030
+  ],
+  [
+   "recommit",
+   137
+  ],
+  [
+   "stan",
+   1591
+  ],
+  [
+   "deadliness",
+   50
+  ],
+  [
+   "moneybag",
+   50
+  ],
+  [
+   "strangeness's",
+   50
+  ],
+  [
+   "triads",
+   801
+  ],
+  [
+   "anted",
+   59
+  ],
+  [
+   "flashers",
+   59
+  ],
+  [
+   "slavophile",
+   50
+  ],
+  [
+   "gremlin's",
+   50
+  ],
+  [
+   "anxieties",
+   660
+  ],
+  [
+   "crawl",
+   17389
+  ],
+  [
+   "misdeem",
+   50
+  ],
+  [
+   "mullein",
+   50
+  ],
+  [
+   "dogmatism's",
+   50
+  ],
+  [
+   "abreacts",
+   50
+  ],
+  [
+   "grassplot",
+   50
+  ],
+  [
+   "barrings",
+   50
+  ],
+  [
+   "desires",
+   9690
+  ],
+  [
+   "fragonard",
+   50
+  ],
+  [
+   "cantilevering",
+   50
+  ],
+  [
+   "liaisons",
+   341
+  ],
+  [
+   "merchants",
+   3275
+  ],
+  [
+   "parallelism's",
+   50
+  ],
+  [
+   "nationalism",
+   335
+  ],
+  [
+   "bower's",
+   50
+  ],
+  [
+   "hokan",
+   50
+  ],
+  [
+   "indites",
+   50
+  ],
+  [
+   "muskegs",
+   50
+  ],
+  [
+   "painterly",
+   59
+  ],
+  [
+   "crushers",
+   114
+  ],
+  [
+   "carbonados",
+   50
+  ],
+  [
+   "arvo",
+   50
+  ],
+  [
+   "hardstands",
+   50
+  ],
+  [
+   "helianthuses",
+   50
+  ],
+  [
+   "surmise",
+   930
+  ],
+  [
+   "aureus",
+   50
+  ],
+  [
+   "yeltsin",
+   50
+  ],
+  [
+   "dickenses",
+   50
+  ],
+  [
+   "chin's",
+   147
+  ],
+  [
+   "profit's",
+   104
+  ],
+  [
+   "rory",
+   1384
+  ],
+  [
+   "story",
+   249986
+  ],
+  [
+   "mrs",
+   50
+  ],
+  [
+   "unriddle",
+   50
+  ],
+  [
+   "meats",
+   1028
+  ],
+  [
+   "triumvirs",
+   50
+  ],
+  [
+   "peatiest",
+   50
+  ],
+  [
+   "vincennes",
+   103
+  ],
+  [
+   "behmenist",
+   50
+  ],
+  [
+   "qom",
+   50
+  ],
+  [
+   "kohls",
+   50
+  ],
+  [
+   "lichees",
+   50
+  ],
+  [
+   "zubeneschamali",
+   50
+  ],
+  [
+   "upthrusting",
+   50
+  ],
+  [
+   "emerging",
+   3219
+  ],
+  [
+   "caner's",
+   50
+  ],
+  [
+   "translators",
+   425
+  ],
+  [
+   "muumuu",
+   61
+  ],
+  [
+   "waybills",
+   50
+  ],
+  [
+   "rectangle's",
+   50
+  ],
+  [
+   "chatoyance",
+   50
+  ],
+  [
+   "interconnection's",
+   50
+  ],
+  [
+   "stretch's",
+   50
+  ],
+  [
+   "producing",
+   8497
+  ],
+  [
+   "recreations",
+   94
+  ],
+  [
+   "wright's",
+   50
+  ]
+ ],
+ "distance1": [
+  {
+   "w": "mesisng",
+   "cands": [
+    "messing"
+   ]
+  },
+  {
+   "w": "caguht",
+   "cands": [
+    "caught"
+   ]
+  },
+  {
+   "w": "coulf",
+   "cands": [
+    "could"
+   ]
+  },
+  {
+   "w": "watej",
+   "cands": [
+    "water"
+   ]
+  },
+  {
+   "w": "rdirection",
+   "cands": [
+    "direction",
+    "redirection"
+   ]
+  },
+  {
+   "w": "dyne",
+   "cands": [
+    "dyne"
+   ]
+  },
+  {
+   "w": "communicktion",
+   "cands": [
+    "communication"
+   ]
+  },
+  {
+   "w": "porves",
+   "cands": [
+    "corves",
+    "pores",
+    "proves"
+   ]
+  },
+  {
+   "w": "arther",
+   "cands": [
+    "aether",
+    "anther",
+    "archer",
+    "arthur",
+    "artier",
+    "farther",
+    "rather"
+   ]
+  },
+  {
+   "w": "grls",
+   "cands": [
+    "gals",
+    "gels",
+    "girls",
+    "gris",
+    "gros",
+    "grus"
+   ]
+  },
+  {
+   "w": "beolw",
+   "cands": [
+    "below"
+   ]
+  },
+  {
+   "w": "ollowed",
+   "cands": [
+    "allowed",
+    "followed",
+    "hollowed"
+   ]
+  },
+  {
+   "w": "alway",
+   "cands": [
+    "allay",
+    "always",
+    "amway",
+    "away",
+    "elway",
+    "galway"
+   ]
+  },
+  {
+   "w": "gtota",
+   "cands": [
+    "gotta"
+   ]
+  },
+  {
+   "w": "mall",
+   "cands": [
+    "mall"
+   ]
+  },
+  {
+   "w": "chasigng",
+   "cands": [
+    "chasing"
+   ]
+  },
+  {
+   "w": "genetii",
+   "cands": [
+    "genetic"
+   ]
+  },
+  {
+   "w": "nuks",
+   "cands": [
+    "auks",
+    "nu's",
+    "nubs",
+    "nuke",
+    "nukes",
+    "nuns",
+    "nus",
+    "nuts",
+    "yuks"
+   ]
+  },
+  {
+   "w": "lps",
+   "cands": [
+    "alps",
+    "l's",
+    "laps",
+    "les",
+    "lips",
+    "lis",
+    "lops",
+    "ls",
+    "ops",
+    "ps",
+    "ups"
+   ]
+  },
+  {
+   "w": "renmote",
+   "cands": [
+    "remote"
+   ]
+  },
+  {
+   "w": "statemqent",
+   "cands": [
+    "statement"
+   ]
+  },
+  {
+   "w": "ialking",
+   "cands": [
+    "balking",
+    "calking",
+    "talking",
+    "walking"
+   ]
+  },
+  {
+   "w": "lwoved",
+   "cands": [
+    "loved"
+   ]
+  },
+  {
+   "w": "bothbr",
+   "cands": [
+    "bother"
+   ]
+  },
+  {
+   "w": "sthrage",
+   "cands": [
+    "storage"
+   ]
+  },
+  {
+   "w": "completley",
+   "cands": [
+    "completely"
+   ]
+  },
+  {
+   "w": "thaan",
+   "cands": [
+    "than",
+    "thana"
+   ]
+  },
+  {
+   "w": "mail",
+   "cands": [
+    "mail"
+   ]
+  },
+  {
+   "w": "plvstic",
+   "cands": [
+    "plastic"
+   ]
+  },
+  {
+   "w": "weaponf",
+   "cands": [
+    "weapon",
+    "weapons"
+   ]
+  },
+  {
+   "w": "roof",
+   "cands": [
+    "roof"
+   ]
+  },
+  {
+   "w": "concuentrate",
+   "cands": [
+    "concentrate"
+   ]
+  },
+  {
+   "w": "miserbale",
+   "cands": [
+    "miserable"
+   ]
+  },
+  {
+   "w": "tzngue",
+   "cands": [
+    "tongue"
+   ]
+  },
+  {
+   "w": "shu",
+   "cands": [
+    "sh",
+    "she",
+    "shh",
+    "shul",
+    "shun",
+    "shut",
+    "shy",
+    "sou",
+    "stu",
+    "thu"
+   ]
+  },
+  {
+   "w": "squeezv",
+   "cands": [
+    "squeeze"
+   ]
+  },
+  {
+   "w": "olf",
+   "cands": [
+    "elf",
+    "golf",
+    "oaf",
+    "of",
+    "off",
+    "ola",
+    "olaf",
+    "old",
+    "olé",
+    "oof",
+    "rolf",
+    "wolf"
+   ]
+  },
+  {
+   "w": "sice",
+   "cands": [
+    "bice",
+    "dice",
+    "ice",
+    "lice",
+    "mice",
+    "nice",
+    "pice",
+    "rice",
+    "sic",
+    "sick",
+    "sics",
+    "side",
+    "sike",
+    "since",
+    "sine",
+    "sire",
+    "site",
+    "size",
+    "slice",
+    "spice",
+    "syce",
+    "vice"
+   ]
+  },
+  {
+   "w": "oplposite",
+   "cands": [
+    "opposite"
+   ]
+  },
+  {
+   "w": "lavying",
+   "cands": [
+    "laving",
+    "laying",
+    "lazying",
+    "levying"
+   ]
+  },
+  {
+   "w": "wronsg",
+   "cands": [
+    "wrong",
+    "wrongs"
+   ]
+  },
+  {
+   "w": "runi",
+   "cands": [
+    "rani",
+    "reni",
+    "ruin",
+    "run",
+    "rune",
+    "rung",
+    "runic",
+    "runs",
+    "runt",
+    "uni",
+    "zuni"
+   ]
+  },
+  {
+   "w": "circcle",
+   "cands": [
+    "circle"
+   ]
+  },
+  {
+   "w": "gqoes",
+   "cands": [
+    "goes"
+   ]
+  },
+  {
+   "w": "ouoter",
+   "cands": [
+    "ouster",
+    "outer",
+    "quoter"
+   ]
+  },
+  {
+   "w": "smlls",
+   "cands": [
+    "sells",
+    "sills",
+    "smalls",
+    "smells"
+   ]
+  },
+  {
+   "w": "dragge",
+   "cands": [
+    "dragged",
+    "dragger",
+    "draggle",
+    "draggy"
+   ]
+  },
+  {
+   "w": "mlarket",
+   "cands": [
+    "market"
+   ]
+  },
+  {
+   "w": "scial",
+   "cands": [
+    "social"
+   ]
+  },
+  {
+   "w": "fins",
+   "cands": [
+    "fins"
+   ]
+  },
+  {
+   "w": "check",
+   "cands": [
+    "check"
+   ]
+  },
+  {
+   "w": "posisbly",
+   "cands": [
+    "possibly"
+   ]
+  },
+  {
+   "w": "monvies",
+   "cands": [
+    "monies",
+    "movies"
+   ]
+  },
+  {
+   "w": "silightly",
+   "cands": [
+    "slightly"
+   ]
+  },
+  {
+   "w": "corl",
+   "cands": [
+    "carl",
+    "ceorl",
+    "coal",
+    "coil",
+    "col",
+    "cool",
+    "cor",
+    "cora",
+    "coral",
+    "cord",
+    "core",
+    "corf",
+    "cork",
+    "corm",
+    "corn",
+    "corp",
+    "cory",
+    "cowl",
+    "curl"
+   ]
+  },
+  {
+   "w": "thin",
+   "cands": [
+    "thin"
+   ]
+  },
+  {
+   "w": "sangel",
+   "cands": [
+    "angel",
+    "sanger"
+   ]
+  },
+  {
+   "w": "cnanot",
+   "cands": [
+    "cannot"
+   ]
+  },
+  {
+   "w": "comv",
+   "cands": [
+    "com",
+    "coma",
+    "comb",
+    "come",
+    "como",
+    "comr"
+   ]
+  },
+  {
+   "w": "career",
+   "cands": [
+    "career"
+   ]
+  }
+ ],
+ "skip_words": [
+  "reddit",
+  "malefashionadvice",
+  "femalefashionadvice",
+  "streetwear",
+  "uniqlo",
+  "ootd",
+  "h&m",
+  "fitpic",
+  "selvedge",
+  "workwear",
+  "athleisure",
+  "menswear",
+  "lookbook"
+ ],
+ "skip_freq": [
+  [
+   "reddit",
+   1
+  ],
+  [
+   "malefashionadvice",
+   1
+  ],
+  [
+   "femalefashionadvice",
+   1
+  ],
+  [
+   "streetwear",
+   1
+  ],
+  [
+   "uniqlo",
+   1
+  ],
+  [
+   "ootd",
+   1
+  ],
+  [
+   "h&m",
+   1
+  ],
+  [
+   "fitpic",
+   1
+  ],
+  [
+   "selvedge",
+   51
+  ],
+  [
+   "workwear",
+   1
+  ],
+  [
+   "athleisure",
+   1
+  ],
+  [
+   "menswear",
+   207
+  ],
+  [
+   "lookbook",
+   1
+  ]
+ ],
+ "skip_total": 1646569337,
+ "skip_unique": 160583
+}

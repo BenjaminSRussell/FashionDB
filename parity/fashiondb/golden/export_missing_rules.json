@@ -1,0 +1,25 @@
+{
+ "name": "export_missing_rules",
+ "setup": {},
+ "write": {},
+ "http": null,
+ "env": {
+  "FASHIONDB_EXTRACTOR": "stub"
+ },
+ "steps": [
+  {
+   "rust": [
+    "export",
+    "--rules",
+    "nope.json",
+    "--out",
+    "rules.parquet"
+   ],
+   "exit": 1,
+   "stdout": ""
+  }
+ ],
+ "files": {},
+ "listing": [],
+ "requests": null
+}

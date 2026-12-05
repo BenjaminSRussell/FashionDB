@@ -1,0 +1,203 @@
+{
+  "$defs": {
+    "ModelCitation": {
+      "properties": {
+        "source_post_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Source Post Id"
+        },
+        "source_url": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Source Url"
+        },
+        "source_comment_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Source Comment Id"
+        },
+        "snippet": {
+          "description": "A short, representative quote from the source text (max 240 chars)",
+          "title": "Snippet",
+          "type": "string"
+        },
+        "upvotes": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Upvotes"
+        }
+      },
+      "required": [
+        "snippet"
+      ],
+      "title": "ModelCitation",
+      "type": "object"
+    },
+    "ModelRule": {
+      "properties": {
+        "text": {
+          "title": "Text",
+          "type": "string"
+        },
+        "rule_type": {
+          "enum": [
+            "absolute",
+            "guideline",
+            "trend",
+            "contrarian"
+          ],
+          "title": "Rule Type",
+          "type": "string"
+        },
+        "categories": {
+          "items": {
+            "enum": [
+              "fit",
+              "color",
+              "formality",
+              "fabric",
+              "footwear",
+              "accessories",
+              "season",
+              "pattern",
+              "proportion",
+              "grooming",
+              "occasion",
+              "general"
+            ],
+            "type": "string"
+          },
+          "minItems": 1,
+          "title": "Categories",
+          "type": "array"
+        },
+        "context_tags": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Context Tags",
+          "type": "array"
+        },
+        "examples": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Examples",
+          "type": "array"
+        },
+        "exceptions": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Exceptions",
+          "type": "array"
+        },
+        "rationale": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Rationale"
+        },
+        "confidence": {
+          "maximum": 1.0,
+          "minimum": 0.0,
+          "title": "Confidence",
+          "type": "number"
+        },
+        "citations": {
+          "items": {
+            "$ref": "#/$defs/ModelCitation"
+          },
+          "title": "Citations",
+          "type": "array"
+        },
+        "safety": {
+          "anyOf": [
+            {
+              "enum": [
+                "low",
+                "medium",
+                "high"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Safety"
+        }
+      },
+      "required": [
+        "text",
+        "rule_type",
+        "categories",
+        "confidence"
+      ],
+      "title": "ModelRule",
+      "type": "object"
+    }
+  },
+  "properties": {
+    "domain_topic": {
+      "default": "menswear",
+      "enum": [
+        "menswear",
+        "general_style",
+        "streetwear",
+        "classic_menswear",
+        "workwear",
+        "formalwear",
+        "athleisure",
+        "other"
+      ],
+      "title": "Domain Topic",
+      "type": "string"
+    },
+    "rules": {
+      "items": {
+        "$ref": "#/$defs/ModelRule"
+      },
+      "title": "Rules",
+      "type": "array"
+    }
+  },
+  "title": "ModelRuleDigest",
+  "type": "object"
+}

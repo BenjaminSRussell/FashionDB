@@ -1,0 +1,95 @@
+{
+ "name": "similar_no_embeddings",
+ "setup": {},
+ "write": {},
+ "http": null,
+ "env": {
+  "FASHIONDB_EXTRACTOR": "stub"
+ },
+ "steps": [
+  {
+   "rust": [
+    "similar",
+    "anything"
+   ],
+   "exit": 0,
+   "stdout": ""
+  }
+ ],
+ "files": {
+  "data/fashiondb.db": {
+   "kind": "sqlite",
+   "schema": {
+    "embeddings": "CREATE TABLE embeddings ( id INTEGER PRIMARY KEY, owner_type TEXT NOT NULL, owner_id TEXT NOT NULL, model TEXT NOT NULL, dim INTEGER NOT NULL, vector BLOB NOT NULL, UNIQUE(owner_type, owner_id, model) )",
+    "posts": "CREATE TABLE posts ( id INTEGER PRIMARY KEY, source_id INTEGER REFERENCES sources(id), external_id TEXT, url TEXT, title TEXT, raw_json TEXT, UNIQUE(source_id, external_id) )",
+    "rules": "CREATE TABLE rules ( id INTEGER PRIMARY KEY, source_id INTEGER REFERENCES sources(id), rule_key TEXT NOT NULL, claim TEXT NOT NULL, category TEXT, formality TEXT, confidence REAL, polarity TEXT, strength TEXT, embedding_ref TEXT, context_json TEXT, source_url TEXT, UNIQUE(source_id, rule_key) )",
+    "scrape_runs": "CREATE TABLE scrape_runs ( id INTEGER PRIMARY KEY, source_id INTEGER REFERENCES sources(id), started_at TEXT NOT NULL DEFAULT (datetime('now')), finished_at TEXT, notes TEXT )",
+    "sources": "CREATE TABLE sources ( id INTEGER PRIMARY KEY, slug TEXT NOT NULL UNIQUE, kind TEXT NOT NULL DEFAULT 'json', path TEXT )"
+   },
+   "rows": {
+    "embeddings": {
+     "columns": [
+      "id",
+      "owner_type",
+      "owner_id",
+      "model",
+      "dim",
+      "vector"
+     ],
+     "rows": []
+    },
+    "posts": {
+     "columns": [
+      "id",
+      "source_id",
+      "external_id",
+      "url",
+      "title",
+      "raw_json"
+     ],
+     "rows": []
+    },
+    "rules": {
+     "columns": [
+      "id",
+      "source_id",
+      "rule_key",
+      "claim",
+      "category",
+      "formality",
+      "confidence",
+      "polarity",
+      "strength",
+      "embedding_ref",
+      "context_json",
+      "source_url"
+     ],
+     "rows": []
+    },
+    "scrape_runs": {
+     "columns": [
+      "id",
+      "source_id",
+      "started_at",
+      "finished_at",
+      "notes"
+     ],
+     "rows": []
+    },
+    "sources": {
+     "columns": [
+      "id",
+      "slug",
+      "kind",
+      "path"
+     ],
+     "rows": []
+    }
+   }
+  }
+ },
+ "listing": [
+  "data/fashiondb.db"
+ ],
+ "requests": null
+}

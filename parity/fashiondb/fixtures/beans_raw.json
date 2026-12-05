@@ -1,0 +1,10 @@
+{"rules": [
+ {"rule_text": "Always pair a navy blazer with charcoal grey trousers for formal interviews", "rule_type": "color", "quality_score": 8, "word_count": 12, "sources": [{"url": "https://a.example/x", "domain": "a.example"}]},
+ {"rule_text": "Never wear white socks with a business suit.", "rule_type": "formality", "quality_score": 9, "word_count": 9, "sources": [{"url": "https://b.example/y", "domain": "b.example"}]},
+ {"rule_text": "Check out our newsletter to learn more about style", "rule_type": "general", "quality_score": 8},
+ {"rule_text": "Wear it", "rule_type": "general", "quality_score": 9},
+ {"rule_text": "You should avoid low quality ideas about shoes always", "rule_type": "general", "quality_score": 3},
+ {"rule_text": "Visit the home page to search for shirts you should buy today", "rule_type": "general", "quality_score": 9},
+ {"rule_text": "Remember to consider matching your belt and your shoes together for a polished outfit", "quality_score": 7.5},
+ {"quality_score": 8}
+], "statistics": {"total_rules": 8}}

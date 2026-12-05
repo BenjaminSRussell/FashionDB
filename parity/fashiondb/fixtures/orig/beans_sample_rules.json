@@ -1,0 +1,22 @@
+{
+  "rules": [
+    {
+      "rule_text": "Always ensure jacket sleeves show a half inch of shirt cuff when tailored.",
+      "rule_type": "fit",
+      "quality_score": 8,
+      "word_count": 13,
+      "domain": "example.com",
+      "source_url": "https://example.com/a",
+      "sources": [{"url": "https://example.com/a", "domain": "example.com"}]
+    },
+    {
+      "rule_text": "Never wear white socks with a business suit in formal settings.",
+      "rule_type": "formality",
+      "quality_score": 9,
+      "word_count": 11,
+      "domain": "example.com",
+      "source_url": "https://example.com/b",
+      "sources": [{"url": "https://example.com/b", "domain": "example.com"}]
+    }
+  ]
+}

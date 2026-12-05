@@ -1,0 +1,34 @@
+{
+ "name": "scrape_connection_refused",
+ "setup": {},
+ "write": {
+  "urls.txt": "http://127.0.0.1:9/x\nnot-a-url\n"
+ },
+ "http": null,
+ "env": {
+  "FASHIONDB_EXTRACTOR": "stub"
+ },
+ "steps": [
+  {
+   "rust": [
+    "beans",
+    "scrape",
+    "urls.txt",
+    "data/raw.json"
+   ],
+   "exit": 0,
+   "stdout": "Scraped 2 URLs: 0 success, 2 fail\nExtracted 0 rules\n"
+  }
+ ],
+ "files": {
+  "data/raw.json": {
+   "kind": "text",
+   "text": "{\n  \"rules\": [],\n  \"stats\": {\n    \"success\": 0,\n    \"fail\": 2,\n    \"total_rules\": 0\n  }\n}"
+  }
+ },
+ "listing": [
+  "data/raw.json",
+  "urls.txt"
+ ],
+ "requests": null
+}

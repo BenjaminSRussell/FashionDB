@@ -1,0 +1,54 @@
+[
+ {
+  "kind": "Listing",
+  "data": {
+   "after": null,
+   "before": null,
+   "children": [
+    {
+     "kind": "t3",
+     "data": {
+      "id": "s1",
+      "name": "t3_s1",
+      "title": "Streetwear basics",
+      "score": 40,
+      "permalink": "/r/x/comments/s1/slug/",
+      "link_flair_text": null,
+      "selftext": "",
+      "author": "someone",
+      "ups": 40
+     }
+    }
+   ]
+  }
+ },
+ {
+  "kind": "Listing",
+  "data": {
+   "after": null,
+   "before": null,
+   "children": [
+    {
+     "kind": "t1",
+     "data": {
+      "id": "s1c1",
+      "body": "only comment for s1",
+      "score": 25,
+      "author": "a",
+      "replies": ""
+     }
+    },
+    {
+     "kind": "t1",
+     "data": {
+      "id": "s1c2",
+      "body": "nine",
+      "score": 9,
+      "author": "a",
+      "replies": ""
+     }
+    }
+   ]
+  }
+ }
+]

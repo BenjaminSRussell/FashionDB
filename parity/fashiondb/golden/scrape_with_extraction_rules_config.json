@@ -1,0 +1,38 @@
+{
+ "name": "scrape_with_extraction_rules_config",
+ "setup": {},
+ "write": {
+  "urls.txt": "{BASE}/\n",
+  "config/extraction_rules.json": "{\"sites\": {}}"
+ },
+ "http": "web_isolated",
+ "env": {
+  "FASHIONDB_EXTRACTOR": "stub"
+ },
+ "steps": [
+  {
+   "rust": [
+    "beans",
+    "scrape",
+    "urls.txt",
+    "data/raw.json"
+   ],
+   "exit": 0,
+   "stdout": "Scraped 1 URLs: 1 success, 0 fail\nExtracted 1 rules\n"
+  }
+ ],
+ "files": {
+  "data/raw.json": {
+   "kind": "text",
+   "text": "{\n  \"rules\": [\n    {\n      \"rule_text\": \"You should always match your belt with your shoes for a clean look overall.\",\n      \"rule_type\": \"general\",\n      \"quality_score\": 8,\n      \"word_count\": 14,\n      \"sources\": [\n        {\n          \"url\": \"http://<HOST>/\",\n          \"domain\": \"<HOST>\"\n        }\n      ]\n    }\n  ],\n  \"stats\": {\n    \"success\": 1,\n    \"fail\": 0,\n    \"total_rules\": 1\n  }\n}"
+  }
+ },
+ "listing": [
+  "config/extraction_rules.json",
+  "data/raw.json",
+  "urls.txt"
+ ],
+ "requests": [
+  "GET / ua=Mozilla/5.0 auth= body="
+ ]
+}

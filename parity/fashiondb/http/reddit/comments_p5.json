@@ -1,0 +1,54 @@
+[
+ {
+  "kind": "Listing",
+  "data": {
+   "after": null,
+   "before": null,
+   "children": [
+    {
+     "kind": "t3",
+     "data": {
+      "id": "p5",
+      "name": "t3_p5",
+      "title": "Exactly fifteen",
+      "score": 15,
+      "permalink": "/r/x/comments/p5/slug/",
+      "link_flair_text": null,
+      "selftext": "",
+      "author": "someone",
+      "ups": 15
+     }
+    }
+   ]
+  }
+ },
+ {
+  "kind": "Listing",
+  "data": {
+   "after": null,
+   "before": null,
+   "children": [
+    {
+     "kind": "t1",
+     "data": {
+      "id": "p5c1",
+      "body": "only comment for p5",
+      "score": 25,
+      "author": "a",
+      "replies": ""
+     }
+    },
+    {
+     "kind": "t1",
+     "data": {
+      "id": "p5c2",
+      "body": "nine",
+      "score": 9,
+      "author": "a",
+      "replies": ""
+     }
+    }
+   ]
+  }
+ }
+]

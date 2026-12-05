@@ -1,0 +1,49 @@
+{
+ "name": "reddit_no_subreddits_or_queries",
+ "setup": {},
+ "write": {
+  "config/config.ini": "[DEFAULT]\nclient_id = abc\nclient_secret = def\nrefresh_token = refresh123\nuser_agent = FashionDB/1.0 by tester\nrequests_per_minute = 6000\ndaily_max = 5\n",
+  "reddit_db/search_queries.json": "[]"
+ },
+ "http": "reddit",
+ "env": {
+  "FASHIONDB_EXTRACTOR": "stub"
+ },
+ "steps": [
+  {
+   "rust": [
+    "reddit",
+    "scrape"
+   ],
+   "exit": 0,
+   "stdout": "Warning: <WD>/reddit_db/target_subreddits.json not found. Using empty list.\nWarning: <WD>/reddit_db/search_queries.json does not contain a dict. Using empty fallback.\nReddit Fashion Scraper\nPress Ctrl+C to save and exit.\nAuthenticated as u/tester (refresh_token OAuth)\nRequest budget: 6000.0/min, daily_max=5\nError: No target subreddits loaded from <WD>/reddit_db/target_subreddits.json.\n"
+  }
+ ],
+ "files": {
+  "data/reddit_checkpoints.sqlite": {
+   "kind": "sqlite",
+   "schema": {
+    "scrape_checkpoints": "CREATE TABLE scrape_checkpoints ( subreddit TEXT PRIMARY KEY, last_fullname TEXT NOT NULL, fetched_at TEXT NOT NULL )"
+   },
+   "rows": {
+    "scrape_checkpoints": {
+     "columns": [
+      "subreddit",
+      "last_fullname",
+      "fetched_at"
+     ],
+     "rows": []
+    }
+   }
+  }
+ },
+ "listing": [
+  "config/config.ini",
+  "data/reddit_checkpoints.sqlite",
+  "reddit_db/search_queries.json"
+ ],
+ "requests": [
+  "POST /api/v1/access_token ua=FashionDB/1.0 by tester auth=basic:abc:def body=grant_type=refresh_token&refresh_token=refresh123",
+  "GET /api/v1/me ua=FashionDB/1.0 by tester auth=bearer:tok123 body="
+ ]
+}

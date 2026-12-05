@@ -1,0 +1,13 @@
+{
+ "name": "fdb_no_command",
+ "setup": {},
+ "write": {},
+ "http": null,
+ "env": {
+  "FASHIONDB_EXTRACTOR": "stub"
+ },
+ "steps": [],
+ "files": {},
+ "listing": [],
+ "requests": null
+}

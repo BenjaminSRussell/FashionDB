@@ -1,0 +1,3125 @@
+{
+ "load_posts": [
+  [
+   "shoes",
+   {
+    "post_id": "shoes_0",
+    "title": "sneakers and oxfords  question",
+    "selftext": "i think boots is great. teh sole   matters!",
+    "comments": [
+     {
+      "comment_id": "c0a",
+      "body": "Top: oxfords wins. thanks",
+      "score": 10
+     },
+     {
+      "comment_id": "c0b",
+      "body": "low",
+      "score": 1
+     },
+     "junk"
+    ]
+   }
+  ],
+  [
+   "shoes",
+   {
+    "post_id": "shoes_1",
+    "title": "leather and oxfords  question",
+    "selftext": "i think loafres is great. teh boots   matters!",
+    "comments": [
+     {
+      "comment_id": "c1a",
+      "body": "Top: oxfords wins. thanks",
+      "score": 11
+     },
+     {
+      "comment_id": "c1b",
+      "body": "low",
+      "score": 1
+     },
+     "junk"
+    ]
+   }
+  ],
+  [
+   "shoes",
+   {
+    "post_id": "shoes_2",
+    "title": "leather and loafers  question",
+    "selftext": "i think oxfords is great. teh sneakers   matters!",
+    "comments": [
+     {
+      "comment_id": "c2a",
+      "body": "Top: loafers wins. thanks",
+      "score": 12
+     },
+     {
+      "comment_id": "c2b",
+      "body": "low",
+      "score": 1
+     },
+     "junk"
+    ]
+   }
+  ],
+  [
+   "shoes",
+   {
+    "post_id": "shoes_3",
+    "title": "oxfords and loafers  question",
+    "selftext": "i think sole is great. teh boots   matters!",
+    "comments": [
+     {
+      "comment_id": "c3a",
+      "body": "Top: loafers wins. thanks",
+      "score": 13
+     },
+     {
+      "comment_id": "c3b",
+      "body": "low",
+      "score": 1
+     },
+     "junk"
+    ]
+   }
+  ],
+  [
+   "shoes",
+   {
+    "post_id": "shoes_4",
+    "title": "sole and oxfords  question",
+    "selftext": "i think loafres is great. teh sneakers   matters!",
+    "comments": [
+     {
+      "comment_id": "c4a",
+      "body": "Top: oxfords wins. thanks",
+      "score": 14
+     },
+     {
+      "comment_id": "c4b",
+      "body": "low",
+      "score": 1
+     },
+     "junk"
+    ]
+   }
+  ],
+  [
+   "shoes",
+   {
+    "post_id": "shoes_5",
+    "title": "leather and loafers  question",
+    "selftext": "i think oxfords is great. teh boots   matters!",
+    "comments": [
+     {
+      "comment_id": "c5a",
+      "body": "Top: loafers wins. thanks",
+      "score": 15
+     },
+     {
+      "comment_id": "c5b",
+      "body": "low",
+      "score": 1
+     },
+     "junk"
+    ]
+   }
+  ],
+  [
+   "shoes",
+   {
+    "post_id": "shoes_6",
+    "title": "boots and sneakers  question",
+    "selftext": "i think leathr is great. teh loafers   matters!",
+    "comments": [
+     {
+      "comment_id": "c6a",
+      "body": "Top: sneakers wins. thanks",
+      "score": 16
+     },
+     {
+      "comment_id": "c6b",
+      "body": "low",
+      "score": 1
+     },
+     "junk"
+    ]
+   }
+  ],
+  [
+   "shoes",
+   {
+    "post_id": "shoes_7",
+    "title": "leather and boots  question",
+    "selftext": "i think sneakers is great. teh sole   matters!",
+    "comments": [
+     {
+      "comment_id": "c7a",
+      "body": "Top: boots wins. thanks",
+      "score": 17
+     },
+     {
+      "comment_id": "c7b",
+      "body": "low",
+      "score": 1
+     },
+     "junk"
+    ]
+   }
+  ],
+  [
+   "shoes",
+   {
+    "post_id": "shoes_8",
+    "title": "oxfords and sneakers  question",
+    "selftext": "i think sole is great. teh boots   matters!",
+    "comments": [
+     {
+      "comment_id": "c8a",
+      "body": "Top: sneakers wins. thanks",
+      "score": 18
+     },
+     {
+      "comment_id": "c8b",
+      "body": "low",
+      "score": 1
+     },
+     "junk"
+    ]
+   }
+  ],
+  [
+   "jackets",
+   {
+    "post_id": "jackets_0",
+    "title": "sleeves and coat  question",
+    "selftext": "i think tailord is great. teh lapel   matters!",
+    "comments": [
+     {
+      "comment_id": "c0a",
+      "body": "Top: coat wins. thanks",
+      "score": 10
+     },
+     {
+      "comment_id": "c0b",
+      "body": "low",
+      "score": 1
+     },
+     "junk"
+    ]
+   }
+  ],
+  [
+   "jackets",
+   {
+    "post_id": "jackets_1",
+    "title": "sleeves and lapel  question",
+    "selftext": "i think blazer is great. teh tailored   matters!",
+    "comments": [
+     {
+      "comment_id": "c1a",
+      "body": "Top: lapel wins. thanks",
+      "score": 11
+     },
+     {
+      "comment_id": "c1b",
+      "body": "low",
+      "score": 1
+     },
+     "junk"
+    ]
+   }
+  ],
+  [
+   "jackets",
+   {
+    "post_id": "jackets_2",
+    "title": "lapel and sleeves  question",
+    "selftext": "i think coat is great. teh tailored   matters!",
+    "comments": [
+     {
+      "comment_id": "c2a",
+      "body": "Top: sleeves wins. thanks",
+      "score": 12
+     },
+     {
+      "comment_id": "c2b",
+      "body": "low",
+      "score": 1
+     },
+     "junk"
+    ]
+   }
+  ],
+  [
+   "jackets",
+   {
+    "post_id": "jackets_3",
+    "title": "lapel and blazer  question",
+    "selftext": "i think bomber is great. teh coat   matters!",
+    "comments": [
+     {
+      "comment_id": "c3a",
+      "body": "Top: blazer wins. thanks",
+      "score": 13
+     },
+     {
+      "comment_id": "c3b",
+      "body": "low",
+      "score": 1
+     },
+     "junk"
+    ]
+   }
+  ],
+  [
+   "jackets",
+   {
+    "post_id": "jackets_4",
+    "title": "blazer and bomber  question",
+    "selftext": "i think lapel is great. teh tailored   matters!",
+    "comments": [
+     {
+      "comment_id": "c4a",
+      "body": "Top: bomber wins. thanks",
+      "score": 14
+     },
+     {
+      "comment_id": "c4b",
+      "body": "low",
+      "score": 1
+     },
+     "junk"
+    ]
+   }
+  ],
+  [
+   "jackets",
+   {
+    "post_id": "jackets_5",
+    "title": "sleeves and lapel  question",
+    "selftext": "i think coat is great. teh tailord   matters!",
+    "comments": [
+     {
+      "comment_id": "c5a",
+      "body": "Top: lapel wins. thanks",
+      "score": 15
+     },
+     {
+      "comment_id": "c5b",
+      "body": "low",
+      "score": 1
+     },
+     "junk"
+    ]
+   }
+  ],
+  [
+   "jackets",
+   {
+    "post_id": "jackets_6",
+    "title": "bomber and coat  question",
+    "selftext": "i think blazer is great. teh tailord   matters!",
+    "comments": [
+     {
+      "comment_id": "c6a",
+      "body": "Top: coat wins. thanks",
+      "score": 16
+     },
+     {
+      "comment_id": "c6b",
+      "body": "low",
+      "score": 1
+     },
+     "junk"
+    ]
+   }
+  ],
+  [
+   "jackets",
+   {
+    "post_id": "jackets_7",
+    "title": "tailored and sleeves  question",
+    "selftext": "i think coat is great. teh blazer   matters!",
+    "comments": [
+     {
+      "comment_id": "c7a",
+      "body": "Top: sleeves wins. thanks",
+      "score": 17
+     },
+     {
+      "comment_id": "c7b",
+      "body": "low",
+      "score": 1
+     },
+     "junk"
+    ]
+   }
+  ],
+  [
+   "jackets",
+   {
+    "post_id": "jackets_8",
+    "title": "blazer and lapel  question",
+    "selftext": "i think tailored is great. teh bomber   matters!",
+    "comments": [
+     {
+      "comment_id": "c8a",
+      "body": "Top: lapel wins. thanks",
+      "score": 18
+     },
+     {
+      "comment_id": "c8b",
+      "body": "low",
+      "score": 1
+     },
+     "junk"
+    ]
+   }
+  ],
+  [
+   "colors",
+   {
+    "post_id": "colors_0",
+    "title": "navy and grey  question",
+    "selftext": "i think contrst is great. teh pattern   matters!",
+    "comments": [
+     {
+      "comment_id": "c0a",
+      "body": "Top: grey wins. thanks",
+      "score": 10
+     },
+     {
+      "comment_id": "c0b",
+      "body": "low",
+      "score": 1
+     },
+     "junk"
+    ]
+   }
+  ],
+  [
+   "colors",
+   {
+    "post_id": "colors_1",
+    "title": "palete and navy  question",
+    "selftext": "i think olive is great. teh contrst   matters!",
+    "comments": [
+     {
+      "comment_id": "c1a",
+      "body": "Top: navy wins. thanks",
+      "score": 11
+     },
+     {
+      "comment_id": "c1b",
+      "body": "low",
+      "score": 1
+     },
+     "junk"
+    ]
+   }
+  ],
+  [
+   "colors",
+   {
+    "post_id": "colors_2",
+    "title": "olive and pattern  question",
+    "selftext": "i think palette is great. teh grey   matters!",
+    "comments": [
+     {
+      "comment_id": "c2a",
+      "body": "Top: pattern wins. thanks",
+      "score": 12
+     },
+     {
+      "comment_id": "c2b",
+      "body": "low",
+      "score": 1
+     },
+     "junk"
+    ]
+   }
+  ],
+  [
+   "colors",
+   {
+    "post_id": "colors_3",
+    "title": "contrst and olive  question",
+    "selftext": "i think navy is great. teh pattern   matters!",
+    "comments": [
+     {
+      "comment_id": "c3a",
+      "body": "Top: olive wins. thanks",
+      "score": 13
+     },
+     {
+      "comment_id": "c3b",
+      "body": "low",
+      "score": 1
+     },
+     "junk"
+    ]
+   }
+  ],
+  [
+   "colors",
+   {
+    "post_id": "colors_4",
+    "title": "grey and palette  question",
+    "selftext": "i think navy is great. teh contrast   matters!",
+    "comments": [
+     {
+      "comment_id": "c4a",
+      "body": "Top: palette wins. thanks",
+      "score": 14
+     },
+     {
+      "comment_id": "c4b",
+      "body": "low",
+      "score": 1
+     },
+     "junk"
+    ]
+   }
+  ],
+  [
+   "colors",
+   {
+    "post_id": "colors_5",
+    "title": "navy and palette  question",
+    "selftext": "i think olive is great. teh contrst   matters!",
+    "comments": [
+     {
+      "comment_id": "c5a",
+      "body": "Top: palette wins. thanks",
+      "score": 15
+     },
+     {
+      "comment_id": "c5b",
+      "body": "low",
+      "score": 1
+     },
+     "junk"
+    ]
+   }
+  ],
+  [
+   "colors",
+   {
+    "post_id": "colors_6",
+    "title": "grey and olive  question",
+    "selftext": "i think pattern is great. teh palette   matters!",
+    "comments": [
+     {
+      "comment_id": "c6a",
+      "body": "Top: olive wins. thanks",
+      "score": 16
+     },
+     {
+      "comment_id": "c6b",
+      "body": "low",
+      "score": 1
+     },
+     "junk"
+    ]
+   }
+  ],
+  [
+   "colors",
+   {
+    "post_id": "colors_7",
+    "title": "grey and pattern  question",
+    "selftext": "i think contrast is great. teh olive   matters!",
+    "comments": [
+     {
+      "comment_id": "c7a",
+      "body": "Top: pattern wins. thanks",
+      "score": 17
+     },
+     {
+      "comment_id": "c7b",
+      "body": "low",
+      "score": 1
+     },
+     "junk"
+    ]
+   }
+  ],
+  [
+   "colors",
+   {
+    "post_id": "colors_8",
+    "title": "navy and olive  question",
+    "selftext": "i think contrst is great. teh grey   matters!",
+    "comments": [
+     {
+      "comment_id": "c8a",
+      "body": "Top: olive wins. thanks",
+      "score": 18
+     },
+     {
+      "comment_id": "c8b",
+      "body": "low",
+      "score": 1
+     },
+     "junk"
+    ]
+   }
+  ],
+  [
+   "colors",
+   {
+    "post_id": "empty",
+    "title": "",
+    "selftext": "",
+    "comments": []
+   }
+  ],
+  [
+   "colors",
+   {
+    "post_id": "nulls",
+    "title": "UPPER CASE TITLE",
+    "selftext": null,
+    "comments": [
+     {
+      "body": null,
+      "score": 1
+     },
+     {
+      "body": "Mixed Case ok.",
+      "score": 2
+     }
+    ]
+   }
+  ]
+ ],
+ "helpers": {
+  "sentence_case": [
+   [
+    "",
+    ""
+   ],
+   [
+    "hello world",
+    "Hello world."
+   ],
+   [
+    "hello. world! really? yes",
+    "Hello. World! Really? Yes."
+   ],
+   [
+    "  a  b. c",
+    "A  b. C."
+   ],
+   [
+    "123 abc. 9x",
+    "123 Abc. 9X."
+   ],
+   [
+    "already Done.",
+    "Already Done."
+   ],
+   [
+    "no letters 123!",
+    "No letters 123!"
+   ],
+   [
+    "école. à la",
+    "École. À la."
+   ],
+   [
+    "x",
+    "X."
+   ]
+  ],
+  "preserve_case": [
+   [
+    "HELLO",
+    "world",
+    "WORLD"
+   ],
+   [
+    "Hello",
+    "world",
+    "World"
+   ],
+   [
+    "hello",
+    "world",
+    "world"
+   ],
+   [
+    "",
+    "x",
+    "x"
+   ],
+   [
+    "1A",
+    "bc",
+    "BC"
+   ],
+   [
+    "aB",
+    "cd",
+    "cd"
+   ],
+   [
+    "É",
+    "éa",
+    "ÉA"
+   ]
+  ],
+  "normalize_whitespace": [
+   [
+    "  a \n b\t",
+    "a b"
+   ],
+   [
+    "",
+    ""
+   ],
+   [
+    "x",
+    "x"
+   ]
+  ],
+  "top_comment": [
+   [
+    {
+     "comments": [
+      {
+       "score": 1,
+       "body": "a"
+      },
+      {
+       "score": 5,
+       "body": "b "
+      }
+     ]
+    },
+    "b"
+   ],
+   [
+    {
+     "comments": []
+    },
+    ""
+   ],
+   [
+    {},
+    ""
+   ],
+   [
+    {
+     "comments": "x"
+    },
+    ""
+   ],
+   [
+    {
+     "comments": [
+      {
+       "body": null,
+       "score": 5
+      }
+     ]
+    },
+    "None"
+   ],
+   [
+    {
+     "comments": [
+      {
+       "body": 5,
+       "score": 5
+      }
+     ]
+    },
+    "5"
+   ],
+   [
+    {
+     "comments": [
+      "x",
+      {
+       "score": 1,
+       "body": "y"
+      }
+     ]
+    },
+    "y"
+   ],
+   [
+    {
+     "comments": [
+      {
+       "score": 2.5,
+       "body": "f"
+      },
+      {
+       "score": 2,
+       "body": "i"
+      }
+     ]
+    },
+    "f"
+   ],
+   [
+    {
+     "comments": [
+      {
+       "score": 1,
+       "body": [
+        "l",
+        1,
+        null,
+        true,
+        2.5,
+        {
+         "k": "v"
+        }
+       ]
+      }
+     ]
+    },
+    "['l', 1, None, True, 2.5, {'k': 'v'}]"
+   ]
+  ]
+ },
+ "correct_spelling": [
+  [
+   "I think loafres are beutiful. teh best!",
+   "I think loafers are beautiful. the best!"
+  ],
+  [
+   "HELLO wrld OF Fashon",
+   "HELLO world OF Fashion"
+  ],
+  [
+   "Streetwear OOTD uniqlo selvedge xyzzyq",
+   "Streetwear OOTD uniqlo selvedge xyzzyq"
+  ],
+  [
+   "ok an is a to  ",
+   "ok an is a to  "
+  ],
+  [
+   "Rule: dont wear whte socks w/ sandals 123 and h&m",
+   "Rule: don't wear white socks w/ sandals 123 and h&m"
+  ]
+ ],
+ "tie_words": [],
+ "corpus|spell=False|lt=False": {
+  "corpus": [
+   {
+    "post_id": "shoes_0",
+    "title": "sneakers and oxfords  question",
+    "category": "shoes",
+    "clean_text": "Sneakers and oxfords question i think boots is great. Teh sole matters! Top: oxfords wins. Thanks."
+   },
+   {
+    "post_id": "shoes_1",
+    "title": "leather and oxfords  question",
+    "category": "shoes",
+    "clean_text": "Leather and oxfords question i think loafres is great. Teh boots matters! Top: oxfords wins. Thanks."
+   },
+   {
+    "post_id": "shoes_2",
+    "title": "leather and loafers  question",
+    "category": "shoes",
+    "clean_text": "Leather and loafers question i think oxfords is great. Teh sneakers matters! Top: loafers wins. Thanks."
+   },
+   {
+    "post_id": "shoes_3",
+    "title": "oxfords and loafers  question",
+    "category": "shoes",
+    "clean_text": "Oxfords and loafers question i think sole is great. Teh boots matters! Top: loafers wins. Thanks."
+   },
+   {
+    "post_id": "shoes_4",
+    "title": "sole and oxfords  question",
+    "category": "shoes",
+    "clean_text": "Sole and oxfords question i think loafres is great. Teh sneakers matters! Top: oxfords wins. Thanks."
+   },
+   {
+    "post_id": "shoes_5",
+    "title": "leather and loafers  question",
+    "category": "shoes",
+    "clean_text": "Leather and loafers question i think oxfords is great. Teh boots matters! Top: loafers wins. Thanks."
+   },
+   {
+    "post_id": "shoes_6",
+    "title": "boots and sneakers  question",
+    "category": "shoes",
+    "clean_text": "Boots and sneakers question i think leathr is great. Teh loafers matters! Top: sneakers wins. Thanks."
+   },
+   {
+    "post_id": "shoes_7",
+    "title": "leather and boots  question",
+    "category": "shoes",
+    "clean_text": "Leather and boots question i think sneakers is great. Teh sole matters! Top: boots wins. Thanks."
+   },
+   {
+    "post_id": "shoes_8",
+    "title": "oxfords and sneakers  question",
+    "category": "shoes",
+    "clean_text": "Oxfords and sneakers question i think sole is great. Teh boots matters! Top: sneakers wins. Thanks."
+   },
+   {
+    "post_id": "jackets_0",
+    "title": "sleeves and coat  question",
+    "category": "jackets",
+    "clean_text": "Sleeves and coat question i think tailord is great. Teh lapel matters! Top: coat wins. Thanks."
+   },
+   {
+    "post_id": "jackets_1",
+    "title": "sleeves and lapel  question",
+    "category": "jackets",
+    "clean_text": "Sleeves and lapel question i think blazer is great. Teh tailored matters! Top: lapel wins. Thanks."
+   },
+   {
+    "post_id": "jackets_2",
+    "title": "lapel and sleeves  question",
+    "category": "jackets",
+    "clean_text": "Lapel and sleeves question i think coat is great. Teh tailored matters! Top: sleeves wins. Thanks."
+   },
+   {
+    "post_id": "jackets_3",
+    "title": "lapel and blazer  question",
+    "category": "jackets",
+    "clean_text": "Lapel and blazer question i think bomber is great. Teh coat matters! Top: blazer wins. Thanks."
+   },
+   {
+    "post_id": "jackets_4",
+    "title": "blazer and bomber  question",
+    "category": "jackets",
+    "clean_text": "Blazer and bomber question i think lapel is great. Teh tailored matters! Top: bomber wins. Thanks."
+   },
+   {
+    "post_id": "jackets_5",
+    "title": "sleeves and lapel  question",
+    "category": "jackets",
+    "clean_text": "Sleeves and lapel question i think coat is great. Teh tailord matters! Top: lapel wins. Thanks."
+   },
+   {
+    "post_id": "jackets_6",
+    "title": "bomber and coat  question",
+    "category": "jackets",
+    "clean_text": "Bomber and coat question i think blazer is great. Teh tailord matters! Top: coat wins. Thanks."
+   },
+   {
+    "post_id": "jackets_7",
+    "title": "tailored and sleeves  question",
+    "category": "jackets",
+    "clean_text": "Tailored and sleeves question i think coat is great. Teh blazer matters! Top: sleeves wins. Thanks."
+   },
+   {
+    "post_id": "jackets_8",
+    "title": "blazer and lapel  question",
+    "category": "jackets",
+    "clean_text": "Blazer and lapel question i think tailored is great. Teh bomber matters! Top: lapel wins. Thanks."
+   },
+   {
+    "post_id": "colors_0",
+    "title": "navy and grey  question",
+    "category": "colors",
+    "clean_text": "Navy and grey question i think contrst is great. Teh pattern matters! Top: grey wins. Thanks."
+   },
+   {
+    "post_id": "colors_1",
+    "title": "palete and navy  question",
+    "category": "colors",
+    "clean_text": "Palete and navy question i think olive is great. Teh contrst matters! Top: navy wins. Thanks."
+   },
+   {
+    "post_id": "colors_2",
+    "title": "olive and pattern  question",
+    "category": "colors",
+    "clean_text": "Olive and pattern question i think palette is great. Teh grey matters! Top: pattern wins. Thanks."
+   },
+   {
+    "post_id": "colors_3",
+    "title": "contrst and olive  question",
+    "category": "colors",
+    "clean_text": "Contrst and olive question i think navy is great. Teh pattern matters! Top: olive wins. Thanks."
+   },
+   {
+    "post_id": "colors_4",
+    "title": "grey and palette  question",
+    "category": "colors",
+    "clean_text": "Grey and palette question i think navy is great. Teh contrast matters! Top: palette wins. Thanks."
+   },
+   {
+    "post_id": "colors_5",
+    "title": "navy and palette  question",
+    "category": "colors",
+    "clean_text": "Navy and palette question i think olive is great. Teh contrst matters! Top: palette wins. Thanks."
+   },
+   {
+    "post_id": "colors_6",
+    "title": "grey and olive  question",
+    "category": "colors",
+    "clean_text": "Grey and olive question i think pattern is great. Teh palette matters! Top: olive wins. Thanks."
+   },
+   {
+    "post_id": "colors_7",
+    "title": "grey and pattern  question",
+    "category": "colors",
+    "clean_text": "Grey and pattern question i think contrast is great. Teh olive matters! Top: pattern wins. Thanks."
+   },
+   {
+    "post_id": "colors_8",
+    "title": "navy and olive  question",
+    "category": "colors",
+    "clean_text": "Navy and olive question i think contrst is great. Teh grey matters! Top: olive wins. Thanks."
+   },
+   {
+    "post_id": "nulls",
+    "title": "UPPER CASE TITLE",
+    "category": "colors",
+    "clean_text": "UPPER CASE TITLE None Mixed Case ok."
+   }
+  ],
+  "stdout": "  Processing post 1/29 (3.4%)...\n"
+ },
+ "corpus|spell=True|lt=False": {
+  "corpus": [
+   {
+    "post_id": "shoes_0",
+    "title": "sneakers and oxfords  question",
+    "category": "shoes",
+    "clean_text": "Sneakers and oxfords question i think boots is great. The sole matters! Top: oxfords wins. Thanks."
+   },
+   {
+    "post_id": "shoes_1",
+    "title": "leather and oxfords  question",
+    "category": "shoes",
+    "clean_text": "Leather and oxfords question i think loafers is great. The boots matters! Top: oxfords wins. Thanks."
+   },
+   {
+    "post_id": "shoes_2",
+    "title": "leather and loafers  question",
+    "category": "shoes",
+    "clean_text": "Leather and loafers question i think oxfords is great. The sneakers matters! Top: loafers wins. Thanks."
+   },
+   {
+    "post_id": "shoes_3",
+    "title": "oxfords and loafers  question",
+    "category": "shoes",
+    "clean_text": "Oxfords and loafers question i think sole is great. The boots matters! Top: loafers wins. Thanks."
+   },
+   {
+    "post_id": "shoes_4",
+    "title": "sole and oxfords  question",
+    "category": "shoes",
+    "clean_text": "Sole and oxfords question i think loafers is great. The sneakers matters! Top: oxfords wins. Thanks."
+   },
+   {
+    "post_id": "shoes_5",
+    "title": "leather and loafers  question",
+    "category": "shoes",
+    "clean_text": "Leather and loafers question i think oxfords is great. The boots matters! Top: loafers wins. Thanks."
+   },
+   {
+    "post_id": "shoes_6",
+    "title": "boots and sneakers  question",
+    "category": "shoes",
+    "clean_text": "Boots and sneakers question i think leather is great. The loafers matters! Top: sneakers wins. Thanks."
+   },
+   {
+    "post_id": "shoes_7",
+    "title": "leather and boots  question",
+    "category": "shoes",
+    "clean_text": "Leather and boots question i think sneakers is great. The sole matters! Top: boots wins. Thanks."
+   },
+   {
+    "post_id": "shoes_8",
+    "title": "oxfords and sneakers  question",
+    "category": "shoes",
+    "clean_text": "Oxfords and sneakers question i think sole is great. The boots matters! Top: sneakers wins. Thanks."
+   },
+   {
+    "post_id": "jackets_0",
+    "title": "sleeves and coat  question",
+    "category": "jackets",
+    "clean_text": "Sleeves and coat question i think tailor is great. The lapel matters! Top: coat wins. Thanks."
+   },
+   {
+    "post_id": "jackets_1",
+    "title": "sleeves and lapel  question",
+    "category": "jackets",
+    "clean_text": "Sleeves and lapel question i think blazer is great. The tailored matters! Top: lapel wins. Thanks."
+   },
+   {
+    "post_id": "jackets_2",
+    "title": "lapel and sleeves  question",
+    "category": "jackets",
+    "clean_text": "Lapel and sleeves question i think coat is great. The tailored matters! Top: sleeves wins. Thanks."
+   },
+   {
+    "post_id": "jackets_3",
+    "title": "lapel and blazer  question",
+    "category": "jackets",
+    "clean_text": "Lapel and blazer question i think bomber is great. The coat matters! Top: blazer wins. Thanks."
+   },
+   {
+    "post_id": "jackets_4",
+    "title": "blazer and bomber  question",
+    "category": "jackets",
+    "clean_text": "Blazer and bomber question i think lapel is great. The tailored matters! Top: bomber wins. Thanks."
+   },
+   {
+    "post_id": "jackets_5",
+    "title": "sleeves and lapel  question",
+    "category": "jackets",
+    "clean_text": "Sleeves and lapel question i think coat is great. The tailor matters! Top: lapel wins. Thanks."
+   },
+   {
+    "post_id": "jackets_6",
+    "title": "bomber and coat  question",
+    "category": "jackets",
+    "clean_text": "Bomber and coat question i think blazer is great. The tailor matters! Top: coat wins. Thanks."
+   },
+   {
+    "post_id": "jackets_7",
+    "title": "tailored and sleeves  question",
+    "category": "jackets",
+    "clean_text": "Tailored and sleeves question i think coat is great. The blazer matters! Top: sleeves wins. Thanks."
+   },
+   {
+    "post_id": "jackets_8",
+    "title": "blazer and lapel  question",
+    "category": "jackets",
+    "clean_text": "Blazer and lapel question i think tailored is great. The bomber matters! Top: lapel wins. Thanks."
+   },
+   {
+    "post_id": "colors_0",
+    "title": "navy and grey  question",
+    "category": "colors",
+    "clean_text": "Navy and grey question i think contest is great. The pattern matters! Top: grey wins. Thanks."
+   },
+   {
+    "post_id": "colors_1",
+    "title": "palete and navy  question",
+    "category": "colors",
+    "clean_text": "Palate and navy question i think olive is great. The contest matters! Top: navy wins. Thanks."
+   },
+   {
+    "post_id": "colors_2",
+    "title": "olive and pattern  question",
+    "category": "colors",
+    "clean_text": "Olive and pattern question i think palette is great. The grey matters! Top: pattern wins. Thanks."
+   },
+   {
+    "post_id": "colors_3",
+    "title": "contrst and olive  question",
+    "category": "colors",
+    "clean_text": "Contest and olive question i think navy is great. The pattern matters! Top: olive wins. Thanks."
+   },
+   {
+    "post_id": "colors_4",
+    "title": "grey and palette  question",
+    "category": "colors",
+    "clean_text": "Grey and palette question i think navy is great. The contrast matters! Top: palette wins. Thanks."
+   },
+   {
+    "post_id": "colors_5",
+    "title": "navy and palette  question",
+    "category": "colors",
+    "clean_text": "Navy and palette question i think olive is great. The contest matters! Top: palette wins. Thanks."
+   },
+   {
+    "post_id": "colors_6",
+    "title": "grey and olive  question",
+    "category": "colors",
+    "clean_text": "Grey and olive question i think pattern is great. The palette matters! Top: olive wins. Thanks."
+   },
+   {
+    "post_id": "colors_7",
+    "title": "grey and pattern  question",
+    "category": "colors",
+    "clean_text": "Grey and pattern question i think contrast is great. The olive matters! Top: pattern wins. Thanks."
+   },
+   {
+    "post_id": "colors_8",
+    "title": "navy and olive  question",
+    "category": "colors",
+    "clean_text": "Navy and olive question i think contest is great. The grey matters! Top: olive wins. Thanks."
+   },
+   {
+    "post_id": "nulls",
+    "title": "UPPER CASE TITLE",
+    "category": "colors",
+    "clean_text": "UPPER CASE TITLE None Mixed Case ok."
+   }
+  ],
+  "stdout": "  Processing post 1/29 (3.4%)...\n"
+ },
+ "corpus|spell=True|lt=True": {
+  "corpus": [
+   {
+    "post_id": "shoes_0",
+    "title": "sneakers and oxfords  question",
+    "category": "shoes",
+    "clean_text": "Sneakers and oxfords question I think boots is great. The sole matters! Top: oxfords wins. Thanks."
+   },
+   {
+    "post_id": "shoes_1",
+    "title": "leather and oxfords  question",
+    "category": "shoes",
+    "clean_text": "Leather and oxfords question I think loafers is great. The boots matters! Top: oxfords wins. Thanks."
+   },
+   {
+    "post_id": "shoes_2",
+    "title": "leather and loafers  question",
+    "category": "shoes",
+    "clean_text": "Leather and loafers question I think oxfords is great. The sneakers matters! Top: loafers wins. Thanks."
+   },
+   {
+    "post_id": "shoes_3",
+    "title": "oxfords and loafers  question",
+    "category": "shoes",
+    "clean_text": "Oxfords and loafers question I think sole is great. The boots matters! Top: loafers wins. Thanks."
+   },
+   {
+    "post_id": "shoes_4",
+    "title": "sole and oxfords  question",
+    "category": "shoes",
+    "clean_text": "Sole and oxfords question I think loafers is great. The sneakers matters! Top: oxfords wins. Thanks."
+   },
+   {
+    "post_id": "shoes_5",
+    "title": "leather and loafers  question",
+    "category": "shoes",
+    "clean_text": "Leather and loafers question I think oxfords is great. The boots matters! Top: loafers wins. Thanks."
+   },
+   {
+    "post_id": "shoes_6",
+    "title": "boots and sneakers  question",
+    "category": "shoes",
+    "clean_text": "Boots and sneakers question I think leather is great. The loafers matters! Top: sneakers wins. Thanks."
+   },
+   {
+    "post_id": "shoes_7",
+    "title": "leather and boots  question",
+    "category": "shoes",
+    "clean_text": "Leather and boots question I think sneakers is great. The sole matters! Top: boots wins. Thanks."
+   },
+   {
+    "post_id": "shoes_8",
+    "title": "oxfords and sneakers  question",
+    "category": "shoes",
+    "clean_text": "Oxfords and sneakers question I think sole is great. The boots matters! Top: sneakers wins. Thanks."
+   },
+   {
+    "post_id": "jackets_0",
+    "title": "sleeves and coat  question",
+    "category": "jackets",
+    "clean_text": "Sleeves and coat question I think tailor is great. The lapel matters! Top: coat wins. Thanks."
+   },
+   {
+    "post_id": "jackets_1",
+    "title": "sleeves and lapel  question",
+    "category": "jackets",
+    "clean_text": "Sleeves and lapel question I think blazer is great. The tailored matters! Top: lapel wins. Thanks."
+   },
+   {
+    "post_id": "jackets_2",
+    "title": "lapel and sleeves  question",
+    "category": "jackets",
+    "clean_text": "Lapel and sleeves question I think coat is great. The tailored matters! Top: sleeves wins. Thanks."
+   },
+   {
+    "post_id": "jackets_3",
+    "title": "lapel and blazer  question",
+    "category": "jackets",
+    "clean_text": "Lapel and blazer question I think bomber is great. The coat matters! Top: blazer wins. Thanks."
+   },
+   {
+    "post_id": "jackets_4",
+    "title": "blazer and bomber  question",
+    "category": "jackets",
+    "clean_text": "Blazer and bomber question I think lapel is great. The tailored matters! Top: bomber wins. Thanks."
+   },
+   {
+    "post_id": "jackets_5",
+    "title": "sleeves and lapel  question",
+    "category": "jackets",
+    "clean_text": "Sleeves and lapel question I think coat is great. The tailor matters! Top: lapel wins. Thanks."
+   },
+   {
+    "post_id": "jackets_6",
+    "title": "bomber and coat  question",
+    "category": "jackets",
+    "clean_text": "Bomber and coat question I think blazer is great. The tailor matters! Top: coat wins. Thanks."
+   },
+   {
+    "post_id": "jackets_7",
+    "title": "tailored and sleeves  question",
+    "category": "jackets",
+    "clean_text": "Tailored and sleeves question I think coat is great. The blazer matters! Top: sleeves wins. Thanks."
+   },
+   {
+    "post_id": "jackets_8",
+    "title": "blazer and lapel  question",
+    "category": "jackets",
+    "clean_text": "Blazer and lapel question I think tailored is great. The bomber matters! Top: lapel wins. Thanks."
+   },
+   {
+    "post_id": "colors_0",
+    "title": "navy and grey  question",
+    "category": "colors",
+    "clean_text": "Navy and grey question I think contest is great. The pattern matters! Top: grey wins. Thanks."
+   },
+   {
+    "post_id": "colors_1",
+    "title": "palete and navy  question",
+    "category": "colors",
+    "clean_text": "Palate and navy question I think olive is great. The contest matters! Top: navy wins. Thanks."
+   },
+   {
+    "post_id": "colors_2",
+    "title": "olive and pattern  question",
+    "category": "colors",
+    "clean_text": "Olive and pattern question I think palette is great. The grey matters! Top: pattern wins. Thanks."
+   },
+   {
+    "post_id": "colors_3",
+    "title": "contrst and olive  question",
+    "category": "colors",
+    "clean_text": "Contest and olive question I think navy is great. The pattern matters! Top: olive wins. Thanks."
+   },
+   {
+    "post_id": "colors_4",
+    "title": "grey and palette  question",
+    "category": "colors",
+    "clean_text": "Grey and palette question I think navy is great. The contrast matters! Top: palette wins. Thanks."
+   },
+   {
+    "post_id": "colors_5",
+    "title": "navy and palette  question",
+    "category": "colors",
+    "clean_text": "Navy and palette question I think olive is great. The contest matters! Top: palette wins. Thanks."
+   },
+   {
+    "post_id": "colors_6",
+    "title": "grey and olive  question",
+    "category": "colors",
+    "clean_text": "Grey and olive question I think pattern is great. The palette matters! Top: olive wins. Thanks."
+   },
+   {
+    "post_id": "colors_7",
+    "title": "grey and pattern  question",
+    "category": "colors",
+    "clean_text": "Grey and pattern question I think contrast is great. The olive matters! Top: pattern wins. Thanks."
+   },
+   {
+    "post_id": "colors_8",
+    "title": "navy and olive  question",
+    "category": "colors",
+    "clean_text": "Navy and olive question I think contest is great. The grey matters! Top: olive wins. Thanks."
+   },
+   {
+    "post_id": "nulls",
+    "title": "UPPER CASE TITLE",
+    "category": "colors",
+    "clean_text": "UPPER CASE TITLE None Mixed Case ok."
+   }
+  ],
+  "stdout": "  Processing post 1/29 (3.4%)...\n"
+ },
+ "lt_log": {
+  "Sneakers and oxfords question i think boots is great. The sole matters! Top: oxfords wins. Thanks.": "Sneakers and oxfords question I think boots is great. The sole matters! Top: oxfords wins. Thanks.",
+  "Leather and oxfords question i think loafers is great. The boots matters! Top: oxfords wins. Thanks.": "Leather and oxfords question I think loafers is great. The boots matters! Top: oxfords wins. Thanks.",
+  "Leather and loafers question i think oxfords is great. The sneakers matters! Top: loafers wins. Thanks.": "Leather and loafers question I think oxfords is great. The sneakers matters! Top: loafers wins. Thanks.",
+  "Oxfords and loafers question i think sole is great. The boots matters! Top: loafers wins. Thanks.": "Oxfords and loafers question I think sole is great. The boots matters! Top: loafers wins. Thanks.",
+  "Sole and oxfords question i think loafers is great. The sneakers matters! Top: oxfords wins. Thanks.": "Sole and oxfords question I think loafers is great. The sneakers matters! Top: oxfords wins. Thanks.",
+  "Leather and loafers question i think oxfords is great. The boots matters! Top: loafers wins. Thanks.": "Leather and loafers question I think oxfords is great. The boots matters! Top: loafers wins. Thanks.",
+  "Boots and sneakers question i think leather is great. The loafers matters! Top: sneakers wins. Thanks.": "Boots and sneakers question I think leather is great. The loafers matters! Top: sneakers wins. Thanks.",
+  "Leather and boots question i think sneakers is great. The sole matters! Top: boots wins. Thanks.": "Leather and boots question I think sneakers is great. The sole matters! Top: boots wins. Thanks.",
+  "Oxfords and sneakers question i think sole is great. The boots matters! Top: sneakers wins. Thanks.": "Oxfords and sneakers question I think sole is great. The boots matters! Top: sneakers wins. Thanks.",
+  "Sleeves and coat question i think tailor is great. The lapel matters! Top: coat wins. Thanks.": "Sleeves and coat question I think tailor is great. The lapel matters! Top: coat wins. Thanks.",
+  "Sleeves and lapel question i think blazer is great. The tailored matters! Top: lapel wins. Thanks.": "Sleeves and lapel question I think blazer is great. The tailored matters! Top: lapel wins. Thanks.",
+  "Lapel and sleeves question i think coat is great. The tailored matters! Top: sleeves wins. Thanks.": "Lapel and sleeves question I think coat is great. The tailored matters! Top: sleeves wins. Thanks.",
+  "Lapel and blazer question i think bomber is great. The coat matters! Top: blazer wins. Thanks.": "Lapel and blazer question I think bomber is great. The coat matters! Top: blazer wins. Thanks.",
+  "Blazer and bomber question i think lapel is great. The tailored matters! Top: bomber wins. Thanks.": "Blazer and bomber question I think lapel is great. The tailored matters! Top: bomber wins. Thanks.",
+  "Sleeves and lapel question i think coat is great. The tailor matters! Top: lapel wins. Thanks.": "Sleeves and lapel question I think coat is great. The tailor matters! Top: lapel wins. Thanks.",
+  "Bomber and coat question i think blazer is great. The tailor matters! Top: coat wins. Thanks.": "Bomber and coat question I think blazer is great. The tailor matters! Top: coat wins. Thanks.",
+  "Tailored and sleeves question i think coat is great. The blazer matters! Top: sleeves wins. Thanks.": "Tailored and sleeves question I think coat is great. The blazer matters! Top: sleeves wins. Thanks.",
+  "Blazer and lapel question i think tailored is great. The bomber matters! Top: lapel wins. Thanks.": "Blazer and lapel question I think tailored is great. The bomber matters! Top: lapel wins. Thanks.",
+  "Navy and grey question i think contest is great. The pattern matters! Top: grey wins. Thanks.": "Navy and grey question I think contest is great. The pattern matters! Top: grey wins. Thanks.",
+  "Palate and navy question i think olive is great. The contest matters! Top: navy wins. Thanks.": "Palate and navy question I think olive is great. The contest matters! Top: navy wins. Thanks.",
+  "Olive and pattern question i think palette is great. The grey matters! Top: pattern wins. Thanks.": "Olive and pattern question I think palette is great. The grey matters! Top: pattern wins. Thanks.",
+  "Contest and olive question i think navy is great. The pattern matters! Top: olive wins. Thanks.": "Contest and olive question I think navy is great. The pattern matters! Top: olive wins. Thanks.",
+  "Grey and palette question i think navy is great. The contrast matters! Top: palette wins. Thanks.": "Grey and palette question I think navy is great. The contrast matters! Top: palette wins. Thanks.",
+  "Navy and palette question i think olive is great. The contest matters! Top: palette wins. Thanks.": "Navy and palette question I think olive is great. The contest matters! Top: palette wins. Thanks.",
+  "Grey and olive question i think pattern is great. The palette matters! Top: olive wins. Thanks.": "Grey and olive question I think pattern is great. The palette matters! Top: olive wins. Thanks.",
+  "Grey and pattern question i think contrast is great. The olive matters! Top: pattern wins. Thanks.": "Grey and pattern question I think contrast is great. The olive matters! Top: pattern wins. Thanks.",
+  "Navy and olive question i think contest is great. The grey matters! Top: olive wins. Thanks.": "Navy and olive question I think contest is great. The grey matters! Top: olive wins. Thanks.",
+  "UPPER CASE TITLE None Mixed Case ok.": "UPPER CASE TITLE None Mixed Case ok."
+ },
+ "embeddings": {
+  "Sneakers and oxfords question i think boots is great. Teh sole matters! Top: oxfords wins. Thanks.": [
+   0.9579952565689714,
+   0.017613847890266928,
+   0.04308142304072772,
+   0.0986381130309313,
+   0.2582741776601399,
+   -0.04301715316563473,
+   0.04182034590076093,
+   -0.006662338671666591
+  ],
+  "Leather and oxfords question i think loafres is great. Teh boots matters! Top: oxfords wins. Thanks.": [
+   0.9695062390026639,
+   0.020007146200644785,
+   0.007018780570006118,
+   0.070862077022141,
+   0.23199007639852076,
+   0.005928832746455719,
+   0.021628029690087473,
+   0.016258878246420794
+  ],
+  "Leather and loafers question i think oxfords is great. Teh sneakers matters! Top: loafers wins. Thanks.": [
+   0.9949639046135502,
+   -0.009496804514647702,
+   0.014491947376892708,
+   -0.03953621035807426,
+   0.0669823023332627,
+   0.030256095533746852,
+   0.040014871666711416,
+   -0.03435492183953845
+  ],
+  "Oxfords and loafers question i think sole is great. Teh boots matters! Top: loafers wins. Thanks.": [
+   0.9663959527654497,
+   -0.0631121952398761,
+   0.0019856907573212916,
+   -0.00812284275881392,
+   0.24009494179794486,
+   0.06376282057740042,
+   0.006723943196196417,
+   0.016410361703648065
+  ],
+  "Sole and oxfords question i think loafres is great. Teh sneakers matters! Top: oxfords wins. Thanks.": [
+   0.9575410946440014,
+   -0.0992398888692305,
+   -0.017430747474191932,
+   0.00783324009690412,
+   0.26204280663656376,
+   0.06024043584798925,
+   -0.01940546185954352,
+   -0.015145670871908826
+  ],
+  "Leather and loafers question i think oxfords is great. Teh boots matters! Top: loafers wins. Thanks.": [
+   0.9690835705311822,
+   -0.07261271660381143,
+   -0.08725024561839018,
+   0.09975303636872358,
+   0.1784791799733832,
+   -0.022400960073433545,
+   -0.06406177841851424,
+   0.03975702376152694
+  ],
+  "Boots and sneakers question i think leathr is great. Teh loafers matters! Top: sneakers wins. Thanks.": [
+   0.9788733123377039,
+   -0.011326260511015358,
+   -0.04767450499163484,
+   0.020598630775089236,
+   0.18576420951332587,
+   -0.06285667985211887,
+   -0.0015004175966275978,
+   0.02280432434289642
+  ],
+  "Leather and boots question i think sneakers is great. Teh sole matters! Top: boots wins. Thanks.": [
+   0.9813286219093317,
+   0.01479202032349628,
+   -0.031020750593642593,
+   -0.017739415593797117,
+   0.1627292751873466,
+   -0.017583510113262108,
+   -0.03976593005782255,
+   -0.0844217513382229
+  ],
+  "Oxfords and sneakers question i think sole is great. Teh boots matters! Top: sneakers wins. Thanks.": [
+   0.9842326292491986,
+   -0.019598431655182963,
+   -0.07951928030464202,
+   0.022574008841106382,
+   0.15085858031872745,
+   0.0025338392083002056,
+   0.03556423479950454,
+   0.006291644359789551
+  ],
+  "Sleeves and coat question i think tailord is great. Teh lapel matters! Top: coat wins. Thanks.": [
+   0.0595067535500791,
+   0.9800367951157629,
+   0.021012840530355938,
+   -0.03576514027330639,
+   -0.045478567857143014,
+   0.17867423867507579,
+   -0.016271255580856295,
+   0.002933311541287123
+  ],
+  "Sleeves and lapel question i think blazer is great. Teh tailored matters! Top: lapel wins. Thanks.": [
+   -0.05322720471546607,
+   0.9548064387972557,
+   0.021272723164234772,
+   -0.0701797780166577,
+   0.06798739648296351,
+   0.2693402077292402,
+   0.05384984776407848,
+   -0.008219454471831587
+  ],
+  "Lapel and sleeves question i think coat is great. Teh tailored matters! Top: sleeves wins. Thanks.": [
+   -0.049309944570846184,
+   0.96959262743613,
+   -0.018566971033369295,
+   0.05629563491184799,
+   0.009591410208247683,
+   0.229182530220595,
+   0.016411267120496977,
+   0.032538873180287704
+  ],
+  "Lapel and blazer question i think bomber is great. Teh coat matters! Top: blazer wins. Thanks.": [
+   0.0004753445487924196,
+   0.9862642232163659,
+   0.005745414513600116,
+   0.018198388142899043,
+   0.08525177637272209,
+   0.12006912232755224,
+   -0.05751589776915682,
+   0.04388538395229183
+  ],
+  "Blazer and bomber question i think lapel is great. Teh tailored matters! Top: bomber wins. Thanks.": [
+   -0.05136240807235391,
+   0.9607490746574873,
+   -0.018109319772872393,
+   -0.03272552476022641,
+   0.08419142660780297,
+   0.23995125827093503,
+   0.08176661125883519,
+   0.039669002653295614
+  ],
+  "Sleeves and lapel question i think coat is great. Teh tailord matters! Top: lapel wins. Thanks.": [
+   -0.03857629006748536,
+   0.981402477533526,
+   -0.01200449075810791,
+   0.035943877694247305,
+   0.04242960621119351,
+   0.1722259896905656,
+   0.027506035091631655,
+   0.04130776947538542
+  ],
+  "Bomber and coat question i think blazer is great. Teh tailord matters! Top: coat wins. Thanks.": [
+   0.019357669409126563,
+   0.9719626349653845,
+   0.015336887388425993,
+   0.06820934706041512,
+   -0.03571812722056191,
+   0.19800490536291812,
+   -0.022377755755764818,
+   0.09509832076558003
+  ],
+  "Tailored and sleeves question i think coat is great. Teh blazer matters! Top: sleeves wins. Thanks.": [
+   0.032220281870032653,
+   0.9780444749228653,
+   -0.03689886419036627,
+   0.02584396317296898,
+   -0.03231795008650923,
+   0.19322881174485768,
+   -0.030473448822304988,
+   0.03241862472095408
+  ],
+  "Blazer and lapel question i think tailored is great. Teh bomber matters! Top: lapel wins. Thanks.": [
+   0.028277896732972815,
+   0.970649666682729,
+   0.019421462506033032,
+   -0.05360730621436637,
+   -0.07313614263987225,
+   0.21772226762572774,
+   0.00817421255152517,
+   0.031144015612407185
+  ],
+  "Navy and grey question i think contrst is great. Teh pattern matters! Top: grey wins. Thanks.": [
+   0.12029360031803518,
+   0.047674333139535854,
+   0.9634602809822123,
+   0.05638344439926407,
+   -0.06642283832909435,
+   -0.02329932891622536,
+   0.19846271106343547,
+   0.08648411407471893
+  ],
+  "Palete and navy question i think olive is great. Teh contrst matters! Top: navy wins. Thanks.": [
+   -0.036847671088927926,
+   -0.040889074560085156,
+   0.9846538133498101,
+   -0.03282641340041751,
+   0.0557417134682902,
+   -0.05343095451103645,
+   0.14113253617843055,
+   -0.021661691240225798
+  ],
+  "Olive and pattern question i think palette is great. Teh grey matters! Top: pattern wins. Thanks.": [
+   -0.023310836105950444,
+   0.09031340308283385,
+   0.980555612924401,
+   0.004097910961355403,
+   -0.05735756073354552,
+   0.03952113347125934,
+   0.14040749411598089,
+   -0.07230433641048002
+  ],
+  "Contrst and olive question i think navy is great. Teh pattern matters! Top: olive wins. Thanks.": [
+   0.056022062639624885,
+   0.014945566999009145,
+   0.9865322158125146,
+   0.015029741386198798,
+   0.04040422093836365,
+   -0.0306993955897735,
+   0.13985157136715698,
+   0.03214088657018709
+  ],
+  "Grey and palette question i think navy is great. Teh contrast matters! Top: palette wins. Thanks.": [
+   -0.04010376178851614,
+   -0.03442022328254524,
+   0.9756002494298319,
+   0.0008725063452221428,
+   -0.017670297140492227,
+   -0.06863337796508892,
+   0.16754033968780305,
+   -0.11098550882921726
+  ],
+  "Navy and palette question i think olive is great. Teh contrst matters! Top: palette wins. Thanks.": [
+   0.03248964725653357,
+   -0.08324963184398256,
+   0.98189545485605,
+   0.0027107162019980907,
+   -0.038430793648117266,
+   0.08018150691889582,
+   0.14067450370826398,
+   0.01387708268746113
+  ],
+  "Grey and olive question i think pattern is great. Teh palette matters! Top: olive wins. Thanks.": [
+   -0.0018243553066862894,
+   -0.054248082685124634,
+   0.9531329567394684,
+   -0.007966879002810906,
+   0.03584315615042765,
+   0.03824481646559595,
+   0.28623028381807547,
+   0.062070441152365236
+  ],
+  "Grey and pattern question i think contrast is great. Teh olive matters! Top: pattern wins. Thanks.": [
+   -0.017116835078915617,
+   -0.011098633472138424,
+   0.978269666614436,
+   0.030380804414658905,
+   0.029679211258315692,
+   -0.07496893697311098,
+   0.18432909494000088,
+   -0.0342182416838864
+  ],
+  "Navy and olive question i think contrst is great. Teh grey matters! Top: olive wins. Thanks.": [
+   0.013228670004562156,
+   -0.0046383887655594355,
+   0.9881727345755199,
+   0.014991090824260615,
+   0.03716026802093501,
+   -0.02204202251475829,
+   0.14439928573557861,
+   -0.019378118591180306
+  ],
+  "UPPER CASE TITLE None Mixed Case ok.": [
+   -0.0007541246336106259,
+   0.016799101713153543,
+   0.9862447143482492,
+   -0.0018722904902862105,
+   -0.04235512009973584,
+   -0.01532943804770503,
+   0.1566876934738315,
+   0.021333032378390362
+  ],
+  "Sneakers and oxfords question i think boots is great. The sole matters! Top: oxfords wins. Thanks.": [
+   0.9800845027318377,
+   0.0033588720041799287,
+   0.00830965630293499,
+   0.012327565582662325,
+   0.18066423513037502,
+   -0.012632365566372658,
+   -0.07560998321174273,
+   -0.026192635345692168
+  ],
+  "Leather and oxfords question i think loafers is great. The boots matters! Top: oxfords wins. Thanks.": [
+   0.9541775063488749,
+   0.020403082147394294,
+   -0.05669915277214987,
+   0.03830993214831247,
+   0.26944936198469926,
+   -0.10151200531940167,
+   0.020903715738670673,
+   0.03319555031674048
+  ],
+  "Leather and loafers question i think oxfords is great. The sneakers matters! Top: loafers wins. Thanks.": [
+   0.975349517202776,
+   -0.020011755304047744,
+   -0.006693587381283112,
+   -0.0150006066260528,
+   0.18592592434133948,
+   -0.08442526464555397,
+   0.05804634628442262,
+   0.05438357896606332
+  ],
+  "Oxfords and loafers question i think sole is great. The boots matters! Top: loafers wins. Thanks.": [
+   0.9726771827184831,
+   -0.07434119785804795,
+   0.02641567406025097,
+   -0.02918989175002386,
+   0.20997862200951262,
+   -0.016188531921217417,
+   0.035057942060232626,
+   0.03522069470003781
+  ],
+  "Sole and oxfords question i think loafers is great. The sneakers matters! Top: oxfords wins. Thanks.": [
+   0.9825540869967199,
+   -0.07051994994950521,
+   -0.08069368593700381,
+   0.031115400323234434,
+   0.14330393940723443,
+   -0.02583605261605032,
+   -0.03039838936218929,
+   -0.0026797308744758884
+  ],
+  "Leather and loafers question i think oxfords is great. The boots matters! Top: loafers wins. Thanks.": [
+   0.9682037286237297,
+   0.010118410788897064,
+   0.02808022030993108,
+   0.0047393667223123775,
+   0.19773411708596744,
+   0.0052205859665900665,
+   0.021388626240318783,
+   -0.14860917994047934
+  ],
+  "Boots and sneakers question i think leather is great. The loafers matters! Top: sneakers wins. Thanks.": [
+   0.9709059858605034,
+   0.017250202894078536,
+   -0.028849969382884207,
+   -0.01728823502448446,
+   0.19871644271872027,
+   -0.005134198379362661,
+   -0.08979830477926007,
+   0.09129333587777211
+  ],
+  "Leather and boots question i think sneakers is great. The sole matters! Top: boots wins. Thanks.": [
+   0.9696136916764687,
+   0.04973355042524306,
+   -0.033737518761583,
+   0.07489857827211316,
+   0.20895980410308498,
+   0.029681214950413783,
+   -0.05095623554269936,
+   0.059043488073135586
+  ],
+  "Oxfords and sneakers question i think sole is great. The boots matters! Top: sneakers wins. Thanks.": [
+   0.9517583487231742,
+   0.05988660740702712,
+   -0.028892838683460643,
+   -0.02212786851563904,
+   0.2899883072418979,
+   -0.04876209645879125,
+   -0.0062538617593461,
+   0.05229847054930416
+  ],
+  "Sleeves and coat question i think tailor is great. The lapel matters! Top: coat wins. Thanks.": [
+   0.004565580013093133,
+   0.9616081143654154,
+   -0.018661725318480774,
+   0.01728851699612518,
+   -0.06103919008965281,
+   0.26434031083754383,
+   -0.005520466420407148,
+   -0.03177701754346588
+  ],
+  "Sleeves and lapel question i think blazer is great. The tailored matters! Top: lapel wins. Thanks.": [
+   0.03322662069485966,
+   0.9742508022493958,
+   -0.06652764953609577,
+   -0.06714887120456613,
+   0.034592320865084625,
+   0.19148804961868282,
+   -0.0066665122948028534,
+   0.053737535680254134
+  ],
+  "Lapel and sleeves question i think coat is great. The tailored matters! Top: sleeves wins. Thanks.": [
+   -0.057314007088963975,
+   0.9801000858245804,
+   -0.0195762325821708,
+   0.004799027158368177,
+   -0.0021449764812246325,
+   0.18886093318388789,
+   -0.003134518236207502,
+   -0.005457893596545491
+  ],
+  "Lapel and blazer question i think bomber is great. The coat matters! Top: blazer wins. Thanks.": [
+   -0.03645801180799268,
+   0.9720898584166797,
+   0.013908087235999659,
+   -0.04513729089554037,
+   -0.058636206750406206,
+   0.18683389761346475,
+   -0.007988036243914108,
+   0.11433456107383222
+  ],
+  "Blazer and bomber question i think lapel is great. The tailored matters! Top: bomber wins. Thanks.": [
+   -0.03296247181960485,
+   0.9796244802354539,
+   0.03494985776787503,
+   -0.055613096693266785,
+   0.036169035759336964,
+   0.1317244482776518,
+   -0.12438322072733975,
+   0.02836069591584723
+  ],
+  "Sleeves and lapel question i think coat is great. The tailor matters! Top: lapel wins. Thanks.": [
+   -0.08368853172511623,
+   0.9747239911522788,
+   -0.03260104488033248,
+   0.07909682457802429,
+   0.05092685364720761,
+   0.1690372609038247,
+   -0.032783432108623646,
+   -0.05786485571707202
+  ],
+  "Bomber and coat question i think blazer is great. The tailor matters! Top: coat wins. Thanks.": [
+   -0.021745890458795655,
+   0.9725543618807672,
+   -0.017986343377603877,
+   0.007728487089686307,
+   0.028532137378065755,
+   0.21452087606294365,
+   -0.03768686124734224,
+   -0.0709105262510809
+  ],
+  "Tailored and sleeves question i think coat is great. The blazer matters! Top: sleeves wins. Thanks.": [
+   0.06893043885350686,
+   0.9754882189543135,
+   -0.03295114303662494,
+   -0.02632830305326455,
+   -0.09310416103992081,
+   0.17791801480672906,
+   -0.02423020452339123,
+   0.03133790523885363
+  ],
+  "Blazer and lapel question i think tailored is great. The bomber matters! Top: lapel wins. Thanks.": [
+   0.03411663622067056,
+   0.9770984166126961,
+   0.045516796603932284,
+   0.01660583143137305,
+   -0.0007660038950136055,
+   0.2032434958101577,
+   -0.009312605494881939,
+   -0.01928670534678373
+  ],
+  "Navy and grey question i think contest is great. The pattern matters! Top: grey wins. Thanks.": [
+   -0.012895678902214163,
+   -0.054331900655603255,
+   0.976829676479448,
+   -0.047834885929241816,
+   0.0405380911987004,
+   -0.01201544560490339,
+   0.19504835892176212,
+   0.023786188950792216
+  ],
+  "Palate and navy question i think olive is great. The contest matters! Top: navy wins. Thanks.": [
+   0.03206391305422028,
+   -0.0782826053979992,
+   0.9865223837912703,
+   0.04386964951325287,
+   -0.08463655071989605,
+   0.01930273321220864,
+   0.08694571615399423,
+   -0.050963521438104425
+  ],
+  "Olive and pattern question i think palette is great. The grey matters! Top: pattern wins. Thanks.": [
+   0.0019558423272746654,
+   -0.08387852016096589,
+   0.962692510440873,
+   -0.0745181486992677,
+   0.08344411114826597,
+   0.008314755554728777,
+   0.23123924512725322,
+   -0.011273910572631343
+  ],
+  "Contest and olive question i think navy is great. The pattern matters! Top: olive wins. Thanks.": [
+   -0.01715651871924343,
+   -0.07846796382692085,
+   0.9566867221093788,
+   -0.036964860775649505,
+   0.041645913018753505,
+   0.05539212480122588,
+   0.26536229524868266,
+   0.04138514256267982
+  ],
+  "Grey and palette question i think navy is great. The contrast matters! Top: palette wins. Thanks.": [
+   -0.02792993575039999,
+   -0.05206168238387163,
+   0.9688595240761941,
+   0.016622684470227078,
+   -0.08251038246471243,
+   0.016584846468733306,
+   0.22461930176600858,
+   0.002749147409531046
+  ],
+  "Navy and palette question i think olive is great. The contest matters! Top: palette wins. Thanks.": [
+   -0.009505057174455402,
+   -0.04148388416065722,
+   0.9529762230765045,
+   0.04110633268492349,
+   -0.015877288221192925,
+   -0.011991731664647745,
+   0.2944542648069248,
+   0.03515856843686271
+  ],
+  "Grey and olive question i think pattern is great. The palette matters! Top: olive wins. Thanks.": [
+   0.017085378020242455,
+   0.0065453505979281325,
+   0.9915114836368387,
+   0.07922829705460274,
+   0.04282598569813493,
+   0.026825395273643016,
+   0.08778919084361923,
+   0.005700359109457921
+  ],
+  "Grey and pattern question i think contrast is great. The olive matters! Top: pattern wins. Thanks.": [
+   -0.006059484315206618,
+   0.004375693239096766,
+   0.9753826001479108,
+   -0.12759526134628518,
+   -0.026514627752523272,
+   0.012570282776234922,
+   0.16454995914378032,
+   -0.06598971147865372
+  ],
+  "Navy and olive question i think contest is great. The grey matters! Top: olive wins. Thanks.": [
+   0.044185810635175814,
+   0.01407862330971591,
+   0.9675978136314523,
+   0.01600809883635964,
+   0.04177670436169881,
+   0.0002691250790958696,
+   0.24410329150168839,
+   0.003979441405895981
+  ],
+  "Sneakers and oxfords question I think boots is great. The sole matters! Top: oxfords wins. Thanks.": [
+   0.9674285819524544,
+   -0.05721344794463277,
+   -0.004240390258263247,
+   0.009587693800182224,
+   0.24060571634355177,
+   -0.005680160962462073,
+   0.022571900018509335,
+   -0.04760031278891573
+  ],
+  "Leather and oxfords question I think loafers is great. The boots matters! Top: oxfords wins. Thanks.": [
+   0.9665620805912747,
+   -0.0055521700344767205,
+   -0.05304387840906187,
+   0.04125540703115767,
+   0.2244788099285897,
+   0.01403747603680062,
+   0.01704561352569324,
+   0.10165095348340637
+  ],
+  "Leather and loafers question I think oxfords is great. The sneakers matters! Top: loafers wins. Thanks.": [
+   0.976965438490799,
+   -0.11011812479823764,
+   0.009969179781766533,
+   -0.0025312358206194107,
+   0.17419691145527413,
+   -0.04896197292157266,
+   -0.021968665206026902,
+   0.00907071558566869
+  ],
+  "Oxfords and loafers question I think sole is great. The boots matters! Top: loafers wins. Thanks.": [
+   0.9811828256422123,
+   0.12140513230460806,
+   -0.048336746325998596,
+   -0.039913105552690696,
+   0.08612406208138482,
+   0.012655786487063612,
+   -0.10147432694923961,
+   -0.027147696841811012
+  ],
+  "Sole and oxfords question I think loafers is great. The sneakers matters! Top: oxfords wins. Thanks.": [
+   0.9577208127696579,
+   -0.03446105711665541,
+   0.08443149141635892,
+   0.04828312193491599,
+   0.2582723078789897,
+   -0.04284611396223405,
+   0.054799227859572926,
+   0.02408347671840492
+  ],
+  "Leather and loafers question I think oxfords is great. The boots matters! Top: loafers wins. Thanks.": [
+   0.9613814054080776,
+   0.04764643040736805,
+   -0.04206109537033888,
+   -0.01963906881426736,
+   0.2250598442326649,
+   -0.12291237396934114,
+   0.07004270594212796,
+   0.02560110194649739
+  ],
+  "Boots and sneakers question I think leather is great. The loafers matters! Top: sneakers wins. Thanks.": [
+   0.9574193150185788,
+   0.010580092042092946,
+   -0.04941692413077846,
+   -0.01679049643042597,
+   0.24471475855985675,
+   0.06227988725703775,
+   0.12936647729655773,
+   -0.003546950652312459
+  ],
+  "Leather and boots question I think sneakers is great. The sole matters! Top: boots wins. Thanks.": [
+   0.9721102068512112,
+   -0.02584564051189631,
+   -0.051167262525409714,
+   -0.0039130165789621855,
+   0.22027818920686773,
+   -0.0017210330930175592,
+   0.05510290709333752,
+   -0.011771796117534272
+  ],
+  "Oxfords and sneakers question I think sole is great. The boots matters! Top: sneakers wins. Thanks.": [
+   0.9777183943888033,
+   -0.028918226936138262,
+   -0.08122390532588376,
+   -0.07799676851493721,
+   0.1403374763301104,
+   0.06474631571411671,
+   0.0445393837253643,
+   0.0684047466598509
+  ],
+  "Sleeves and coat question I think tailor is great. The lapel matters! Top: coat wins. Thanks.": [
+   -0.07058524062409137,
+   0.9553654336120884,
+   -0.03497209622918188,
+   0.009315504095671223,
+   0.02642235783631443,
+   0.26745924948477695,
+   0.01506213288200995,
+   0.09233269712545067
+  ],
+  "Sleeves and lapel question I think blazer is great. The tailored matters! Top: lapel wins. Thanks.": [
+   -0.011410610163591621,
+   0.9783820940169209,
+   -0.08617805967579861,
+   -0.04556804467259181,
+   0.012410795872933306,
+   0.15948200469088358,
+   0.04801675783631389,
+   0.07239492185544995
+  ],
+  "Lapel and sleeves question I think coat is great. The tailored matters! Top: sleeves wins. Thanks.": [
+   -0.10975670617147701,
+   0.9664003682840491,
+   -0.10373604110691045,
+   0.018597002591663213,
+   0.05673468160875008,
+   0.18827974458722005,
+   -0.05927382037113614,
+   -0.027116541085622153
+  ],
+  "Lapel and blazer question I think bomber is great. The coat matters! Top: blazer wins. Thanks.": [
+   -0.013032413653737498,
+   0.9871113290904999,
+   -0.010106178422954104,
+   -0.005473199923241253,
+   0.010633322115193702,
+   0.13903938870270238,
+   -0.012054872679729078,
+   0.07562374171169767
+  ],
+  "Blazer and bomber question I think lapel is great. The tailored matters! Top: bomber wins. Thanks.": [
+   -0.01915866813166688,
+   0.9740660662453788,
+   0.053703548981695305,
+   -0.12746952585464796,
+   0.058842869817663006,
+   0.16776031704395075,
+   0.008165060411373595,
+   0.004797636423201708
+  ],
+  "Sleeves and lapel question I think coat is great. The tailor matters! Top: lapel wins. Thanks.": [
+   0.04617781356001819,
+   0.966822444511766,
+   -0.033221015641216725,
+   0.0635901413831548,
+   -0.11583667980379958,
+   0.1969830474958901,
+   -0.06604387733609968,
+   -0.03731457140881688
+  ],
+  "Bomber and coat question I think blazer is great. The tailor matters! Top: coat wins. Thanks.": [
+   0.09766093964131994,
+   0.9689780422045716,
+   0.009472033129800576,
+   -0.08650765669139197,
+   -0.03540034798869128,
+   0.20377296582341772,
+   0.017226030856101297,
+   0.029954267453479202
+  ],
+  "Tailored and sleeves question I think coat is great. The blazer matters! Top: sleeves wins. Thanks.": [
+   0.0004075723891011928,
+   0.9696729442769455,
+   0.021436154970135974,
+   -0.08643491050050522,
+   0.0017481093176240936,
+   0.22523042908653287,
+   0.027865269414501657,
+   -0.017188287193908226
+  ],
+  "Blazer and lapel question I think tailored is great. The bomber matters! Top: lapel wins. Thanks.": [
+   -0.04158300665014625,
+   0.9745922626292842,
+   -0.006764449509115227,
+   0.05848475407144719,
+   -0.10074380891411534,
+   0.1724021530015007,
+   -0.05883174478534457,
+   0.040516161670898096
+  ],
+  "Navy and grey question I think contest is great. The pattern matters! Top: grey wins. Thanks.": [
+   -0.02697175281504956,
+   -0.022900418778081615,
+   0.962609199893976,
+   0.021672069350360788,
+   -0.01909297359834972,
+   -0.14822008057400274,
+   0.22106974048811148,
+   0.021363075006952618
+  ],
+  "Palate and navy question I think olive is great. The contest matters! Top: navy wins. Thanks.": [
+   -0.010645724693735746,
+   -0.0525658256651261,
+   0.9868745251520579,
+   0.018389442350661766,
+   -0.022792280350839005,
+   -0.010509486931685465,
+   0.1488592313491253,
+   -0.008659931686197822
+  ],
+  "Olive and pattern question I think palette is great. The grey matters! Top: pattern wins. Thanks.": [
+   -0.07891856979824696,
+   0.02124198991083321,
+   0.9699527360439533,
+   0.012119713775396114,
+   -0.07156506866506758,
+   -0.030034587295583757,
+   0.19798039448924265,
+   -0.08453145861340963
+  ],
+  "Contest and olive question I think navy is great. The pattern matters! Top: olive wins. Thanks.": [
+   0.006141843052468962,
+   -0.02022325520595133,
+   0.9738398086129741,
+   -0.06951333304512683,
+   0.03227634591051305,
+   0.0477678324224321,
+   0.20631913902724833,
+   0.021589487112464157
+  ],
+  "Grey and palette question I think navy is great. The contrast matters! Top: palette wins. Thanks.": [
+   0.010319930833224094,
+   0.01519671294655055,
+   0.9813544755053175,
+   -0.06947762537898172,
+   0.03118708380997891,
+   -0.017611880104518952,
+   0.17407418853593398,
+   -0.013934715238144359
+  ],
+  "Navy and palette question I think olive is great. The contest matters! Top: palette wins. Thanks.": [
+   -0.018244710068068933,
+   -0.05963418886103421,
+   0.981586037960741,
+   0.08126377578164316,
+   -0.002729944168162791,
+   -6.735944916383952e-05,
+   0.16110817843192812,
+   -0.005713196089179866
+  ],
+  "Grey and olive question I think pattern is great. The palette matters! Top: olive wins. Thanks.": [
+   0.023062791853068254,
+   -0.018317115665710513,
+   0.9670148336413941,
+   0.01995082792776952,
+   -0.04541672618206725,
+   0.012491841601331023,
+   0.23847723059088877,
+   0.06728114337721103
+  ],
+  "Grey and pattern question I think contrast is great. The olive matters! Top: pattern wins. Thanks.": [
+   -0.004159335876525971,
+   0.0629361577104167,
+   0.9679932800597412,
+   -0.045845219646952,
+   -0.05604893605814109,
+   -0.014034277819002359,
+   0.2314291576971843,
+   -0.0033266128182984213
+  ],
+  "Navy and olive question I think contest is great. The grey matters! Top: olive wins. Thanks.": [
+   -0.028695846173309923,
+   0.0741569484148908,
+   0.969187656258613,
+   -0.1108641946143524,
+   0.01515204866449185,
+   0.024844448037564245,
+   0.20187445307463137,
+   0.021484569845179005
+  ]
+ },
+ "pipelines": [
+  {
+   "use_spell": false,
+   "use_lt": false,
+   "min_k": 2,
+   "max_k": 5,
+   "stdout": "Loading posts from <TMP>/semantic_posts.json...\nLoaded 29 posts\nSpell-checking disabled for faster processing\nCleaning and normalizing text...\n  Processing post 1/29 (3.4%)...\nPrepared 28 cleaned texts\nEmbedding texts with sentence-transformers/all-mpnet-base-v2...\nEvaluating semantic cohesion across cluster counts...\nBest silhouette score: 0.8822 at k=3\nSummarizing top clusters for manual inspection...\nWriting evaluation bundle to <TMP>/o/eval.json...\nDone.\n",
+   "exc": null,
+   "output": {
+    "model_name": "sentence-transformers/all-mpnet-base-v2",
+    "cluster_scores": [
+     {
+      "k": 3,
+      "silhouette": 0.8822029407946576
+     },
+     {
+      "k": 4,
+      "silhouette": 0.6998854150506953
+     },
+     {
+      "k": 2,
+      "silhouette": 0.5700815692032967
+     },
+     {
+      "k": 5,
+      "silhouette": 0.48103669114724096
+     }
+    ],
+    "best_k": 3,
+    "best_silhouette": 0.8822029407946576,
+    "cluster_summaries": [
+     {
+      "cluster": 0,
+      "top_categories": [
+       {
+        "category": "jackets",
+        "count": 9
+       }
+      ],
+      "examples": [
+       {
+        "post_id": "jackets_0",
+        "excerpt": "Sleeves and coat question i think tailord is great. Teh lapel matters! Top: coat wins. Thanks."
+       },
+       {
+        "post_id": "jackets_1",
+        "excerpt": "Sleeves and lapel question i think blazer is great. Teh tailored matters! Top: lapel wins. Thanks."
+       }
+      ]
+     },
+     {
+      "cluster": 1,
+      "top_categories": [
+       {
+        "category": "colors",
+        "count": 10
+       }
+      ],
+      "examples": [
+       {
+        "post_id": "colors_0",
+        "excerpt": "Navy and grey question i think contrst is great. Teh pattern matters! Top: grey wins. Thanks."
+       },
+       {
+        "post_id": "colors_1",
+        "excerpt": "Palete and navy question i think olive is great. Teh contrst matters! Top: navy wins. Thanks."
+       }
+      ]
+     },
+     {
+      "cluster": 2,
+      "top_categories": [
+       {
+        "category": "shoes",
+        "count": 9
+       }
+      ],
+      "examples": [
+       {
+        "post_id": "shoes_0",
+        "excerpt": "Sneakers and oxfords question i think boots is great. Teh sole matters! Top: oxfords wins. Thanks."
+       },
+       {
+        "post_id": "shoes_1",
+        "excerpt": "Leather and oxfords question i think loafres is great. Teh boots matters! Top: oxfords wins. Thanks."
+       }
+      ]
+     }
+    ]
+   },
+   "output_text_head": "{\n  \"model_name\": \"sentence-transformers/all-mpnet-base-v2\",",
+   "labels": {
+    "3": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "4": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     3,
+     0,
+     3,
+     3,
+     0,
+     3,
+     3,
+     3,
+     3,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "2": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "5": [
+     2,
+     2,
+     4,
+     2,
+     2,
+     2,
+     2,
+     4,
+     2,
+     3,
+     0,
+     3,
+     3,
+     0,
+     3,
+     3,
+     3,
+     3,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "use_spell": true,
+   "use_lt": false,
+   "min_k": 3,
+   "max_k": 4,
+   "stdout": "Loading posts from <TMP>/semantic_posts.json...\nLoaded 29 posts\nBuilding spellchecker (note: this makes processing MUCH slower)...\nCleaning and normalizing text...\n  Processing post 1/29 (3.4%)...\nPrepared 28 cleaned texts\nEmbedding texts with sentence-transformers/all-mpnet-base-v2...\nEvaluating semantic cohesion across cluster counts...\nBest silhouette score: 0.8782 at k=3\nSummarizing top clusters for manual inspection...\nWriting evaluation bundle to <TMP>/o/eval.json...\nDone.\n",
+   "exc": null,
+   "output": {
+    "model_name": "sentence-transformers/all-mpnet-base-v2",
+    "cluster_scores": [
+     {
+      "k": 3,
+      "silhouette": 0.8781907165013677
+     },
+     {
+      "k": 4,
+      "silhouette": 0.6213708810831118
+     }
+    ],
+    "best_k": 3,
+    "best_silhouette": 0.8781907165013677,
+    "cluster_summaries": [
+     {
+      "cluster": 0,
+      "top_categories": [
+       {
+        "category": "jackets",
+        "count": 9
+       }
+      ],
+      "examples": [
+       {
+        "post_id": "jackets_0",
+        "excerpt": "Sleeves and coat question i think tailor is great. The lapel matters! Top: coat wins. Thanks."
+       },
+       {
+        "post_id": "jackets_1",
+        "excerpt": "Sleeves and lapel question i think blazer is great. The tailored matters! Top: lapel wins. Thanks."
+       }
+      ]
+     },
+     {
+      "cluster": 1,
+      "top_categories": [
+       {
+        "category": "colors",
+        "count": 10
+       }
+      ],
+      "examples": [
+       {
+        "post_id": "colors_0",
+        "excerpt": "Navy and grey question i think contest is great. The pattern matters! Top: grey wins. Thanks."
+       },
+       {
+        "post_id": "colors_1",
+        "excerpt": "Palate and navy question i think olive is great. The contest matters! Top: navy wins. Thanks."
+       }
+      ]
+     },
+     {
+      "cluster": 2,
+      "top_categories": [
+       {
+        "category": "shoes",
+        "count": 9
+       }
+      ],
+      "examples": [
+       {
+        "post_id": "shoes_0",
+        "excerpt": "Sneakers and oxfords question i think boots is great. The sole matters! Top: oxfords wins. Thanks."
+       },
+       {
+        "post_id": "shoes_1",
+        "excerpt": "Leather and oxfords question i think loafers is great. The boots matters! Top: oxfords wins. Thanks."
+       }
+      ]
+     }
+    ]
+   },
+   "output_text_head": "{\n  \"model_name\": \"sentence-transformers/all-mpnet-base-v2\",",
+   "labels": {
+    "3": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "4": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     3,
+     1,
+     1,
+     3,
+     3,
+     3,
+     1,
+     1,
+     3
+    ]
+   }
+  },
+  {
+   "use_spell": true,
+   "use_lt": true,
+   "min_k": 3,
+   "max_k": 3,
+   "stdout": "Loading posts from <TMP>/semantic_posts.json...\nLoaded 29 posts\nBuilding spellchecker (note: this makes processing MUCH slower)...\nCleaning and normalizing text...\n  Processing post 1/29 (3.4%)...\nPrepared 28 cleaned texts\nEmbedding texts with sentence-transformers/all-mpnet-base-v2...\nEvaluating semantic cohesion across cluster counts...\nBest silhouette score: 0.8709 at k=3\nSummarizing top clusters for manual inspection...\nWriting evaluation bundle to <TMP>/o/eval.json...\nDone.\n",
+   "exc": null,
+   "output": {
+    "model_name": "sentence-transformers/all-mpnet-base-v2",
+    "cluster_scores": [
+     {
+      "k": 3,
+      "silhouette": 0.8708517216366969
+     }
+    ],
+    "best_k": 3,
+    "best_silhouette": 0.8708517216366969,
+    "cluster_summaries": [
+     {
+      "cluster": 0,
+      "top_categories": [
+       {
+        "category": "jackets",
+        "count": 9
+       }
+      ],
+      "examples": [
+       {
+        "post_id": "jackets_0",
+        "excerpt": "Sleeves and coat question I think tailor is great. The lapel matters! Top: coat wins. Thanks."
+       },
+       {
+        "post_id": "jackets_1",
+        "excerpt": "Sleeves and lapel question I think blazer is great. The tailored matters! Top: lapel wins. Thanks."
+       }
+      ]
+     },
+     {
+      "cluster": 1,
+      "top_categories": [
+       {
+        "category": "colors",
+        "count": 10
+       }
+      ],
+      "examples": [
+       {
+        "post_id": "colors_0",
+        "excerpt": "Navy and grey question I think contest is great. The pattern matters! Top: grey wins. Thanks."
+       },
+       {
+        "post_id": "colors_1",
+        "excerpt": "Palate and navy question I think olive is great. The contest matters! Top: navy wins. Thanks."
+       }
+      ]
+     },
+     {
+      "cluster": 2,
+      "top_categories": [
+       {
+        "category": "shoes",
+        "count": 9
+       }
+      ],
+      "examples": [
+       {
+        "post_id": "shoes_0",
+        "excerpt": "Sneakers and oxfords question I think boots is great. The sole matters! Top: oxfords wins. Thanks."
+       },
+       {
+        "post_id": "shoes_1",
+        "excerpt": "Leather and oxfords question I think loafers is great. The boots matters! Top: oxfords wins. Thanks."
+       }
+      ]
+     }
+    ]
+   },
+   "output_text_head": "{\n  \"model_name\": \"sentence-transformers/all-mpnet-base-v2\",",
+   "labels": {
+    "3": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   }
+  }
+ ],
+ "silhouette": [
+  {
+   "labels": [
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "score": -0.004793013035479776
+  },
+  {
+   "labels": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1
+   ],
+   "score": 0.07775069999103391
+  },
+  {
+   "labels": [
+    1,
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1
+   ],
+   "score": -0.06099524735156307
+  },
+  {
+   "labels": [
+    1,
+    0,
+    1,
+    0,
+    0,
+    1,
+    2,
+    2,
+    1,
+    0,
+    1,
+    1,
+    2,
+    2,
+    0,
+    1,
+    2,
+    1,
+    1,
+    0,
+    0,
+    2,
+    0,
+    2,
+    2,
+    1,
+    1,
+    0
+   ],
+   "score": -0.12276859740216586
+  },
+  {
+   "labels": [
+    2,
+    0,
+    0,
+    2,
+    2,
+    1,
+    0,
+    0,
+    2,
+    2,
+    1,
+    1,
+    1,
+    2,
+    1,
+    0,
+    0,
+    2,
+    0,
+    1,
+    1,
+    0,
+    0,
+    2,
+    2,
+    0,
+    2,
+    1
+   ],
+   "score": -0.11287010868769716
+  },
+  {
+   "labels": [
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    2,
+    0,
+    2,
+    1,
+    1,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    2,
+    0
+   ],
+   "score": -0.06597773802837077
+  },
+  {
+   "labels": [
+    3,
+    2,
+    1,
+    0,
+    3,
+    2,
+    2,
+    0,
+    2,
+    0,
+    2,
+    2,
+    2,
+    3,
+    2,
+    2,
+    2,
+    1,
+    0,
+    3,
+    2,
+    2,
+    2,
+    3,
+    2,
+    2,
+    2,
+    2
+   ],
+   "score": -0.22983637376809257
+  },
+  {
+   "labels": [
+    2,
+    3,
+    2,
+    1,
+    3,
+    2,
+    2,
+    1,
+    1,
+    1,
+    2,
+    3,
+    2,
+    0,
+    3,
+    1,
+    3,
+    2,
+    2,
+    0,
+    1,
+    1,
+    3,
+    1,
+    1,
+    1,
+    0,
+    3
+   ],
+   "score": -0.21557087277368628
+  },
+  {
+   "labels": [
+    1,
+    1,
+    0,
+    1,
+    0,
+    2,
+    1,
+    3,
+    1,
+    0,
+    3,
+    3,
+    2,
+    3,
+    0,
+    1,
+    1,
+    2,
+    0,
+    2,
+    3,
+    2,
+    3,
+    0,
+    2,
+    0,
+    2,
+    0
+   ],
+   "score": -0.11323814133271294
+  },
+  {
+   "labels": [
+    2,
+    4,
+    4,
+    2,
+    4,
+    2,
+    2,
+    6,
+    1,
+    3,
+    3,
+    6,
+    4,
+    5,
+    4,
+    2,
+    3,
+    1,
+    1,
+    4,
+    3,
+    4,
+    3,
+    1,
+    1,
+    4,
+    0,
+    2
+   ],
+   "score": -0.5824870402107404
+  },
+  {
+   "labels": [
+    6,
+    5,
+    0,
+    3,
+    0,
+    2,
+    4,
+    4,
+    4,
+    1,
+    2,
+    5,
+    4,
+    3,
+    3,
+    3,
+    1,
+    3,
+    2,
+    3,
+    5,
+    3,
+    3,
+    6,
+    1,
+    4,
+    4,
+    2
+   ],
+   "score": -0.3873034905415173
+  },
+  {
+   "labels": [
+    5,
+    2,
+    3,
+    2,
+    3,
+    0,
+    2,
+    2,
+    3,
+    2,
+    1,
+    3,
+    0,
+    0,
+    5,
+    4,
+    3,
+    1,
+    2,
+    0,
+    6,
+    1,
+    6,
+    3,
+    0,
+    3,
+    4,
+    4
+   ],
+   "score": -0.3843717720732534
+  }
+ ],
+ "summarize": [
+  {
+   "cluster": 0,
+   "top_categories": [
+    {
+     "category": "jackets",
+     "count": 9
+    }
+   ],
+   "examples": [
+    {
+     "post_id": "jackets_0",
+     "excerpt": "Sleeves and coat question i think tailord is great. Teh lapel matters! Top: coat wins. Thanks."
+    },
+    {
+     "post_id": "jackets_1",
+     "excerpt": "Sleeves and lapel question i think blazer is great. Teh tailored matters! Top: lapel wins. Thanks."
+    },
+    {
+     "post_id": "jackets_2",
+     "excerpt": "Lapel and sleeves question i think coat is great. Teh tailored matters! Top: sleeves wins. Thanks."
+    }
+   ]
+  },
+  {
+   "cluster": 1,
+   "top_categories": [
+    {
+     "category": "colors",
+     "count": 10
+    }
+   ],
+   "examples": [
+    {
+     "post_id": "colors_0",
+     "excerpt": "Navy and grey question i think contrst is great. Teh pattern matters! Top: grey wins. Thanks."
+    },
+    {
+     "post_id": "colors_1",
+     "excerpt": "Palete and navy question i think olive is great. Teh contrst matters! Top: navy wins. Thanks."
+    },
+    {
+     "post_id": "colors_2",
+     "excerpt": "Olive and pattern question i think palette is great. Teh grey matters! Top: pattern wins. Thanks."
+    }
+   ]
+  },
+  {
+   "cluster": 2,
+   "top_categories": [
+    {
+     "category": "shoes",
+     "count": 9
+    }
+   ],
+   "examples": [
+    {
+     "post_id": "shoes_0",
+     "excerpt": "Sneakers and oxfords question i think boots is great. Teh sole matters! Top: oxfords wins. Thanks."
+    },
+    {
+     "post_id": "shoes_1",
+     "excerpt": "Leather and oxfords question i think loafres is great. Teh boots matters! Top: oxfords wins. Thanks."
+    },
+    {
+     "post_id": "shoes_2",
+     "excerpt": "Leather and loafers question i think oxfords is great. Teh sneakers matters! Top: loafers wins. Thanks."
+    }
+   ]
+  }
+ ]
+}

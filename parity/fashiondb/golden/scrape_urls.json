@@ -1,0 +1,41 @@
+{
+ "name": "scrape_urls",
+ "setup": {},
+ "write": {
+  "urls.txt": "{BASE}/guide/suits\n\n{BASE}/tips-for-ties?ref=x\n{BASE}/nonexistent\n{BASE}/broken-how\n{BASE}/empty-tips\n{BASE}/rules/shoes\n"
+ },
+ "http": "web",
+ "env": {
+  "FASHIONDB_EXTRACTOR": "stub"
+ },
+ "steps": [
+  {
+   "rust": [
+    "beans",
+    "scrape",
+    "urls.txt",
+    "data/raw.json"
+   ],
+   "exit": 0,
+   "stdout": "Scraped 6 URLs: 2 success, 4 fail\nExtracted 10 rules\n"
+  }
+ ],
+ "files": {
+  "data/raw.json": {
+   "kind": "text",
+   "text": "{\n  \"rules\": [\n    {\n      \"rule_text\": \"The Complete Suit Fit Guide for Every Man A suit jacket should always fit snugly across the shoulders without any pulling at the seams.\",\n      \"rule_type\": \"general\",\n      \"quality_score\": 8,\n      \"word_count\": 24,\n      \"sources\": [\n        {\n          \"url\": \"http://<HOST>/guide/suits\",\n          \"domain\": \"<HOST>\"\n        }\n      ]\n    },\n    {\n      \"rule_text\": \"Never button the bottom button of a suit jacket under any circumstances.\",\n      \"rule_type\": \"general\",\n      \"quality_score\": 8,\n      \"word_count\": 12,\n      \"sources\": [\n        {\n          \"url\": \"http://<HOST>/guide/suits\",\n          \"domain\": \"<HOST>\"\n        }\n      ]\n    },\n    {\n      \"rule_text\": \"Always match your belt leather to your shoe leather for a polished look.\",\n      \"rule_type\": \"general\",\n      \"quality_score\": 8,\n      \"word_count\": 13,\n      \"sources\": [\n        {\n          \"url\": \"http://<HOST>/guide/suits\",\n          \"domain\": \"<HOST>\"\n        }\n      ]\n    },\n    {\n      \"rule_text\": \"Avoid wide lapels with a slim tie because the proportions clash.\",\n      \"rule_type\": \"general\",\n      \"quality_score\": 8,\n      \"word_count\": 11,\n      \"sources\": [\n        {\n          \"url\": \"http://<HOST>/guide/suits\",\n          \"domain\": \"<HOST>\"\n        }\n      ]\n    },\n    {\n      \"rule_text\": \"The tie must reach the middle of the belt buckle and no further down.\",\n      \"rule_type\": \"general\",\n      \"quality_score\": 8,\n      \"word_count\": 14,\n      \"sources\": [\n        {\n          \"url\": \"http://<HOST>/guide/suits\",\n          \"domain\": \"<HOST>\"\n        }\n      ]\n    },\n    {\n      \"rule_text\": \"Shirt cuffs should extend half an inch beyond the jacket sleeve \\u2014 this is a must.\",\n      \"rule_type\": \"general\",\n      \"quality_score\": 8,\n      \"word_count\": 16,\n      \"sources\": [\n        {\n          \"url\": \"http://<HOST>/guide/suits\",\n          \"domain\": \"<HOST>\"\n        }\n      ]\n    },\n    {\n      \"rule_text\": \"Always choose a tie width that matches your lapel width for balance.\",\n      \"rule_type\": \"general\",\n      \"quality_score\": 8,\n      \"word_count\": 12,\n      \"sources\": [\n        {\n          \"url\": \"http://<HOST>/tips-for-ties?ref=x\",\n          \"domain\": \"<HOST>\"\n        }\n      ]\n    },\n    {\n      \"rule_text\": \"Never wear a tie that ends above the belt buckle on a suit.\",\n      \"rule_type\": \"general\",\n      \"quality_score\": 8,\n      \"word_count\": 13,\n      \"sources\": [\n        {\n          \"url\": \"http://<HOST>/tips-for-ties?ref=x\",\n          \"domain\": \"<HOST>\"\n        }\n      ]\n    },\n    {\n      \"rule_text\": \"Pair a dark navy tie with a white shirt and a charcoal suit for interviews, avoid loud patterns.\",\n      \"rule_type\": \"general\",\n      \"quality_score\": 8,\n      \"word_count\": 18,\n      \"sources\": [\n        {\n          \"url\": \"http://<HOST>/tips-for-ties?ref=x\",\n          \"domain\": \"<HOST>\"\n        }\n      ]\n    },\n    {\n      \"rule_text\": \"You should avoid novelty ties at formal events because they look unserious.\",\n      \"rule_type\": \"general\",\n      \"quality_score\": 8,\n      \"word_count\": 12,\n      \"sources\": [\n        {\n          \"url\": \"http://<HOST>/tips-for-ties?ref=x\",\n          \"domain\": \"<HOST>\"\n        }\n      ]\n    }\n  ],\n  \"stats\": {\n    \"success\": 2,\n    \"fail\": 4,\n    \"total_rules\": 10\n  }\n}"
+  }
+ },
+ "listing": [
+  "data/raw.json",
+  "urls.txt"
+ ],
+ "requests": [
+  "GET /guide/suits ua=Mozilla/5.0 auth= body=",
+  "GET /tips-for-ties?ref=x ua=Mozilla/5.0 auth= body=",
+  "GET /nonexistent ua=Mozilla/5.0 auth= body=",
+  "GET /broken-how ua=Mozilla/5.0 auth= body=",
+  "GET /empty-tips ua=Mozilla/5.0 auth= body=",
+  "GET /rules/shoes ua=Mozilla/5.0 auth= body="
+ ]
+}

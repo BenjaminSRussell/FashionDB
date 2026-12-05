@@ -1,0 +1,22 @@
+{
+ "name": "run_usage_error",
+ "setup": {},
+ "write": {},
+ "http": null,
+ "env": {
+  "FASHIONDB_EXTRACTOR": "stub"
+ },
+ "steps": [
+  {
+   "rust": [
+    "beans",
+    "bogus"
+   ],
+   "exit": 1,
+   "stdout": "\nBeans - Fashion Rule Extraction Pipeline\n\nCommands:\n  scrape <urls_file> <output>       Scrape URLs and extract rules\n  distill <results_dir> <output>    Deduplicate and merge rules\n  validate <db_file>                Validate rule quality\n  filter <db_file> <output>         Filter out invalid rules\n  full <urls_file>                  Run full pipeline\n\nExamples:\n  python run.py scrape test_urls.txt data/rules.json\n  python run.py full test_urls.txt\n\n"
+  }
+ ],
+ "files": {},
+ "listing": [],
+ "requests": null
+}
