@@ -1,0 +1,6 @@
+[package]
+name = "fashiondb"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]

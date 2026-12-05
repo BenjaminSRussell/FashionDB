@@ -54,3 +54,8 @@ config/*.secret.ini
 **/__pycache__/
 *.py[cod]
 .Python
+/target/
+!parity/**/*.json
+!parity/**/*.jsonl
+!parity/**/*.csv
+!parity/**/*.db
