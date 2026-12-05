@@ -1,0 +1,1267 @@
+{
+ "sample_seed7": {
+  "fixture": "reddit_comments_sample.json",
+  "args": [
+   "--seed",
+   "7"
+  ],
+  "rc": 0,
+  "stdout": "95af2b577508cbd9 -> rules (0.9000)\nc3c6ef8dbfced9a1 -> rules (0.9000)\n52addd9e9ac4ee82 -> rules (0.1000)\n3f63e34c8bd16fda -> rules (0.9000)\n",
+  "stderr_prefix": "",
+  "out": "{\"comment_sha\": \"95af2b577508cbd9\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"c3c6ef8dbfced9a1\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"52addd9e9ac4ee82\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"3f63e34c8bd16fda\", \"label\": \"rules\", \"score\": 0.9}\n"
+ },
+ "sample_default": {
+  "fixture": "reddit_comments_sample.json",
+  "args": [],
+  "rc": 0,
+  "stdout": "c3c6ef8dbfced9a1 -> rules (0.9000)\n3f63e34c8bd16fda -> rules (0.9000)\n52addd9e9ac4ee82 -> rules (0.1000)\n95af2b577508cbd9 -> rules (0.9000)\n",
+  "stderr_prefix": "",
+  "out": "{\"comment_sha\": \"c3c6ef8dbfced9a1\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"3f63e34c8bd16fda\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"52addd9e9ac4ee82\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"95af2b577508cbd9\", \"label\": \"rules\", \"score\": 0.9}\n"
+ },
+ "sample_n3_seed1": {
+  "fixture": "reddit_comments_sample.json",
+  "args": [
+   "--seed",
+   "1",
+   "--num-samples",
+   "3"
+  ],
+  "rc": 0,
+  "stdout": "52addd9e9ac4ee82 -> rules (0.1000)\n95af2b577508cbd9 -> rules (0.9000)\nc3c6ef8dbfced9a1 -> rules (0.9000)\n",
+  "stderr_prefix": "",
+  "out": "{\"comment_sha\": \"52addd9e9ac4ee82\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"95af2b577508cbd9\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"c3c6ef8dbfced9a1\", \"label\": \"rules\", \"score\": 0.9}\n"
+ },
+ "big_seed42": {
+  "fixture": "zsc_big.json",
+  "args": [],
+  "rc": 0,
+  "stdout": "82663b229de6a788 -> rules (0.1000)\nbb6ab57e25f6e45e -> advice (0.8500)\n7b336f5b75074acd -> rules (0.9000)\n1e0937247f72652c -> rules (0.1000)\n0e8c85ed30ef1228 -> rules (0.1000)\nd9760394a0c9354d -> rules (0.9000)\n96d23e0d0c024958 -> advice (0.8500)\nd49cb33babb242a6 -> rules (0.1000)\n1e0937247f72652c -> rules (0.1000)\n1056cd44d87448e6 -> rules (0.9000)\n",
+  "stderr_prefix": "",
+  "out": "{\"comment_sha\": \"82663b229de6a788\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"bb6ab57e25f6e45e\", \"label\": \"advice\", \"score\": 0.85}\n{\"comment_sha\": \"7b336f5b75074acd\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"1e0937247f72652c\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"0e8c85ed30ef1228\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"d9760394a0c9354d\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"96d23e0d0c024958\", \"label\": \"advice\", \"score\": 0.85}\n{\"comment_sha\": \"d49cb33babb242a6\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"1e0937247f72652c\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"1056cd44d87448e6\", \"label\": \"rules\", \"score\": 0.9}\n"
+ },
+ "big_seed0_n25": {
+  "fixture": "zsc_big.json",
+  "args": [
+   "--seed",
+   "0",
+   "--num-samples",
+   "25"
+  ],
+  "rc": 0,
+  "stdout": "b9da574be9c9d4f0 -> rules (0.1000)\nb6ea9ce8e0426d69 -> advice (0.8500)\n6dfdbcbc629ecb9b -> rules (0.9000)\ne000aa9665981a04 -> rules (0.9000)\nf72d10363f9fe4fc -> rules (0.1000)\n4ffc2635dfc76b36 -> rules (0.1000)\nee24dcfaa7ec2530 -> rules (0.1000)\n1fb50018d4dc3e32 -> advice (0.8500)\n5fcd3284ff0a2ef0 -> rules (0.1000)\n62620dd27e0b8286 -> rules (0.9000)\nc7a21e98c86ab360 -> rules (0.1000)\n967bd4e54ea9ed01 -> rules (0.1000)\n68c6df28a9bb6ae0 -> rules (0.1000)\n334a56b195f2809c -> rules (0.1000)\nf6c6d3e197c35ae7 -> rules (0.9000)\n575b7ecc83b5661f -> rules (0.1000)\n65bb52dd783cb638 -> rules (0.1000)\n39e6f0db7baae057 -> rules (0.1000)\nd49cb33babb242a6 -> rules (0.1000)\n943a7083239a45d8 -> rules (0.9000)\n8a674338d22d00d4 -> advice (0.8500)\nea75086661a1b50d -> rules (0.9000)\n9cb815651a3b503b -> rules (0.1000)\n5a7ceda8e3bf27e5 -> rules (0.1000)\n59cb597e3b9d1d66 -> rules (0.1000)\n",
+  "stderr_prefix": "",
+  "out": "{\"comment_sha\": \"b9da574be9c9d4f0\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"b6ea9ce8e0426d69\", \"label\": \"advice\", \"score\": 0.85}\n{\"comment_sha\": \"6dfdbcbc629ecb9b\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"e000aa9665981a04\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"f72d10363f9fe4fc\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"4ffc2635dfc76b36\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"ee24dcfaa7ec2530\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"1fb50018d4dc3e32\", \"label\": \"advice\", \"score\": 0.85}\n{\"comment_sha\": \"5fcd3284ff0a2ef0\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"62620dd27e0b8286\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"c7a21e98c86ab360\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"967bd4e54ea9ed01\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"68c6df28a9bb6ae0\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"334a56b195f2809c\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"f6c6d3e197c35ae7\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"575b7ecc83b5661f\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"65bb52dd783cb638\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"39e6f0db7baae057\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"d49cb33babb242a6\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"943a7083239a45d8\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"8a674338d22d00d4\", \"label\": \"advice\", \"score\": 0.85}\n{\"comment_sha\": \"ea75086661a1b50d\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"9cb815651a3b503b\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"5a7ceda8e3bf27e5\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"59cb597e3b9d1d66\", \"label\": \"rules\", \"score\": 0.1}\n"
+ },
+ "big_seed99999_n200": {
+  "fixture": "zsc_big.json",
+  "args": [
+   "--seed",
+   "99999",
+   "--num-samples",
+   "200"
+  ],
+  "rc": 0,
+  "stdout": "3fa3d0d009e348d9 -> rules (0.9000)\nbaa73328ea92a717 -> rules (0.9000)\n39e6f0db7baae057 -> rules (0.1000)\n2ecc70887e9a16ad -> rules (0.1000)\n1e0937247f72652c -> rules (0.1000)\n3a1f6b83a4c1be82 -> rules (0.1000)\nf6c6d3e197c35ae7 -> rules (0.9000)\n618ec2c1a4914dca -> rules (0.9000)\nc99ea71ca91b6dd2 -> advice (0.8500)\nde962cdd53badecb -> advice (0.8500)\n62620dd27e0b8286 -> rules (0.9000)\n1e5088a94b2a56ef -> advice (0.8500)\n90f7932d1394d97c -> rules (0.9000)\ne000aa9665981a04 -> rules (0.9000)\nae2bb05630995e00 -> advice (0.8500)\nb7c6aefbcaca1dcf -> rules (0.1000)\nf88c47b500bc1114 -> rules (0.9000)\n7f1648b89613a3bb -> rules (0.9000)\n2005d4f32ca0a4b6 -> advice (0.8500)\n7642eed86ea8436f -> rules (0.1000)\n98a5e5a354d258a3 -> advice (0.8500)\nb6ea9ce8e0426d69 -> advice (0.8500)\n2005d4f32ca0a4b6 -> advice (0.8500)\ne34a82248379b884 -> rules (0.9000)\n0e8c85ed30ef1228 -> rules (0.1000)\n045a7d2c99529005 -> rules (0.1000)\n0e8c85ed30ef1228 -> rules (0.1000)\n39e6f0db7baae057 -> rules (0.1000)\n04103d9ea9a856ef -> rules (0.1000)\nf3e2fd688892ad11 -> advice (0.8500)\ncfeba4fd7f2ed08c -> rules (0.9000)\nb917ad28bf26968d -> rules (0.1000)\nba4ebde86f939282 -> rules (0.9000)\nc848a3fde6c59281 -> advice (0.8500)\n1ef286fa6334b683 -> rules (0.1000)\ne46c69e6bb3da2a5 -> rules (0.9000)\n16ac13fb71e4ed7f -> rules (0.1000)\n378c974d33904759 -> rules (0.1000)\n613022891769f9a2 -> rules (0.1000)\n5d86b2e5abc15c22 -> advice (0.8500)\nf3a9fc157e45ec2d -> rules (0.1000)\n450639012205e734 -> rules (0.1000)\n96db21b5d907bf3e -> rules (0.9000)\n967bd4e54ea9ed01 -> rules (0.1000)\nad80ed34948cf95b -> rules (0.1000)\na767002a56f51637 -> rules (0.1000)\n1fb50018d4dc3e32 -> advice (0.8500)\nae2bb05630995e00 -> advice (0.8500)\n2ecc70887e9a16ad -> rules (0.1000)\nd9760394a0c9354d -> rules (0.9000)\nbff74c93273d6e9a -> rules (0.1000)\n9de0ee7f9b8f9182 -> advice (0.8500)\nbaae8a28df6ebcf4 -> rules (0.9000)\n96ed256912dd3bbc -> rules (0.1000)\n581d6a4a9fc443b7 -> rules (0.9000)\n96ed256912dd3bbc -> rules (0.1000)\nd49cb33babb242a6 -> rules (0.1000)\n9f368ec27b8b260b -> rules (0.1000)\nba4ebde86f939282 -> rules (0.9000)\n4248b9cf6e58d4c0 -> rules (0.9000)\nb03bd36705354af9 -> rules (0.9000)\n575b7ecc83b5661f -> rules (0.1000)\n6d014d6a276e3985 -> rules (0.1000)\ncfeba4fd7f2ed08c -> rules (0.9000)\nf72d10363f9fe4fc -> rules (0.1000)\nc7a21e98c86ab360 -> rules (0.1000)\n7f1648b89613a3bb -> rules (0.9000)\ne34a82248379b884 -> rules (0.9000)\n29080adc9e01aeb5 -> rules (0.9000)\n34e6544e81a8e42a -> rules (0.9000)\nd076461c5d0e3c45 -> rules (0.9000)\n68c6df28a9bb6ae0 -> rules (0.1000)\n51d44fde3e8ba11d -> rules (0.9000)\n9b399c5c58c5b54f -> advice (0.8500)\n7b336f5b75074acd -> rules (0.9000)\n9cb815651a3b503b -> rules (0.1000)\n9aa0a4b192572327 -> rules (0.1000)\n9f368ec27b8b260b -> rules (0.1000)\nbaa73328ea92a717 -> rules (0.9000)\ne4104b804540853a -> rules (0.1000)\n98a5e5a354d258a3 -> advice (0.8500)\na782b8b9ddf30a1a -> rules (0.1000)\nee24dcfaa7ec2530 -> rules (0.1000)\nad80ed34948cf95b -> rules (0.1000)\n1bceaa8b9331c55e -> rules (0.9000)\nbd2b97b9c92bb62a -> advice (0.8500)\nfd399345bfa1a419 -> rules (0.9000)\n4ffc2635dfc76b36 -> rules (0.1000)\n378c974d33904759 -> rules (0.1000)\nc9800932ad2ba27d -> rules (0.9000)\n697d58b1a054f93e -> rules (0.9000)\n0db68db001b10489 -> rules (0.1000)\n540b8f16ed3033b2 -> rules (0.1000)\n4960a8391119ecf4 -> rules (0.9000)\n2cbd2729564d824f -> rules (0.1000)\nb0c565ce4e96dcf1 -> advice (0.8500)\n59cb597e3b9d1d66 -> rules (0.1000)\n7642eed86ea8436f -> rules (0.1000)\n1056cd44d87448e6 -> rules (0.9000)\n6d014d6a276e3985 -> rules (0.1000)\n3121ed4edc562571 -> rules (0.1000)\n1056cd44d87448e6 -> rules (0.9000)\nc848a3fde6c59281 -> advice (0.8500)\na19fb016bd552725 -> advice (0.8500)\n581d6a4a9fc443b7 -> rules (0.9000)\n0db68db001b10489 -> rules (0.1000)\nb352282c3916f2b0 -> rules (0.1000)\nebcce62a55b4bcfc -> rules (0.1000)\n16ac13fb71e4ed7f -> rules (0.1000)\n3a1f6b83a4c1be82 -> rules (0.1000)\nb6ea9ce8e0426d69 -> advice (0.8500)\n5fcd3284ff0a2ef0 -> rules (0.1000)\n943a7083239a45d8 -> rules (0.9000)\n3be83cb280c93bc7 -> rules (0.9000)\n62620dd27e0b8286 -> rules (0.9000)\na19fb016bd552725 -> advice (0.8500)\n51d44fde3e8ba11d -> rules (0.9000)\n1fb50018d4dc3e32 -> advice (0.8500)\ne46c69e6bb3da2a5 -> rules (0.9000)\n1e5088a94b2a56ef -> advice (0.8500)\nebcce62a55b4bcfc -> rules (0.1000)\nbff74c93273d6e9a -> rules (0.1000)\nbb6ab57e25f6e45e -> advice (0.8500)\n29080adc9e01aeb5 -> rules (0.9000)\n334a56b195f2809c -> rules (0.1000)\n631eb0809ae4e3df -> rules (0.1000)\n9cb815651a3b503b -> rules (0.1000)\nc9800932ad2ba27d -> rules (0.9000)\n613022891769f9a2 -> rules (0.1000)\n93e52e5953554a41 -> rules (0.1000)\nb7c6aefbcaca1dcf -> rules (0.1000)\n334a56b195f2809c -> rules (0.1000)\n998f80f8eeaba10a -> rules (0.9000)\n8a674338d22d00d4 -> advice (0.8500)\n8922f13b4fddc102 -> rules (0.1000)\n04103d9ea9a856ef -> rules (0.1000)\n57ce5a93e0168f32 -> rules (0.1000)\nbb6ab57e25f6e45e -> advice (0.8500)\nb03bd36705354af9 -> rules (0.9000)\n4d4558e4bea32e0c -> rules (0.9000)\n410be88d2c709d2c -> rules (0.9000)\n4d4558e4bea32e0c -> rules (0.9000)\n6dfdbcbc629ecb9b -> rules (0.9000)\n90f7932d1394d97c -> rules (0.9000)\n1e0937247f72652c -> rules (0.1000)\n575b7ecc83b5661f -> rules (0.1000)\n2cbd2729564d824f -> rules (0.1000)\nd076461c5d0e3c45 -> rules (0.9000)\nd49cb33babb242a6 -> rules (0.1000)\n4960a8391119ecf4 -> rules (0.9000)\n50457170f46f48e6 -> rules (0.9000)\n943a7083239a45d8 -> rules (0.9000)\n618ec2c1a4914dca -> rules (0.9000)\nb0c565ce4e96dcf1 -> advice (0.8500)\nb58e35ac0b5f0849 -> rules (0.9000)\nf3a9fc157e45ec2d -> rules (0.1000)\n7b336f5b75074acd -> rules (0.9000)\nba1ba7793511255b -> rules (0.1000)\ncecc2fcf5366c6bf -> rules (0.1000)\naf44949c0490ca50 -> rules (0.9000)\n9b399c5c58c5b54f -> advice (0.8500)\n1e42a987af43d050 -> rules (0.1000)\n5fcd3284ff0a2ef0 -> rules (0.1000)\nba1ba7793511255b -> rules (0.1000)\n6dfdbcbc629ecb9b -> rules (0.9000)\n3be83cb280c93bc7 -> rules (0.9000)\nea75086661a1b50d -> rules (0.9000)\ne4104b804540853a -> rules (0.1000)\n65bb52dd783cb638 -> rules (0.1000)\nf72d10363f9fe4fc -> rules (0.1000)\n32ba4bd9d0aeb072 -> advice (0.8500)\nea75086661a1b50d -> rules (0.9000)\nf3e2fd688892ad11 -> advice (0.8500)\ne000aa9665981a04 -> rules (0.9000)\n57ce5a93e0168f32 -> rules (0.1000)\nbaae8a28df6ebcf4 -> rules (0.9000)\n32ba4bd9d0aeb072 -> advice (0.8500)\nf88c47b500bc1114 -> rules (0.9000)\n65bb52dd783cb638 -> rules (0.1000)\n631eb0809ae4e3df -> rules (0.1000)\nb352282c3916f2b0 -> rules (0.1000)\n96db21b5d907bf3e -> rules (0.9000)\n34e6544e81a8e42a -> rules (0.9000)\na782b8b9ddf30a1a -> rules (0.1000)\na767002a56f51637 -> rules (0.1000)\n5a7ceda8e3bf27e5 -> rules (0.1000)\n82663b229de6a788 -> rules (0.1000)\n5d86b2e5abc15c22 -> advice (0.8500)\nd9760394a0c9354d -> rules (0.9000)\nb917ad28bf26968d -> rules (0.1000)\ncecc2fcf5366c6bf -> rules (0.1000)\n666410df83876043 -> advice (0.8500)\n24dbb0cbc7ba0b2a -> rules (0.1000)\nee24dcfaa7ec2530 -> rules (0.1000)\n3fa3d0d009e348d9 -> rules (0.9000)\n1e42a987af43d050 -> rules (0.1000)\n5a7ceda8e3bf27e5 -> rules (0.1000)\n96d23e0d0c024958 -> advice (0.8500)\n666410df83876043 -> advice (0.8500)\nf6c6d3e197c35ae7 -> rules (0.9000)\n",
+  "stderr_prefix": "",
+  "out": "{\"comment_sha\": \"3fa3d0d009e348d9\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"baa73328ea92a717\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"39e6f0db7baae057\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"2ecc70887e9a16ad\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"1e0937247f72652c\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"3a1f6b83a4c1be82\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"f6c6d3e197c35ae7\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"618ec2c1a4914dca\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"c99ea71ca91b6dd2\", \"label\": \"advice\", \"score\": 0.85}\n{\"comment_sha\": \"de962cdd53badecb\", \"label\": \"advice\", \"score\": 0.85}\n{\"comment_sha\": \"62620dd27e0b8286\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"1e5088a94b2a56ef\", \"label\": \"advice\", \"score\": 0.85}\n{\"comment_sha\": \"90f7932d1394d97c\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"e000aa9665981a04\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"ae2bb05630995e00\", \"label\": \"advice\", \"score\": 0.85}\n{\"comment_sha\": \"b7c6aefbcaca1dcf\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"f88c47b500bc1114\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"7f1648b89613a3bb\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"2005d4f32ca0a4b6\", \"label\": \"advice\", \"score\": 0.85}\n{\"comment_sha\": \"7642eed86ea8436f\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"98a5e5a354d258a3\", \"label\": \"advice\", \"score\": 0.85}\n{\"comment_sha\": \"b6ea9ce8e0426d69\", \"label\": \"advice\", \"score\": 0.85}\n{\"comment_sha\": \"2005d4f32ca0a4b6\", \"label\": \"advice\", \"score\": 0.85}\n{\"comment_sha\": \"e34a82248379b884\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"0e8c85ed30ef1228\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"045a7d2c99529005\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"0e8c85ed30ef1228\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"39e6f0db7baae057\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"04103d9ea9a856ef\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"f3e2fd688892ad11\", \"label\": \"advice\", \"score\": 0.85}\n{\"comment_sha\": \"cfeba4fd7f2ed08c\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"b917ad28bf26968d\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"ba4ebde86f939282\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"c848a3fde6c59281\", \"label\": \"advice\", \"score\": 0.85}\n{\"comment_sha\": \"1ef286fa6334b683\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"e46c69e6bb3da2a5\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"16ac13fb71e4ed7f\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"378c974d33904759\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"613022891769f9a2\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"5d86b2e5abc15c22\", \"label\": \"advice\", \"score\": 0.85}\n{\"comment_sha\": \"f3a9fc157e45ec2d\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"450639012205e734\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"96db21b5d907bf3e\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"967bd4e54ea9ed01\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"ad80ed34948cf95b\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"a767002a56f51637\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"1fb50018d4dc3e32\", \"label\": \"advice\", \"score\": 0.85}\n{\"comment_sha\": \"ae2bb05630995e00\", \"label\": \"advice\", \"score\": 0.85}\n{\"comment_sha\": \"2ecc70887e9a16ad\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"d9760394a0c9354d\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"bff74c93273d6e9a\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"9de0ee7f9b8f9182\", \"label\": \"advice\", \"score\": 0.85}\n{\"comment_sha\": \"baae8a28df6ebcf4\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"96ed256912dd3bbc\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"581d6a4a9fc443b7\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"96ed256912dd3bbc\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"d49cb33babb242a6\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"9f368ec27b8b260b\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"ba4ebde86f939282\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"4248b9cf6e58d4c0\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"b03bd36705354af9\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"575b7ecc83b5661f\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"6d014d6a276e3985\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"cfeba4fd7f2ed08c\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"f72d10363f9fe4fc\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"c7a21e98c86ab360\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"7f1648b89613a3bb\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"e34a82248379b884\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"29080adc9e01aeb5\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"34e6544e81a8e42a\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"d076461c5d0e3c45\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"68c6df28a9bb6ae0\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"51d44fde3e8ba11d\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"9b399c5c58c5b54f\", \"label\": \"advice\", \"score\": 0.85}\n{\"comment_sha\": \"7b336f5b75074acd\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"9cb815651a3b503b\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"9aa0a4b192572327\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"9f368ec27b8b260b\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"baa73328ea92a717\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"e4104b804540853a\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"98a5e5a354d258a3\", \"label\": \"advice\", \"score\": 0.85}\n{\"comment_sha\": \"a782b8b9ddf30a1a\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"ee24dcfaa7ec2530\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"ad80ed34948cf95b\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"1bceaa8b9331c55e\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"bd2b97b9c92bb62a\", \"label\": \"advice\", \"score\": 0.85}\n{\"comment_sha\": \"fd399345bfa1a419\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"4ffc2635dfc76b36\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"378c974d33904759\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"c9800932ad2ba27d\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"697d58b1a054f93e\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"0db68db001b10489\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"540b8f16ed3033b2\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"4960a8391119ecf4\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"2cbd2729564d824f\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"b0c565ce4e96dcf1\", \"label\": \"advice\", \"score\": 0.85}\n{\"comment_sha\": \"59cb597e3b9d1d66\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"7642eed86ea8436f\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"1056cd44d87448e6\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"6d014d6a276e3985\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"3121ed4edc562571\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"1056cd44d87448e6\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"c848a3fde6c59281\", \"label\": \"advice\", \"score\": 0.85}\n{\"comment_sha\": \"a19fb016bd552725\", \"label\": \"advice\", \"score\": 0.85}\n{\"comment_sha\": \"581d6a4a9fc443b7\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"0db68db001b10489\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"b352282c3916f2b0\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"ebcce62a55b4bcfc\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"16ac13fb71e4ed7f\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"3a1f6b83a4c1be82\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"b6ea9ce8e0426d69\", \"label\": \"advice\", \"score\": 0.85}\n{\"comment_sha\": \"5fcd3284ff0a2ef0\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"943a7083239a45d8\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"3be83cb280c93bc7\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"62620dd27e0b8286\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"a19fb016bd552725\", \"label\": \"advice\", \"score\": 0.85}\n{\"comment_sha\": \"51d44fde3e8ba11d\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"1fb50018d4dc3e32\", \"label\": \"advice\", \"score\": 0.85}\n{\"comment_sha\": \"e46c69e6bb3da2a5\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"1e5088a94b2a56ef\", \"label\": \"advice\", \"score\": 0.85}\n{\"comment_sha\": \"ebcce62a55b4bcfc\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"bff74c93273d6e9a\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"bb6ab57e25f6e45e\", \"label\": \"advice\", \"score\": 0.85}\n{\"comment_sha\": \"29080adc9e01aeb5\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"334a56b195f2809c\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"631eb0809ae4e3df\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"9cb815651a3b503b\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"c9800932ad2ba27d\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"613022891769f9a2\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"93e52e5953554a41\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"b7c6aefbcaca1dcf\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"334a56b195f2809c\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"998f80f8eeaba10a\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"8a674338d22d00d4\", \"label\": \"advice\", \"score\": 0.85}\n{\"comment_sha\": \"8922f13b4fddc102\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"04103d9ea9a856ef\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"57ce5a93e0168f32\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"bb6ab57e25f6e45e\", \"label\": \"advice\", \"score\": 0.85}\n{\"comment_sha\": \"b03bd36705354af9\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"4d4558e4bea32e0c\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"410be88d2c709d2c\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"4d4558e4bea32e0c\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"6dfdbcbc629ecb9b\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"90f7932d1394d97c\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"1e0937247f72652c\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"575b7ecc83b5661f\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"2cbd2729564d824f\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"d076461c5d0e3c45\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"d49cb33babb242a6\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"4960a8391119ecf4\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"50457170f46f48e6\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"943a7083239a45d8\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"618ec2c1a4914dca\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"b0c565ce4e96dcf1\", \"label\": \"advice\", \"score\": 0.85}\n{\"comment_sha\": \"b58e35ac0b5f0849\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"f3a9fc157e45ec2d\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"7b336f5b75074acd\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"ba1ba7793511255b\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"cecc2fcf5366c6bf\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"af44949c0490ca50\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"9b399c5c58c5b54f\", \"label\": \"advice\", \"score\": 0.85}\n{\"comment_sha\": \"1e42a987af43d050\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"5fcd3284ff0a2ef0\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"ba1ba7793511255b\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"6dfdbcbc629ecb9b\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"3be83cb280c93bc7\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"ea75086661a1b50d\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"e4104b804540853a\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"65bb52dd783cb638\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"f72d10363f9fe4fc\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"32ba4bd9d0aeb072\", \"label\": \"advice\", \"score\": 0.85}\n{\"comment_sha\": \"ea75086661a1b50d\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"f3e2fd688892ad11\", \"label\": \"advice\", \"score\": 0.85}\n{\"comment_sha\": \"e000aa9665981a04\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"57ce5a93e0168f32\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"baae8a28df6ebcf4\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"32ba4bd9d0aeb072\", \"label\": \"advice\", \"score\": 0.85}\n{\"comment_sha\": \"f88c47b500bc1114\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"65bb52dd783cb638\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"631eb0809ae4e3df\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"b352282c3916f2b0\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"96db21b5d907bf3e\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"34e6544e81a8e42a\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"a782b8b9ddf30a1a\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"a767002a56f51637\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"5a7ceda8e3bf27e5\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"82663b229de6a788\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"5d86b2e5abc15c22\", \"label\": \"advice\", \"score\": 0.85}\n{\"comment_sha\": \"d9760394a0c9354d\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"b917ad28bf26968d\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"cecc2fcf5366c6bf\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"666410df83876043\", \"label\": \"advice\", \"score\": 0.85}\n{\"comment_sha\": \"24dbb0cbc7ba0b2a\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"ee24dcfaa7ec2530\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"3fa3d0d009e348d9\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"1e42a987af43d050\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"5a7ceda8e3bf27e5\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"96d23e0d0c024958\", \"label\": \"advice\", \"score\": 0.85}\n{\"comment_sha\": \"666410df83876043\", \"label\": \"advice\", \"score\": 0.85}\n{\"comment_sha\": \"f6c6d3e197c35ae7\", \"label\": \"rules\", \"score\": 0.9}\n"
+ },
+ "big_seed2p40_n7": {
+  "fixture": "zsc_big.json",
+  "args": [
+   "--seed",
+   "1099511627781",
+   "--num-samples",
+   "7"
+  ],
+  "rc": 0,
+  "stdout": "39e6f0db7baae057 -> rules (0.1000)\nae2bb05630995e00 -> advice (0.8500)\n2cbd2729564d824f -> rules (0.1000)\n697d58b1a054f93e -> rules (0.9000)\n96ed256912dd3bbc -> rules (0.1000)\n7b336f5b75074acd -> rules (0.9000)\n98a5e5a354d258a3 -> advice (0.8500)\n",
+  "stderr_prefix": "",
+  "out": "{\"comment_sha\": \"39e6f0db7baae057\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"ae2bb05630995e00\", \"label\": \"advice\", \"score\": 0.85}\n{\"comment_sha\": \"2cbd2729564d824f\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"697d58b1a054f93e\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"96ed256912dd3bbc\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"7b336f5b75074acd\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"98a5e5a354d258a3\", \"label\": \"advice\", \"score\": 0.85}\n"
+ },
+ "big_neg_seed": {
+  "fixture": "zsc_big.json",
+  "args": [
+   "--seed",
+   "-17",
+   "--num-samples",
+   "9"
+  ],
+  "rc": 0,
+  "stdout": "ae2bb05630995e00 -> advice (0.8500)\nf72d10363f9fe4fc -> rules (0.1000)\n9aa0a4b192572327 -> rules (0.1000)\n68c6df28a9bb6ae0 -> rules (0.1000)\na19fb016bd552725 -> advice (0.8500)\n3121ed4edc562571 -> rules (0.1000)\n04103d9ea9a856ef -> rules (0.1000)\n4960a8391119ecf4 -> rules (0.9000)\n40c0ed614d0aaf85 -> rules (0.9000)\n",
+  "stderr_prefix": "",
+  "out": "{\"comment_sha\": \"ae2bb05630995e00\", \"label\": \"advice\", \"score\": 0.85}\n{\"comment_sha\": \"f72d10363f9fe4fc\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"9aa0a4b192572327\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"68c6df28a9bb6ae0\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"a19fb016bd552725\", \"label\": \"advice\", \"score\": 0.85}\n{\"comment_sha\": \"3121ed4edc562571\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"04103d9ea9a856ef\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"4960a8391119ecf4\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"40c0ed614d0aaf85\", \"label\": \"rules\", \"score\": 0.9}\n"
+ },
+ "big_labels": {
+  "fixture": "zsc_big.json",
+  "args": [
+   "--labels",
+   "rules",
+   "advice",
+   "--num-samples",
+   "12"
+  ],
+  "rc": 0,
+  "stdout": "82663b229de6a788 -> rules (0.1000)\nbb6ab57e25f6e45e -> advice (0.8500)\n7b336f5b75074acd -> rules (0.9000)\n1e0937247f72652c -> rules (0.1000)\n0e8c85ed30ef1228 -> rules (0.1000)\nd9760394a0c9354d -> rules (0.9000)\n96d23e0d0c024958 -> advice (0.8500)\nd49cb33babb242a6 -> rules (0.1000)\n1e0937247f72652c -> rules (0.1000)\n1056cd44d87448e6 -> rules (0.9000)\n410be88d2c709d2c -> rules (0.9000)\nba4ebde86f939282 -> rules (0.9000)\n",
+  "stderr_prefix": "",
+  "out": "{\"comment_sha\": \"82663b229de6a788\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"bb6ab57e25f6e45e\", \"label\": \"advice\", \"score\": 0.85}\n{\"comment_sha\": \"7b336f5b75074acd\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"1e0937247f72652c\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"0e8c85ed30ef1228\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"d9760394a0c9354d\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"96d23e0d0c024958\", \"label\": \"advice\", \"score\": 0.85}\n{\"comment_sha\": \"d49cb33babb242a6\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"1e0937247f72652c\", \"label\": \"rules\", \"score\": 0.1}\n{\"comment_sha\": \"1056cd44d87448e6\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"410be88d2c709d2c\", \"label\": \"rules\", \"score\": 0.9}\n{\"comment_sha\": \"ba4ebde86f939282\", \"label\": \"rules\", \"score\": 0.9}\n"
+ },
+ "big_n1": {
+  "fixture": "zsc_big.json",
+  "args": [
+   "--num-samples",
+   "1"
+  ],
+  "rc": 0,
+  "stdout": "82663b229de6a788 -> rules (0.1000)\n",
+  "stderr_prefix": "",
+  "out": "{\"comment_sha\": \"82663b229de6a788\", \"label\": \"rules\", \"score\": 0.1}\n"
+ },
+ "empty": {
+  "fixture": "zsc_empty.json",
+  "args": [],
+  "rc": 1,
+  "stdout": "",
+  "stderr_prefix": "error:",
+  "out": null
+ },
+ "notlist": {
+  "fixture": "zsc_notlist.json",
+  "args": [],
+  "rc": 2,
+  "stdout": "",
+  "stderr_prefix": "error:",
+  "out": null
+ },
+ "invalid": {
+  "fixture": "invalid.json",
+  "args": [],
+  "rc": 2,
+  "stdout": "",
+  "stderr_prefix": "error:",
+  "out": null
+ },
+ "missing": {
+  "fixture": "nope.json",
+  "args": [],
+  "rc": 2,
+  "stdout": "",
+  "stderr_prefix": "error:",
+  "out": null
+ },
+ "stub_cases": [
+  [
+   "Always do it",
+   [
+    "rules",
+    "advice",
+    "dos and don'ts"
+   ],
+   {
+    "labels": [
+     "rules",
+     "dos and don'ts",
+     "advice"
+    ],
+    "scores": [
+     0.9,
+     0.8,
+     0.1
+    ]
+   }
+  ],
+  [
+   "you should try",
+   [
+    "rules",
+    "advice",
+    "dos and don'ts"
+   ],
+   {
+    "labels": [
+     "advice",
+     "rules",
+     "dos and don'ts"
+    ],
+    "scores": [
+     0.85,
+     0.1,
+     0.1
+    ]
+   }
+  ],
+  [
+   "dont",
+   [
+    "rules",
+    "advice",
+    "dos and don'ts"
+   ],
+   {
+    "labels": [
+     "rules",
+     "dos and don'ts",
+     "advice"
+    ],
+    "scores": [
+     0.9,
+     0.8,
+     0.1
+    ]
+   }
+  ],
+  [
+   "nothing",
+   [
+    "rules",
+    "advice",
+    "dos and don'ts"
+   ],
+   {
+    "labels": [
+     "rules",
+     "advice",
+     "dos and don'ts"
+    ],
+    "scores": [
+     0.1,
+     0.1,
+     0.1
+    ]
+   }
+  ],
+  [
+   "DON'T mix",
+   [
+    "rules",
+    "advice",
+    "dos and don'ts"
+   ],
+   {
+    "labels": [
+     "rules",
+     "dos and don'ts",
+     "advice"
+    ],
+    "scores": [
+     0.9,
+     0.8,
+     0.1
+    ]
+   }
+  ],
+  [
+   "Rule: x",
+   [
+    "rules",
+    "advice",
+    "dos and don'ts"
+   ],
+   {
+    "labels": [
+     "rules",
+     "dos and don'ts",
+     "advice"
+    ],
+    "scores": [
+     0.9,
+     0.8,
+     0.1
+    ]
+   }
+  ],
+  [
+   "recommend",
+   [
+    "rules",
+    "advice",
+    "dos and don'ts"
+   ],
+   {
+    "labels": [
+     "advice",
+     "rules",
+     "dos and don'ts"
+    ],
+    "scores": [
+     0.85,
+     0.1,
+     0.1
+    ]
+   }
+  ],
+  [
+   "",
+   [
+    "rules",
+    "advice",
+    "dos and don'ts"
+   ],
+   {
+    "labels": [
+     "rules",
+     "advice",
+     "dos and don'ts"
+    ],
+    "scores": [
+     0.1,
+     0.1,
+     0.1
+    ]
+   }
+  ],
+  [
+   "never",
+   [
+    "advice"
+   ],
+   {
+    "labels": [
+     "advice"
+    ],
+    "scores": [
+     0.1
+    ]
+   }
+  ]
+ ],
+ "sha": [
+  [
+   "",
+   "e3b0c44298fc1c14"
+  ],
+  [
+   "abc",
+   "ba7816bf8f01cfea"
+  ],
+  [
+   "café 😀",
+   "043764df773ac7ce"
+  ]
+ ],
+ "sample_vectors": [
+  {
+   "seed": 0,
+   "n": 5,
+   "k": 3,
+   "sample": [
+    3,
+    4,
+    0
+   ],
+   "next": 0.25891675029296335
+  },
+  {
+   "seed": 0,
+   "n": 10,
+   "k": 10,
+   "sample": [
+    6,
+    9,
+    0,
+    2,
+    4,
+    3,
+    5,
+    1,
+    8,
+    7
+   ],
+   "next": 0.5833820394550312
+  },
+  {
+   "seed": 0,
+   "n": 40,
+   "k": 10,
+   "sample": [
+    24,
+    26,
+    2,
+    16,
+    32,
+    31,
+    25,
+    19,
+    30,
+    11
+   ],
+   "next": 0.5833820394550312
+  },
+  {
+   "seed": 0,
+   "n": 100,
+   "k": 6,
+   "sample": [
+    49,
+    97,
+    53,
+    5,
+    33,
+    65
+   ],
+   "next": 0.48592769656281265
+  },
+  {
+   "seed": 0,
+   "n": 300,
+   "k": 10,
+   "sample": [
+    197,
+    215,
+    20,
+    132,
+    261,
+    248,
+    207,
+    155,
+    244,
+    183
+   ],
+   "next": 0.5833820394550312
+  },
+  {
+   "seed": 0,
+   "n": 300,
+   "k": 40,
+   "sample": [
+    197,
+    215,
+    20,
+    132,
+    261,
+    248,
+    207,
+    155,
+    244,
+    183,
+    298,
+    111,
+    258,
+    71,
+    144,
+    48,
+    128,
+    272,
+    75,
+    158,
+    50,
+    37,
+    169,
+    241,
+    286,
+    51,
+    181,
+    222,
+    161,
+    104,
+    282,
+    226,
+    266,
+    133,
+    31,
+    280,
+    7,
+    47,
+    204,
+    0
+   ],
+   "next": 0.6118970848141451
+  },
+  {
+   "seed": 0,
+   "n": 86,
+   "k": 6,
+   "sample": [
+    49,
+    53,
+    5,
+    33,
+    65,
+    62
+   ],
+   "next": 0.4049341374504143
+  },
+  {
+   "seed": 0,
+   "n": 1000,
+   "k": 5,
+   "sample": [
+    864,
+    394,
+    776,
+    911,
+    430
+   ],
+   "next": 0.04048437818077755
+  },
+  {
+   "seed": 1,
+   "n": 5,
+   "k": 3,
+   "sample": [
+    1,
+    0,
+    4
+   ],
+   "next": 0.11791870367106105
+  },
+  {
+   "seed": 1,
+   "n": 10,
+   "k": 10,
+   "sample": [
+    2,
+    1,
+    4,
+    0,
+    3,
+    5,
+    7,
+    9,
+    8,
+    6
+   ],
+   "next": 0.0938595867742349
+  },
+  {
+   "seed": 1,
+   "n": 40,
+   "k": 10,
+   "sample": [
+    8,
+    36,
+    4,
+    16,
+    7,
+    31,
+    28,
+    30,
+    24,
+    25
+   ],
+   "next": 0.20995480637147712
+  },
+  {
+   "seed": 1,
+   "n": 100,
+   "k": 6,
+   "sample": [
+    17,
+    72,
+    97,
+    8,
+    32,
+    15
+   ],
+   "next": 0.49543508709194095
+  },
+  {
+   "seed": 1,
+   "n": 300,
+   "k": 10,
+   "sample": [
+    68,
+    291,
+    32,
+    130,
+    60,
+    253,
+    230,
+    241,
+    194,
+    107
+   ],
+   "next": 0.0938595867742349
+  },
+  {
+   "seed": 1,
+   "n": 300,
+   "k": 40,
+   "sample": [
+    68,
+    291,
+    32,
+    130,
+    60,
+    253,
+    230,
+    241,
+    194,
+    107,
+    48,
+    249,
+    14,
+    199,
+    221,
+    1,
+    228,
+    136,
+    117,
+    52,
+    162,
+    15,
+    11,
+    13,
+    277,
+    4,
+    195,
+    110,
+    216,
+    270,
+    113,
+    224,
+    283,
+    119,
+    176,
+    118,
+    112,
+    235,
+    148,
+    213
+   ],
+   "next": 0.8375779756625729
+  },
+  {
+   "seed": 1,
+   "n": 86,
+   "k": 6,
+   "sample": [
+    17,
+    72,
+    8,
+    32,
+    15,
+    63
+   ],
+   "next": 0.7609624449125756
+  },
+  {
+   "seed": 1,
+   "n": 1000,
+   "k": 5,
+   "sample": [
+    137,
+    582,
+    867,
+    821,
+    782
+   ],
+   "next": 0.06310682188770933
+  },
+  {
+   "seed": 42,
+   "n": 5,
+   "k": 3,
+   "sample": [
+    0,
+    4,
+    2
+   ],
+   "next": 0.27502931836911926
+  },
+  {
+   "seed": 42,
+   "n": 10,
+   "k": 10,
+   "sample": [
+    1,
+    0,
+    4,
+    9,
+    6,
+    5,
+    8,
+    2,
+    3,
+    7
+   ],
+   "next": 0.03178267948178359
+  },
+  {
+   "seed": 42,
+   "n": 40,
+   "k": 10,
+   "sample": [
+    7,
+    1,
+    17,
+    15,
+    14,
+    8,
+    6,
+    5,
+    27,
+    38
+   ],
+   "next": 0.029797219438070344
+  },
+  {
+   "seed": 42,
+   "n": 100,
+   "k": 6,
+   "sample": [
+    81,
+    14,
+    3,
+    94,
+    35,
+    31
+   ],
+   "next": 0.22321073814882275
+  },
+  {
+   "seed": 42,
+   "n": 300,
+   "k": 10,
+   "sample": [
+    57,
+    12,
+    140,
+    125,
+    114,
+    71,
+    52,
+    279,
+    44,
+    216
+   ],
+   "next": 0.03178267948178359
+  },
+  {
+   "seed": 42,
+   "n": 300,
+   "k": 40,
+   "sample": [
+    57,
+    12,
+    140,
+    125,
+    114,
+    71,
+    52,
+    279,
+    44,
+    216,
+    16,
+    15,
+    47,
+    111,
+    119,
+    258,
+    13,
+    287,
+    101,
+    214,
+    112,
+    229,
+    142,
+    3,
+    81,
+    174,
+    79,
+    110,
+    172,
+    194,
+    49,
+    183,
+    176,
+    135,
+    22,
+    235,
+    274,
+    63,
+    193,
+    40
+   ],
+   "next": 0.552040631273227
+  },
+  {
+   "seed": 42,
+   "n": 86,
+   "k": 6,
+   "sample": [
+    81,
+    14,
+    3,
+    35,
+    31,
+    28
+   ],
+   "next": 0.1395379285251439
+  },
+  {
+   "seed": 42,
+   "n": 1000,
+   "k": 5,
+   "sample": [
+    654,
+    114,
+    25,
+    759,
+    281
+   ],
+   "next": 0.24489185380347622
+  },
+  {
+   "seed": 7,
+   "n": 5,
+   "k": 3,
+   "sample": [
+    2,
+    1,
+    3
+   ],
+   "next": 0.6509344730398537
+  },
+  {
+   "seed": 7,
+   "n": 10,
+   "k": 10,
+   "sample": [
+    5,
+    2,
+    6,
+    9,
+    0,
+    7,
+    4,
+    1,
+    3,
+    8
+   ],
+   "next": 0.03749565844198488
+  },
+  {
+   "seed": 7,
+   "n": 40,
+   "k": 10,
+   "sample": [
+    20,
+    9,
+    25,
+    3,
+    4,
+    34,
+    6,
+    23,
+    36,
+    29
+   ],
+   "next": 0.5074357331894203
+  },
+  {
+   "seed": 7,
+   "n": 100,
+   "k": 6,
+   "sample": [
+    41,
+    19,
+    50,
+    83,
+    6,
+    9
+   ],
+   "next": 0.8212742919913083
+  },
+  {
+   "seed": 7,
+   "n": 300,
+   "k": 10,
+   "sample": [
+    165,
+    77,
+    202,
+    24,
+    37,
+    274,
+    48,
+    187,
+    298,
+    29
+   ],
+   "next": 0.9097040631431023
+  },
+  {
+   "seed": 7,
+   "n": 300,
+   "k": 40,
+   "sample": [
+    165,
+    77,
+    202,
+    24,
+    37,
+    274,
+    48,
+    187,
+    298,
+    29,
+    259,
+    109,
+    19,
+    44,
+    222,
+    214,
+    35,
+    123,
+    46,
+    282,
+    217,
+    30,
+    289,
+    63,
+    114,
+    31,
+    295,
+    299,
+    203,
+    25,
+    113,
+    23,
+    285,
+    68,
+    148,
+    73,
+    276,
+    60,
+    292,
+    157
+   ],
+   "next": 0.5602572770128127
+  },
+  {
+   "seed": 7,
+   "n": 86,
+   "k": 6,
+   "sample": [
+    41,
+    19,
+    50,
+    83,
+    6,
+    9
+   ],
+   "next": 0.8212742919913083
+  },
+  {
+   "seed": 7,
+   "n": 1000,
+   "k": 5,
+   "sample": [
+    331,
+    970,
+    154,
+    404,
+    666
+   ],
+   "next": 0.04828642362681235
+  },
+  {
+   "seed": 8589934593,
+   "n": 5,
+   "k": 3,
+   "sample": [
+    4,
+    0,
+    1
+   ],
+   "next": 0.4358721181778966
+  },
+  {
+   "seed": 8589934593,
+   "n": 10,
+   "k": 10,
+   "sample": [
+    9,
+    1,
+    4,
+    3,
+    6,
+    2,
+    8,
+    7,
+    5,
+    0
+   ],
+   "next": 0.39553856384948616
+  },
+  {
+   "seed": 8589934593,
+   "n": 40,
+   "k": 10,
+   "sample": [
+    37,
+    6,
+    16,
+    27,
+    25,
+    19,
+    9,
+    26,
+    7,
+    12
+   ],
+   "next": 0.3762609694649983
+  },
+  {
+   "seed": 8589934593,
+   "n": 100,
+   "k": 6,
+   "sample": [
+    74,
+    12,
+    33,
+    55,
+    51,
+    39
+   ],
+   "next": 0.7288275269031621
+  },
+  {
+   "seed": 8589934593,
+   "n": 300,
+   "k": 10,
+   "sample": [
+    299,
+    49,
+    132,
+    223,
+    204,
+    159,
+    76,
+    284,
+    212,
+    278
+   ],
+   "next": 0.7017715955151255
+  },
+  {
+   "seed": 8589934593,
+   "n": 300,
+   "k": 40,
+   "sample": [
+    299,
+    49,
+    132,
+    223,
+    204,
+    159,
+    76,
+    284,
+    212,
+    278,
+    63,
+    202,
+    192,
+    233,
+    249,
+    196,
+    150,
+    8,
+    190,
+    80,
+    193,
+    94,
+    90,
+    157,
+    232,
+    259,
+    254,
+    219,
+    52,
+    161,
+    253,
+    174,
+    125,
+    32,
+    258,
+    168,
+    148,
+    33,
+    257,
+    35
+   ],
+   "next": 0.46338097757564956
+  },
+  {
+   "seed": 8589934593,
+   "n": 86,
+   "k": 6,
+   "sample": [
+    74,
+    12,
+    33,
+    55,
+    51,
+    39
+   ],
+   "next": 0.7288275269031621
+  },
+  {
+   "seed": 8589934593,
+   "n": 1000,
+   "k": 5,
+   "sample": [
+    598,
+    98,
+    264,
+    446,
+    409
+   ],
+   "next": 0.3118716830672884
+  },
+  {
+   "seed": -5,
+   "n": 5,
+   "k": 3,
+   "sample": [
+    4,
+    2,
+    3
+   ],
+   "next": 0.35853551175589526
+  },
+  {
+   "seed": -5,
+   "n": 10,
+   "k": 10,
+   "sample": [
+    9,
+    4,
+    5,
+    6,
+    7,
+    8,
+    0,
+    1,
+    3,
+    2
+   ],
+   "next": 0.9009004917506227
+  },
+  {
+   "seed": -5,
+   "n": 40,
+   "k": 10,
+   "sample": [
+    39,
+    16,
+    22,
+    33,
+    1,
+    29,
+    15,
+    3,
+    10,
+    32
+   ],
+   "next": 0.3717933555623072
+  },
+  {
+   "seed": -5,
+   "n": 100,
+   "k": 6,
+   "sample": [
+    79,
+    32,
+    94,
+    45,
+    88,
+    83
+   ],
+   "next": 0.922324996665417
+  },
+  {
+   "seed": -5,
+   "n": 300,
+   "k": 10,
+   "sample": [
+    130,
+    183,
+    271,
+    14,
+    238,
+    127,
+    26,
+    80,
+    57,
+    190
+   ],
+   "next": 0.46906904778216374
+  },
+  {
+   "seed": -5,
+   "n": 300,
+   "k": 40,
+   "sample": [
+    130,
+    183,
+    271,
+    14,
+    238,
+    127,
+    26,
+    80,
+    57,
+    190,
+    240,
+    126,
+    194,
+    278,
+    52,
+    293,
+    6,
+    110,
+    208,
+    143,
+    93,
+    199,
+    81,
+    36,
+    71,
+    227,
+    64,
+    67,
+    0,
+    2,
+    107,
+    84,
+    85,
+    148,
+    160,
+    101,
+    276,
+    104,
+    100,
+    196
+   ],
+   "next": 0.29878889785386775
+  },
+  {
+   "seed": -5,
+   "n": 86,
+   "k": 6,
+   "sample": [
+    79,
+    32,
+    45,
+    83,
+    67,
+    3
+   ],
+   "next": 0.8403481205226678
+  },
+  {
+   "seed": -5,
+   "n": 1000,
+   "k": 5,
+   "sample": [
+    637,
+    261,
+    759,
+    367,
+    814
+   ],
+   "next": 0.6904468457583358
+  }
+ ]
+}

@@ -1,0 +1,129 @@
+{
+  "malefashionadvice": [
+    {
+      "post_id": "t3_a",
+      "title": "Fit check",
+      "selftext": "Is this slim fit? éè",
+      "url": "https://r/a",
+      "comments": [
+        {
+          "comment_id": "t1_1",
+          "body": "Looks good",
+          "score": 5
+        },
+        {
+          "comment_id": "t1_2",
+          "body": "[deleted]",
+          "score": 1
+        },
+        {
+          "comment_id": "t1_1",
+          "body": "Looks good",
+          "score": 5
+        },
+        {
+          "comment_id": "t1_3",
+          "body": "Café ☕ 😀 naïve   sep",
+          "score": 12
+        },
+        {
+          "comment_id": "",
+          "body": "  padded body  ",
+          "score": 2
+        },
+        {
+          "body": "[deleted]"
+        },
+        {
+          "comment_id": "t1_9",
+          "body": "same",
+          "score": 3
+        },
+        {
+          "comment_id": "t1_9",
+          "body": "same",
+          "score": 4
+        },
+        {
+          "comment_id": "t1_8",
+          "body": "same",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "post_id": "t3_b",
+      "title": "Fit check",
+      "selftext": "dup title other id",
+      "comments": []
+    },
+    {
+      "post_id": "t3_c",
+      "title": "Never wear white socks",
+      "selftext": "",
+      "url": "u",
+      "comments": [
+        {
+          "comment_id": "t1_5",
+          "body": "Always wear navy with grey. Never mix brown belt with black shoes.",
+          "score": 40
+        },
+        {
+          "comment_id": "t1_6",
+          "body": "Rule: cuff once",
+          "score": 40
+        }
+      ]
+    },
+    {
+      "title": "No id here",
+      "selftext": "x",
+      "comments": [
+        {
+          "body": "only body",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "post_id": "",
+      "title": "",
+      "selftext": null,
+      "comments": [
+        {
+          "comment_id": "t1_7",
+          "body": null,
+          "score": 1
+        }
+      ]
+    }
+  ],
+  "femalefashionadvice": [
+    {
+      "post_id": "t3_a",
+      "title": "Same id other sub",
+      "selftext": "Tops — \"quotes\" 'single'",
+      "comments": [
+        {
+          "comment_id": "t1_1",
+          "body": "[deleted]",
+          "score": 0
+        },
+        {
+          "comment_id": "t1_2",
+          "body": "tab\there",
+          "score": -3
+        },
+        {
+          "comment_id": "t1_3",
+          "body": "line\nbreak",
+          "score": 1.5
+        }
+      ]
+    }
+  ],
+  "empty": [],
+  "meta": {
+    "note": "not a list"
+  }
+}

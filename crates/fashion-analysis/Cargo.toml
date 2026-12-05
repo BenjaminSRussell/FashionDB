@@ -2,5 +2,28 @@
 name = "fashion-analysis"
 version.workspace = true
 edition.workspace = true
+license.workspace = true
+description = "Rust port of FashionDB data_analysis (text cleaning, spell-map, rule validation, Ollama extraction)"
+
+[lib]
+name = "fashion_analysis"
+path = "src/lib.rs"
+
+[[bin]]
+name = "fashion-analysis"
+path = "src/main.rs"
 
 [dependencies]
+anyhow = "1"
+clap = { version = "4", features = ["derive"] }
+flate2 = "1"
+regex = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["preserve_order", "float_roundtrip"] }
+sha1 = "0.10"
+sha2 = "0.10"
+unicode-normalization = "0.1"
+ureq = { version = "2", default-features = false, features = ["json"] }
+
+[dev-dependencies]
+tempfile = "3"
