@@ -1,0 +1,5 @@
+{"rules": [
+ {"rule_text": "Always match your belt to your shoes.", "rule_type": "accessories", "quality_score": 8, "word_count": 7, "sources": [{"url": "https://a.example/1", "domain": "a.example"}]},
+ {"rule_text": "Never wear a tie shorter than your belt buckle.", "rule_type": "fit", "quality_score": 9, "word_count": 9, "sources": [{"url": "https://a.example/2", "domain": "a.example"}]},
+ {"rule_text": "Avoid caf\u00e9-style loud shirts with a formal suit.", "rule_type": "style", "quality_score": 6, "word_count": 9, "sources": [{"url": "https://c.example/3", "domain": "c.example"}]}
+]}

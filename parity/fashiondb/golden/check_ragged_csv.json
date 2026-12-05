@@ -1,0 +1,39 @@
+{
+ "name": "check_ragged_csv",
+ "setup": {
+  "w.csv": "parity/fashiondb/fixtures/wardrobe_ragged.csv",
+  "r.json": "parity/fashiondb/fixtures/rules_ragged.json"
+ },
+ "write": {},
+ "http": null,
+ "env": {
+  "FASHIONDB_EXTRACTOR": "stub"
+ },
+ "steps": [
+  {
+   "rust": [
+    "check",
+    "--wardrobe",
+    "w.csv",
+    "--rules",
+    "r.json",
+    "--json-report",
+    "rep.json"
+   ],
+   "exit": 1,
+   "stdout": "{\"ok\": false, \"violations\": 2, \"checked\": 3}\n"
+  }
+ ],
+ "files": {
+  "rep.json": {
+   "kind": "text",
+   "text": "{\n  \"ok\": false,\n  \"checked\": 3,\n  \"rules_loaded\": 3,\n  \"violations\": [\n    {\n      \"item\": {\n        \"id\": \"2\",\n        \"brand\": \"OnlyTwo\"\n      },\n      \"rule_id\": 7,\n      \"claim\": \"Never wear OnlyTwo none things\",\n      \"polarity\": \"negative\"\n    },\n    {\n      \"item\": {\n        \"id\": \"3\",\n        \"brand\": \"A\",\n        \"name\": \"B\",\n        \"category\": \"socks\"\n      },\n      \"rule_id\": \"1\",\n      \"claim\": \"Never wear extra1 'extra2' socks\",\n      \"polarity\": \"negative\"\n    }\n  ],\n  \"schema\": \"fashiondb.check.v1\"\n}"
+  }
+ },
+ "listing": [
+  "r.json",
+  "rep.json",
+  "w.csv"
+ ],
+ "requests": null
+}

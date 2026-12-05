@@ -1,0 +1,34 @@
+{
+ "name": "filter_no_statistics",
+ "setup": {},
+ "write": {
+  "r.json": "{\"rules\": [{\"rule_text\": \"Always wear a belt with your pants.\"}]}"
+ },
+ "http": null,
+ "env": {
+  "FASHIONDB_EXTRACTOR": "stub"
+ },
+ "steps": [
+  {
+   "rust": [
+    "beans",
+    "filter",
+    "r.json",
+    "o.json"
+   ],
+   "exit": 1,
+   "stdout": ""
+  }
+ ],
+ "files": {
+  "o.json": {
+   "kind": "text",
+   "text": "{\n  \"rules\": [\n    {\n      \"rule_text\": \"Always wear a belt with your pants.\"\n    }\n  ]\n}"
+  }
+ },
+ "listing": [
+  "o.json",
+  "r.json"
+ ],
+ "requests": null
+}

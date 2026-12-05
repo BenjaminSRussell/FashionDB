@@ -1,0 +1,23 @@
+{
+ "name": "validate_missing",
+ "setup": {},
+ "write": {},
+ "http": null,
+ "env": {
+  "FASHIONDB_EXTRACTOR": "stub"
+ },
+ "steps": [
+  {
+   "rust": [
+    "beans",
+    "validate",
+    "nope.json"
+   ],
+   "exit": 1,
+   "stdout": ""
+  }
+ ],
+ "files": {},
+ "listing": [],
+ "requests": null
+}

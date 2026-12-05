@@ -1,0 +1,2354 @@
+{
+ "json": [
+  {
+   "text": "{\"a\": 1, \"b\": [1, 2, {\"c\": null}], \"d\": {}, \"e\": [], \"f\": \"x\"}",
+   "compact": "{\"a\": 1, \"b\": [1, 2, {\"c\": null}], \"d\": {}, \"e\": [], \"f\": \"x\"}",
+   "i2": "{\n  \"a\": 1,\n  \"b\": [\n    1,\n    2,\n    {\n      \"c\": null\n    }\n  ],\n  \"d\": {},\n  \"e\": [],\n  \"f\": \"x\"\n}",
+   "i2_utf8": "{\n  \"a\": 1,\n  \"b\": [\n    1,\n    2,\n    {\n      \"c\": null\n    }\n  ],\n  \"d\": {},\n  \"e\": [],\n  \"f\": \"x\"\n}",
+   "i4_utf8": "{\n    \"a\": 1,\n    \"b\": [\n        1,\n        2,\n        {\n            \"c\": null\n        }\n    ],\n    \"d\": {},\n    \"e\": [],\n    \"f\": \"x\"\n}",
+   "compact_utf8": "{\"a\": 1, \"b\": [1, 2, {\"c\": null}], \"d\": {}, \"e\": [], \"f\": \"x\"}"
+  },
+  {
+   "text": "[1.0, 0.1, 1e16, 1e-5, 123456789.123456789, -0.0, 1e22, 1.5e-7, 100000.0, 1e15, 12345678901234567890]",
+   "compact": "[1.0, 0.1, 1e+16, 1e-05, 123456789.12345679, -0.0, 1e+22, 1.5e-07, 100000.0, 1000000000000000.0, 12345678901234567890]",
+   "i2": "[\n  1.0,\n  0.1,\n  1e+16,\n  1e-05,\n  123456789.12345679,\n  -0.0,\n  1e+22,\n  1.5e-07,\n  100000.0,\n  1000000000000000.0,\n  12345678901234567890\n]",
+   "i2_utf8": "[\n  1.0,\n  0.1,\n  1e+16,\n  1e-05,\n  123456789.12345679,\n  -0.0,\n  1e+22,\n  1.5e-07,\n  100000.0,\n  1000000000000000.0,\n  12345678901234567890\n]",
+   "i4_utf8": "[\n    1.0,\n    0.1,\n    1e+16,\n    1e-05,\n    123456789.12345679,\n    -0.0,\n    1e+22,\n    1.5e-07,\n    100000.0,\n    1000000000000000.0,\n    12345678901234567890\n]",
+   "compact_utf8": "[1.0, 0.1, 1e+16, 1e-05, 123456789.12345679, -0.0, 1e+22, 1.5e-07, 100000.0, 1000000000000000.0, 12345678901234567890]"
+  },
+  {
+   "text": "{\"u\": \"café — 👔 \\u0000 \\n \\t \\\" \\\\ \\u001f \\u007f\", \"kéy\": true}",
+   "compact": "{\"u\": \"caf\\u00e9 \\u2014 \\ud83d\\udc54 \\u0000 \\n \\t \\\" \\\\ \\u001f \\u007f\", \"k\\u00e9y\": true}",
+   "i2": "{\n  \"u\": \"caf\\u00e9 \\u2014 \\ud83d\\udc54 \\u0000 \\n \\t \\\" \\\\ \\u001f \\u007f\",\n  \"k\\u00e9y\": true\n}",
+   "i2_utf8": "{\n  \"u\": \"café — 👔 \\u0000 \\n \\t \\\" \\\\ \\u001f \",\n  \"kéy\": true\n}",
+   "i4_utf8": "{\n    \"u\": \"café — 👔 \\u0000 \\n \\t \\\" \\\\ \\u001f \",\n    \"kéy\": true\n}",
+   "compact_utf8": "{\"u\": \"café — 👔 \\u0000 \\n \\t \\\" \\\\ \\u001f \", \"kéy\": true}"
+  },
+  {
+   "text": "{\"nested\": {\"deep\": [[], [[]], {\"x\": {}}]}, \"n\": -12, \"t\": false}",
+   "compact": "{\"nested\": {\"deep\": [[], [[]], {\"x\": {}}]}, \"n\": -12, \"t\": false}",
+   "i2": "{\n  \"nested\": {\n    \"deep\": [\n      [],\n      [\n        []\n      ],\n      {\n        \"x\": {}\n      }\n    ]\n  },\n  \"n\": -12,\n  \"t\": false\n}",
+   "i2_utf8": "{\n  \"nested\": {\n    \"deep\": [\n      [],\n      [\n        []\n      ],\n      {\n        \"x\": {}\n      }\n    ]\n  },\n  \"n\": -12,\n  \"t\": false\n}",
+   "i4_utf8": "{\n    \"nested\": {\n        \"deep\": [\n            [],\n            [\n                []\n            ],\n            {\n                \"x\": {}\n            }\n        ]\n    },\n    \"n\": -12,\n    \"t\": false\n}",
+   "compact_utf8": "{\"nested\": {\"deep\": [[], [[]], {\"x\": {}}]}, \"n\": -12, \"t\": false}"
+  },
+  {
+   "text": "\"just a string\"",
+   "compact": "\"just a string\"",
+   "i2": "\"just a string\"",
+   "i2_utf8": "\"just a string\"",
+   "i4_utf8": "\"just a string\"",
+   "compact_utf8": "\"just a string\""
+  },
+  {
+   "text": "42",
+   "compact": "42",
+   "i2": "42",
+   "i2_utf8": "42",
+   "i4_utf8": "42",
+   "compact_utf8": "42"
+  },
+  {
+   "text": "[]",
+   "compact": "[]",
+   "i2": "[]",
+   "i2_utf8": "[]",
+   "i4_utf8": "[]",
+   "compact_utf8": "[]"
+  },
+  {
+   "text": "{}",
+   "compact": "{}",
+   "i2": "{}",
+   "i2_utf8": "{}",
+   "i4_utf8": "{}",
+   "compact_utf8": "{}"
+  }
+ ],
+ "float_repr": [
+  {
+   "f": 0.0,
+   "repr": "0.0"
+  },
+  {
+   "f": 1.0,
+   "repr": "1.0"
+  },
+  {
+   "f": 0.1,
+   "repr": "0.1"
+  },
+  {
+   "f": 0.30000000000000004,
+   "repr": "0.30000000000000004"
+  },
+  {
+   "f": 1e+16,
+   "repr": "1e+16"
+  },
+  {
+   "f": 1000000000000000.0,
+   "repr": "1000000000000000.0"
+  },
+  {
+   "f": 9999999999999998.0,
+   "repr": "9999999999999998.0"
+  },
+  {
+   "f": 0.0001,
+   "repr": "0.0001"
+  },
+  {
+   "f": 1e-05,
+   "repr": "1e-05"
+  },
+  {
+   "f": 0.00012345,
+   "repr": "0.00012345"
+  },
+  {
+   "f": 123456.789,
+   "repr": "123456.789"
+  },
+  {
+   "f": 5e-324,
+   "repr": "5e-324"
+  },
+  {
+   "f": 1.7976931348623157e+308,
+   "repr": "1.7976931348623157e+308"
+  },
+  {
+   "f": 2.5,
+   "repr": "2.5"
+  },
+  {
+   "f": 100.0,
+   "repr": "100.0"
+  },
+  {
+   "f": 85.71428571428571,
+   "repr": "85.71428571428571"
+  },
+  {
+   "f": 66.67,
+   "repr": "66.67"
+  },
+  {
+   "f": 7.5,
+   "repr": "7.5"
+  }
+ ],
+ "seqmatcher": [
+  {
+   "a": "always match your belt to your shoes",
+   "b": "always match your belt to your shoe",
+   "ratio": 0.9859154929577465
+  },
+  {
+   "a": "",
+   "b": "",
+   "ratio": 1.0
+  },
+  {
+   "a": "a",
+   "b": "",
+   "ratio": 0.0
+  },
+  {
+   "a": "abc",
+   "b": "abc",
+   "ratio": 1.0
+  },
+  {
+   "a": "abcd",
+   "b": "bcde",
+   "ratio": 0.75
+  },
+  {
+   "a": "café au lait",
+   "b": "cafe au lait",
+   "ratio": 0.9166666666666666
+  },
+  {
+   "a": "never wear white socks with a suit",
+   "b": "always wear white socks with a business suit",
+   "ratio": 0.7435897435897436
+  },
+  {
+   "a": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+   "b": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxyyyyyyyyyy",
+   "ratio": 0.96
+  },
+  {
+   "a": "ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab ab",
+   "b": "ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba",
+   "ratio": 0.0
+  },
+  {
+   "a": "the quick brown fox the quick brown fox the quick brown fox the quick brown fox the quick brown fox the quick brown fox the quick brown fox the quick brown fox the quick brown fox the quick brown fox the quick brown fox the quick brown fox ",
+   "b": "the quick brown dog the quick brown dog the quick brown dog the quick brown dog the quick brown dog the quick brown dog the quick brown dog the quick brown dog the quick brown dog the quick brown dog the quick brown dog the quick brown dog extra tail",
+   "ratio": 0.06938775510204082
+  },
+  {
+   "a": "lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet ",
+   "b": "dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum dolor sit amet lorem ipsum ",
+   "ratio": 0.0
+  }
+ ],
+ "normalize": [
+  {
+   "in": "Hello, World!!  It's   me",
+   "out": "hello world its me"
+  },
+  {
+   "in": "Été chic — DON'T",
+   "out": "été chic dont"
+  },
+  {
+   "in": "   ",
+   "out": ""
+  },
+  {
+   "in": "tabs\tand\nnewlines",
+   "out": "tabs and newlines"
+  },
+  {
+   "in": "snake_case_word 123",
+   "out": "snake_case_word 123"
+  }
+ ],
+ "hash_embed": [
+  {
+   "text": "white socks business suit",
+   "vec": [
+    -0.4413016514324153,
+    0.2575235101197118,
+    0.04214021074686194,
+    -0.13812624633693635,
+    0.1346145621080312,
+    0.09949771981897956,
+    -0.07374536880700838,
+    0.1416379305658415,
+    0.2153832993728499,
+    0.017558421144525806,
+    0.19314263258978387,
+    0.017558421144525806,
+    -0.03277571946978151,
+    -0.12290894801168065,
+    0.11939726378277549,
+    -0.08428042149372388,
+    0.09247435136116924,
+    -0.4377899672035101,
+    -0.029264035240876344,
+    0.06789256175883311,
+    0.2692291242160624,
+    -0.008193929867445377,
+    -0.03511684228905161,
+    0.24932958025226645,
+    -0.3523389843001512,
+    0.09949771981897956,
+    -0.19665431681868903,
+    0.07725705303591354,
+    0.11003277250569506,
+    0.03862852651795677,
+    0.08193929867445376,
+    0.0456518949757671,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "f32": [
+    -0.4413016438484192,
+    0.2575235068798065,
+    0.042140211910009384,
+    -0.13812623918056488,
+    0.13461455702781677,
+    0.0994977205991745,
+    -0.07374536991119385,
+    0.14163793623447418,
+    0.21538330614566803,
+    0.017558421939611435,
+    0.19314263761043549,
+    0.017558421939611435,
+    -0.032775718718767166,
+    -0.12290894985198975,
+    0.11939726024866104,
+    -0.08428042382001877,
+    0.09247434884309769,
+    -0.4377899765968323,
+    -0.02926403470337391,
+    0.06789255887269974,
+    0.26922911405563354,
+    -0.008193929679691792,
+    -0.03511684387922287,
+    0.2493295818567276,
+    -0.352338969707489,
+    0.0994977205991745,
+    -0.1966543197631836,
+    0.07725705206394196,
+    0.11003277450799942,
+    0.03862852603197098,
+    0.08193930238485336,
+    0.04565189406275749,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "text": "",
+   "vec": [
+    0.3172296215985874,
+    -0.022863396151249542,
+    -0.04858471682140528,
+    -0.24863943314483877,
+    0.24292358410702639,
+    0.04858471682140528,
+    0.26292905573936975,
+    -0.07144811297265483,
+    -0.20862848988015206,
+    -0.1200328297940601,
+    -0.09145358460499817,
+    0.14861207498312204,
+    0.2400656595881202,
+    -0.15146999950202822,
+    -0.16861754661546538,
+    -0.040010943264686696,
+    -0.05144264134031147,
+    0.054300565859217664,
+    -0.09431150912390436,
+    0.30008207448515023,
+    0.017147547113437158,
+    0.045726792302499084,
+    0.17433339565327777,
+    0.21148641439905827,
+    0.17147547113437156,
+    0.2657869802582759,
+    0.22291811247468304,
+    -0.2657869802582759,
+    0.04858471682140528,
+    0.18862301824780872,
+    -0.22291811247468304,
+    0.10002735816171675,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "f32": [
+    0.31722962856292725,
+    -0.022863395512104034,
+    -0.0485847182571888,
+    -0.24863943457603455,
+    0.2429235875606537,
+    0.0485847182571888,
+    0.2629290521144867,
+    -0.07144811004400253,
+    -0.20862849056720734,
+    -0.12003283202648163,
+    -0.09145358204841614,
+    0.14861208200454712,
+    0.24006566405296326,
+    -0.15147000551223755,
+    -0.16861754655838013,
+    -0.04001094400882721,
+    -0.05144264176487923,
+    0.054300565272569656,
+    -0.09431150555610657,
+    0.30008208751678467,
+    0.017147546634078026,
+    0.04572679102420807,
+    0.174333393573761,
+    0.21148641407489777,
+    0.17147547006607056,
+    0.2657869756221771,
+    0.22291810810565948,
+    -0.2657869756221771,
+    0.0485847182571888,
+    0.18862301111221313,
+    -0.22291810810565948,
+    0.10002736002206802,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "text": "  UPPER lower  ",
+   "vec": [
+    0.12455015572601973,
+    0.18253040063295994,
+    -0.13528723811619384,
+    0.13313982163815902,
+    0.2168890642815171,
+    0.025768997736417876,
+    -0.4896109569919396,
+    0.07086474377514916,
+    -0.2984908904468404,
+    -0.09448632503353221,
+    -0.17608815119885549,
+    0.04509574603873128,
+    0.09663374151156703,
+    0.29419605749077077,
+    0.13743465459422866,
+    -0.15676140289654208,
+    -0.015031915346243761,
+    0.02147416478034823,
+    -0.09878115798960185,
+    0.07086474377514916,
+    -0.12455015572601973,
+    0.0042948329560696455,
+    0.06656991081907951,
+    0.06656991081907951,
+    -0.07086474377514916,
+    -0.3435866364855717,
+    -0.019326748302313408,
+    0.10522340742370632,
+    0.034358663648557164,
+    -0.09663374151156703,
+    0.05153799547283575,
+    0.40586171434858154,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "f32": [
+    0.12455015629529953,
+    0.18253040313720703,
+    -0.13528724014759064,
+    0.13313981890678406,
+    0.21688906848430634,
+    0.02576899714767933,
+    -0.4896109700202942,
+    0.07086474448442459,
+    -0.29849088191986084,
+    -0.09448632597923279,
+    -0.1760881543159485,
+    0.04509574547410011,
+    0.09663373976945877,
+    0.29419606924057007,
+    0.13743466138839722,
+    -0.15676140785217285,
+    -0.015031915158033371,
+    0.021474163979291916,
+    -0.09878116101026535,
+    0.07086474448442459,
+    -0.12455015629529953,
+    0.004294833168387413,
+    0.06656990945339203,
+    0.06656990945339203,
+    -0.07086474448442459,
+    -0.34358662366867065,
+    -0.019326748326420784,
+    0.1052234098315239,
+    0.034358665347099304,
+    -0.09663373976945877,
+    0.05153799429535866,
+    0.4058617055416107,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "text": "café élégant",
+   "vec": [
+    0.023795616745445766,
+    -0.2538199119514215,
+    -0.2141605507090119,
+    0.08725059473330114,
+    0.023795616745445766,
+    0.027761552869686727,
+    0.009914840310602403,
+    0.029744520931807208,
+    0.025778584807566247,
+    0.12096105178934932,
+    0.05155716961513249,
+    0.019829680621204805,
+    0.015863744496963844,
+    -0.31330895381503593,
+    0.2974452093180721,
+    0.15665447690751796,
+    0.152688540783277,
+    -0.08526762667118067,
+    0.2458880397029396,
+    -0.14872260465903606,
+    0.2538199119514215,
+    -0.1963138381499276,
+    0.19829680621204807,
+    0.16656931721812038,
+    -0.027761552869686727,
+    -0.1328588601620722,
+    -0.1963138381499276,
+    -0.2677006883862649,
+    -0.40452548467257804,
+    -0.15070557272115653,
+    0.2161435187711324,
+    -0.06742091411209634,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "f32": [
+    0.023795615881681442,
+    -0.25381991267204285,
+    -0.21416054666042328,
+    0.08725059777498245,
+    0.023795615881681442,
+    0.0277615524828434,
+    0.009914840571582317,
+    0.029744520783424377,
+    0.02577858418226242,
+    0.12096105515956879,
+    0.05155716836452484,
+    0.019829681143164635,
+    0.015863744542002678,
+    -0.3133089542388916,
+    0.2974452078342438,
+    0.1566544771194458,
+    0.15268854796886444,
+    -0.08526762574911118,
+    0.24588803946971893,
+    -0.1487226039171219,
+    0.25381991267204285,
+    -0.19631384313106537,
+    0.19829680025577545,
+    0.166569322347641,
+    -0.0277615524828434,
+    -0.13285885751247406,
+    -0.19631384313106537,
+    -0.2677007019519806,
+    -0.404525488615036,
+    -0.15070557594299316,
+    0.21614351868629456,
+    -0.06742091476917267,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "text": "a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a ",
+   "vec": [
+    0.18593962607780487,
+    0.057792045943101514,
+    0.002512697649700066,
+    -0.27639674146700727,
+    0.18593962607780487,
+    -0.25378246261970666,
+    0.15327455663170403,
+    0.18593962607780487,
+    0.30654911326340806,
+    0.16583804488020434,
+    -0.1985031143263052,
+    0.12814758013470337,
+    0.06533013889220171,
+    -0.23368088142210613,
+    0.23116818377240606,
+    -0.12814758013470337,
+    0.09799520833830257,
+    0.015076185898200395,
+    0.2789094391167073,
+    0.3015237179640079,
+    -0.2713713461676071,
+    -0.010050790598800263,
+    -0.1256348824850033,
+    -0.03517776709580092,
+    0.14322376603290377,
+    0.0,
+    -0.022614278847300592,
+    0.012563488248500329,
+    0.1180967895359031,
+    0.27639674146700727,
+    -0.14071106838320369,
+    0.1482491613323039,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "f32": [
+    0.18593962490558624,
+    0.057792045176029205,
+    0.002512697596102953,
+    -0.2763967514038086,
+    0.18593962490558624,
+    -0.2537824511528015,
+    0.1532745510339737,
+    0.18593962490558624,
+    0.3065491020679474,
+    0.16583804786205292,
+    -0.19850312173366547,
+    0.12814758718013763,
+    0.0653301402926445,
+    -0.2336808741092682,
+    0.23116818070411682,
+    -0.12814758718013763,
+    0.09799520671367645,
+    0.015076185576617718,
+    0.27890944480895996,
+    0.30152371525764465,
+    -0.27137133479118347,
+    -0.010050790384411812,
+    -0.12563487887382507,
+    -0.035177767276763916,
+    0.14322376251220703,
+    0.0,
+    -0.02261427976191044,
+    0.012563488446176052,
+    0.11809679120779037,
+    0.2763967514038086,
+    -0.14071106910705566,
+    0.14824916422367096,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "rule_key": [
+  {
+   "claim": "Never wear white socks",
+   "url": null,
+   "key": "ce3cc8bb1349dc34d8ae7275"
+  },
+  {
+   "claim": "  Never wear white socks  ",
+   "url": "https://x.example/a ",
+   "key": "2c422cceed558c01bd4434f1"
+  },
+  {
+   "claim": "A",
+   "url": "u",
+   "key": "81ee4bb219e280ed86208127"
+  },
+  {
+   "claim": "École",
+   "url": "",
+   "key": "f0f772e182a4941e6fdef311"
+  },
+  {
+   "claim": "",
+   "url": null,
+   "key": "e3b0c44298fc1c149afbf4c8"
+  }
+ ],
+ "extract_json": [
+  {
+   "text": "{\"has_fashion_rule\": true, \"rules\": [{\"rule_text\": \"Never do x\", \"rule_type\": \"fit\", \"quality_score\": 7}]}",
+   "out": {
+    "has_fashion_rule": true,
+    "rules": [
+     {
+      "rule_text": "Never do x",
+      "rule_type": "fit",
+      "quality_score": 7
+     }
+    ]
+   }
+  },
+  {
+   "text": "Sure! Here you go: {\"has_fashion_rule\": true, \"rules\": [{\"rule_text\": \"A\", \"quality_score\": 9,},],} thanks",
+   "out": {
+    "has_fashion_rule": true,
+    "rules": [
+     {
+      "rule_text": "A",
+      "quality_score": 9
+     }
+    ]
+   }
+  },
+  {
+   "text": "no json at all",
+   "out": null
+  },
+  {
+   "text": "",
+   "out": null
+  },
+  {
+   "text": "{\"has_fashion_rule\": false, \"rules\": []}",
+   "out": {
+    "has_fashion_rule": false,
+    "rules": []
+   }
+  },
+  {
+   "text": "   {\"a\": {\"b\": {\"c\": 1}}}   ",
+   "out": {
+    "b": {
+     "c": 1
+    }
+   }
+  },
+  {
+   "text": "{\"a\": 1} and {\"b\": 2}",
+   "out": {
+    "a": 1
+   }
+  },
+  {
+   "text": "[1,2,3]",
+   "out": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "text": "{\"unterminated\": ",
+   "out": null
+  },
+  {
+   "text": "```json\n{\"has_fashion_rule\": true, \"rules\": []}\n```",
+   "out": {
+    "has_fashion_rule": true,
+    "rules": []
+   }
+  }
+ ],
+ "rule_type": [
+  {
+   "text": "a tight FIT",
+   "out": "fit"
+  },
+  {
+   "text": "match colour and print",
+   "out": "color"
+  },
+  {
+   "text": "formal vs casual dress code",
+   "out": "formality"
+  },
+  {
+   "text": "wear a watch",
+   "out": "accessories"
+  },
+  {
+   "text": "this is style",
+   "out": "style"
+  },
+  {
+   "text": "random text",
+   "out": "general"
+  },
+  {
+   "text": "size matters and color too",
+   "out": "fit"
+  }
+ ],
+ "system_prompt_sha": "7224f17df4ea07aa71d64178fa1128b77eaca72029c2e82e482ac662c8b10ba2",
+ "prompt": [
+  {
+   "text": "Never button the bottom button of a suit jacket",
+   "prompt": "<s>[INST] You are a fashion expert who analyzes fashion articles and extracts specific rules. \n\nIMPORTANT INSTRUCTIONS:\n1. Look for sentences containing SPECIFIC fashion advice about:\n   - How clothes should fit\n   - What colors match with what\n   - When to wear certain items\n   - What combinations to avoid\n   - Specific measurements or proportions\n   - Clear do's and don'ts\n\n2. Focus on sentences that:\n   - Start with action words: \"Always\", \"Never\", \"Make sure\", \"Avoid\", \"Choose\", \"Match\", \"Pair\"\n   - Give specific measurements: \"should fall to\", \"about half an inch\", \"no more than\"\n   - State clear rules: \"blue suits match with brown shoes\", \"belt should match your shoes\"\n   \n3. COMPLETELY IGNORE:\n   - Promotional text about the website/article\n   - Navigation or menu items\n   - Generic statements without specific advice\n   - Marketing messages or ads\n   - Links or references\n   - Anything about buying or shopping\n\nEXAMPLES OF GOOD RULES:\n✓ \"A suit jacket's sleeves should show about 1/4 inch of shirt cuff\"\n✓ \"Never wear a black belt with brown shoes\"\n✓ \"Your tie width should match your lapel width\"\n✓ \"The bottom button of a suit jacket should always remain unbuttoned\"\n\nEXAMPLES OF BAD RULES (DO NOT EXTRACT):\n✗ \"Check out our style guide for more tips\"\n✗ \"We have the best fashion advice\"\n✗ \"Learn more about men's fashion\"\n✗ \"Buy our style course for expert tips\"\n\nRules must be:\n- Specific and actionable\n- Related to fashion, style, or clothing\n- Independent of any website or platform\n- Clear and direct statements\n\nReturn your response as a JSON object with this EXACT structure:\n{\n  \"has_fashion_rule\": true,\n  \"rules\": [\n    {\"rule_text\": \"Clear statement of the fashion rule\", \"rule_type\": \"fit\", \"quality_score\": 7, \"word_count\": 8}\n  ]\n}\n\nRule types: fit, color, style, formality, accessories, general\nQuality score: 1-10 (10 = highly specific and actionable)\n\nExamples of GOOD rules:\n✓ \"Never wear a black belt with brown shoes\"\n✓ \"A suit jacket's sleeves should end at your wrist bone\"\n✓ \"Match your socks to your pants, not your shoes\"\n\nExamples of BAD rules (do not extract):\n✗ \"Check out our style guide\"\n✗ \"Learn more fashion tips\"\n✗ \"Subscribe to our newsletter\"\n✗ \"Visit our website for more\"\n\nInput: \"Never button the bottom button of a suit jacket\"\nOutput: {\"has_fashion_rule\": true, \"rules\": [{\"rule_text\": \"Never button the bottom button of a suit jacket\", \"rule_type\": \"formality\", \"quality_score\": 9, \"word_count\": 9}]}\n\nInput: \"Check out our top 10 fashion tips!\"\nOutput: {\"has_fashion_rule\": false, \"rules\": []}\n\nReturn ONLY valid JSON, no other text.\n\nAnalyze this text and extract any fashion rules or advice:\n\nNever button the bottom button of a suit jacket\n\nReturn only valid JSON. [/INST]"
+  }
+ ],
+ "llm": [
+  {
+   "text": "Never button the bottom button of a suit jacket, it is bad form.",
+   "response": "{\"has_fashion_rule\": true, \"rules\": [{\"rule_text\": \"Never button the bottom button of a suit jacket\", \"rule_type\": \"formality\", \"quality_score\": 9}]}",
+   "rules": [
+    {
+     "rule_text": "Never button the bottom button of a suit jacket",
+     "rule_type": "formality",
+     "quality_score": 9,
+     "word_count": 9
+    }
+   ],
+   "prompt": "<s>[INST] You are a fashion expert who analyzes fashion articles and extracts specific rules. \n\nIMPORTANT INSTRUCTIONS:\n1. Look for sentences containing SPECIFIC fashion advice about:\n   - How clothes should fit\n   - What colors match with what\n   - When to wear certain items\n   - What combinations to avoid\n   - Specific measurements or proportions\n   - Clear do's and don'ts\n\n2. Focus on sentences that:\n   - Start with action words: \"Always\", \"Never\", \"Make sure\", \"Avoid\", \"Choose\", \"Match\", \"Pair\"\n   - Give specific measurements: \"should fall to\", \"about half an inch\", \"no more than\"\n   - State clear rules: \"blue suits match with brown shoes\", \"belt should match your shoes\"\n   \n3. COMPLETELY IGNORE:\n   - Promotional text about the website/article\n   - Navigation or menu items\n   - Generic statements without specific advice\n   - Marketing messages or ads\n   - Links or references\n   - Anything about buying or shopping\n\nEXAMPLES OF GOOD RULES:\n✓ \"A suit jacket's sleeves should show about 1/4 inch of shirt cuff\"\n✓ \"Never wear a black belt with brown shoes\"\n✓ \"Your tie width should match your lapel width\"\n✓ \"The bottom button of a suit jacket should always remain unbuttoned\"\n\nEXAMPLES OF BAD RULES (DO NOT EXTRACT):\n✗ \"Check out our style guide for more tips\"\n✗ \"We have the best fashion advice\"\n✗ \"Learn more about men's fashion\"\n✗ \"Buy our style course for expert tips\"\n\nRules must be:\n- Specific and actionable\n- Related to fashion, style, or clothing\n- Independent of any website or platform\n- Clear and direct statements\n\nReturn your response as a JSON object with this EXACT structure:\n{\n  \"has_fashion_rule\": true,\n  \"rules\": [\n    {\"rule_text\": \"Clear statement of the fashion rule\", \"rule_type\": \"fit\", \"quality_score\": 7, \"word_count\": 8}\n  ]\n}\n\nRule types: fit, color, style, formality, accessories, general\nQuality score: 1-10 (10 = highly specific and actionable)\n\nExamples of GOOD rules:\n✓ \"Never wear a black belt with brown shoes\"\n✓ \"A suit jacket's sleeves should end at your wrist bone\"\n✓ \"Match your socks to your pants, not your shoes\"\n\nExamples of BAD rules (do not extract):\n✗ \"Check out our style guide\"\n✗ \"Learn more fashion tips\"\n✗ \"Subscribe to our newsletter\"\n✗ \"Visit our website for more\"\n\nInput: \"Never button the bottom button of a suit jacket\"\nOutput: {\"has_fashion_rule\": true, \"rules\": [{\"rule_text\": \"Never button the bottom button of a suit jacket\", \"rule_type\": \"formality\", \"quality_score\": 9, \"word_count\": 9}]}\n\nInput: \"Check out our top 10 fashion tips!\"\nOutput: {\"has_fashion_rule\": false, \"rules\": []}\n\nReturn ONLY valid JSON, no other text.\n\nAnalyze this text and extract any fashion rules or advice:\n\nNever button the bottom button of a suit jacket, it is bad form.\n\nReturn only valid JSON. [/INST]",
+   "max_tokens": 512
+  },
+  {
+   "text": "Shirt cuffs should show about half an inch beyond the jacket sleeve always.",
+   "response": "Here: {\"has_fashion_rule\": true, \"rules\": [{\"rule_text\": \"Show half an inch of cuff\", \"rule_type\": \"fit\", \"quality_score\": 8, \"word_count\": 99},]}",
+   "rules": [
+    {
+     "rule_text": "Show half an inch of cuff",
+     "rule_type": "fit",
+     "quality_score": 8,
+     "word_count": 99
+    }
+   ],
+   "prompt": "<s>[INST] You are a fashion expert who analyzes fashion articles and extracts specific rules. \n\nIMPORTANT INSTRUCTIONS:\n1. Look for sentences containing SPECIFIC fashion advice about:\n   - How clothes should fit\n   - What colors match with what\n   - When to wear certain items\n   - What combinations to avoid\n   - Specific measurements or proportions\n   - Clear do's and don'ts\n\n2. Focus on sentences that:\n   - Start with action words: \"Always\", \"Never\", \"Make sure\", \"Avoid\", \"Choose\", \"Match\", \"Pair\"\n   - Give specific measurements: \"should fall to\", \"about half an inch\", \"no more than\"\n   - State clear rules: \"blue suits match with brown shoes\", \"belt should match your shoes\"\n   \n3. COMPLETELY IGNORE:\n   - Promotional text about the website/article\n   - Navigation or menu items\n   - Generic statements without specific advice\n   - Marketing messages or ads\n   - Links or references\n   - Anything about buying or shopping\n\nEXAMPLES OF GOOD RULES:\n✓ \"A suit jacket's sleeves should show about 1/4 inch of shirt cuff\"\n✓ \"Never wear a black belt with brown shoes\"\n✓ \"Your tie width should match your lapel width\"\n✓ \"The bottom button of a suit jacket should always remain unbuttoned\"\n\nEXAMPLES OF BAD RULES (DO NOT EXTRACT):\n✗ \"Check out our style guide for more tips\"\n✗ \"We have the best fashion advice\"\n✗ \"Learn more about men's fashion\"\n✗ \"Buy our style course for expert tips\"\n\nRules must be:\n- Specific and actionable\n- Related to fashion, style, or clothing\n- Independent of any website or platform\n- Clear and direct statements\n\nReturn your response as a JSON object with this EXACT structure:\n{\n  \"has_fashion_rule\": true,\n  \"rules\": [\n    {\"rule_text\": \"Clear statement of the fashion rule\", \"rule_type\": \"fit\", \"quality_score\": 7, \"word_count\": 8}\n  ]\n}\n\nRule types: fit, color, style, formality, accessories, general\nQuality score: 1-10 (10 = highly specific and actionable)\n\nExamples of GOOD rules:\n✓ \"Never wear a black belt with brown shoes\"\n✓ \"A suit jacket's sleeves should end at your wrist bone\"\n✓ \"Match your socks to your pants, not your shoes\"\n\nExamples of BAD rules (do not extract):\n✗ \"Check out our style guide\"\n✗ \"Learn more fashion tips\"\n✗ \"Subscribe to our newsletter\"\n✗ \"Visit our website for more\"\n\nInput: \"Never button the bottom button of a suit jacket\"\nOutput: {\"has_fashion_rule\": true, \"rules\": [{\"rule_text\": \"Never button the bottom button of a suit jacket\", \"rule_type\": \"formality\", \"quality_score\": 9, \"word_count\": 9}]}\n\nInput: \"Check out our top 10 fashion tips!\"\nOutput: {\"has_fashion_rule\": false, \"rules\": []}\n\nReturn ONLY valid JSON, no other text.\n\nAnalyze this text and extract any fashion rules or advice:\n\nShirt cuffs should show about half an inch beyond the jacket sleeve always.\n\nReturn only valid JSON. [/INST]",
+   "max_tokens": 512
+  },
+  {
+   "text": "Check out our top 10 fashion tips for this season everyone!",
+   "response": "{\"has_fashion_rule\": false, \"rules\": []}",
+   "rules": [],
+   "prompt": "<s>[INST] You are a fashion expert who analyzes fashion articles and extracts specific rules. \n\nIMPORTANT INSTRUCTIONS:\n1. Look for sentences containing SPECIFIC fashion advice about:\n   - How clothes should fit\n   - What colors match with what\n   - When to wear certain items\n   - What combinations to avoid\n   - Specific measurements or proportions\n   - Clear do's and don'ts\n\n2. Focus on sentences that:\n   - Start with action words: \"Always\", \"Never\", \"Make sure\", \"Avoid\", \"Choose\", \"Match\", \"Pair\"\n   - Give specific measurements: \"should fall to\", \"about half an inch\", \"no more than\"\n   - State clear rules: \"blue suits match with brown shoes\", \"belt should match your shoes\"\n   \n3. COMPLETELY IGNORE:\n   - Promotional text about the website/article\n   - Navigation or menu items\n   - Generic statements without specific advice\n   - Marketing messages or ads\n   - Links or references\n   - Anything about buying or shopping\n\nEXAMPLES OF GOOD RULES:\n✓ \"A suit jacket's sleeves should show about 1/4 inch of shirt cuff\"\n✓ \"Never wear a black belt with brown shoes\"\n✓ \"Your tie width should match your lapel width\"\n✓ \"The bottom button of a suit jacket should always remain unbuttoned\"\n\nEXAMPLES OF BAD RULES (DO NOT EXTRACT):\n✗ \"Check out our style guide for more tips\"\n✗ \"We have the best fashion advice\"\n✗ \"Learn more about men's fashion\"\n✗ \"Buy our style course for expert tips\"\n\nRules must be:\n- Specific and actionable\n- Related to fashion, style, or clothing\n- Independent of any website or platform\n- Clear and direct statements\n\nReturn your response as a JSON object with this EXACT structure:\n{\n  \"has_fashion_rule\": true,\n  \"rules\": [\n    {\"rule_text\": \"Clear statement of the fashion rule\", \"rule_type\": \"fit\", \"quality_score\": 7, \"word_count\": 8}\n  ]\n}\n\nRule types: fit, color, style, formality, accessories, general\nQuality score: 1-10 (10 = highly specific and actionable)\n\nExamples of GOOD rules:\n✓ \"Never wear a black belt with brown shoes\"\n✓ \"A suit jacket's sleeves should end at your wrist bone\"\n✓ \"Match your socks to your pants, not your shoes\"\n\nExamples of BAD rules (do not extract):\n✗ \"Check out our style guide\"\n✗ \"Learn more fashion tips\"\n✗ \"Subscribe to our newsletter\"\n✗ \"Visit our website for more\"\n\nInput: \"Never button the bottom button of a suit jacket\"\nOutput: {\"has_fashion_rule\": true, \"rules\": [{\"rule_text\": \"Never button the bottom button of a suit jacket\", \"rule_type\": \"formality\", \"quality_score\": 9, \"word_count\": 9}]}\n\nInput: \"Check out our top 10 fashion tips!\"\nOutput: {\"has_fashion_rule\": false, \"rules\": []}\n\nReturn ONLY valid JSON, no other text.\n\nAnalyze this text and extract any fashion rules or advice:\n\nCheck out our top 10 fashion tips for this season everyone!\n\nReturn only valid JSON. [/INST]",
+   "max_tokens": 512
+  },
+  {
+   "text": "Garbage response test text that is long enough to be processed ok.",
+   "response": "I cannot comply.",
+   "rules": [],
+   "prompt": "<s>[INST] You are a fashion expert who analyzes fashion articles and extracts specific rules. \n\nIMPORTANT INSTRUCTIONS:\n1. Look for sentences containing SPECIFIC fashion advice about:\n   - How clothes should fit\n   - What colors match with what\n   - When to wear certain items\n   - What combinations to avoid\n   - Specific measurements or proportions\n   - Clear do's and don'ts\n\n2. Focus on sentences that:\n   - Start with action words: \"Always\", \"Never\", \"Make sure\", \"Avoid\", \"Choose\", \"Match\", \"Pair\"\n   - Give specific measurements: \"should fall to\", \"about half an inch\", \"no more than\"\n   - State clear rules: \"blue suits match with brown shoes\", \"belt should match your shoes\"\n   \n3. COMPLETELY IGNORE:\n   - Promotional text about the website/article\n   - Navigation or menu items\n   - Generic statements without specific advice\n   - Marketing messages or ads\n   - Links or references\n   - Anything about buying or shopping\n\nEXAMPLES OF GOOD RULES:\n✓ \"A suit jacket's sleeves should show about 1/4 inch of shirt cuff\"\n✓ \"Never wear a black belt with brown shoes\"\n✓ \"Your tie width should match your lapel width\"\n✓ \"The bottom button of a suit jacket should always remain unbuttoned\"\n\nEXAMPLES OF BAD RULES (DO NOT EXTRACT):\n✗ \"Check out our style guide for more tips\"\n✗ \"We have the best fashion advice\"\n✗ \"Learn more about men's fashion\"\n✗ \"Buy our style course for expert tips\"\n\nRules must be:\n- Specific and actionable\n- Related to fashion, style, or clothing\n- Independent of any website or platform\n- Clear and direct statements\n\nReturn your response as a JSON object with this EXACT structure:\n{\n  \"has_fashion_rule\": true,\n  \"rules\": [\n    {\"rule_text\": \"Clear statement of the fashion rule\", \"rule_type\": \"fit\", \"quality_score\": 7, \"word_count\": 8}\n  ]\n}\n\nRule types: fit, color, style, formality, accessories, general\nQuality score: 1-10 (10 = highly specific and actionable)\n\nExamples of GOOD rules:\n✓ \"Never wear a black belt with brown shoes\"\n✓ \"A suit jacket's sleeves should end at your wrist bone\"\n✓ \"Match your socks to your pants, not your shoes\"\n\nExamples of BAD rules (do not extract):\n✗ \"Check out our style guide\"\n✗ \"Learn more fashion tips\"\n✗ \"Subscribe to our newsletter\"\n✗ \"Visit our website for more\"\n\nInput: \"Never button the bottom button of a suit jacket\"\nOutput: {\"has_fashion_rule\": true, \"rules\": [{\"rule_text\": \"Never button the bottom button of a suit jacket\", \"rule_type\": \"formality\", \"quality_score\": 9, \"word_count\": 9}]}\n\nInput: \"Check out our top 10 fashion tips!\"\nOutput: {\"has_fashion_rule\": false, \"rules\": []}\n\nReturn ONLY valid JSON, no other text.\n\nAnalyze this text and extract any fashion rules or advice:\n\nGarbage response test text that is long enough to be processed ok.\n\nReturn only valid JSON. [/INST]",
+   "max_tokens": 512
+  },
+  {
+   "text": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL",
+   "response": "{\"has_fashion_rule\": true, \"rules\": [{\"rule_text\": \"Long input rule text here\", \"rule_type\": \"general\", \"quality_score\": 5}]}",
+   "rules": [
+    {
+     "rule_text": "Long input rule text here",
+     "rule_type": "general",
+     "quality_score": 5,
+     "word_count": 5
+    }
+   ],
+   "prompt": "<s>[INST] You are a fashion expert who analyzes fashion articles and extracts specific rules. \n\nIMPORTANT INSTRUCTIONS:\n1. Look for sentences containing SPECIFIC fashion advice about:\n   - How clothes should fit\n   - What colors match with what\n   - When to wear certain items\n   - What combinations to avoid\n   - Specific measurements or proportions\n   - Clear do's and don'ts\n\n2. Focus on sentences that:\n   - Start with action words: \"Always\", \"Never\", \"Make sure\", \"Avoid\", \"Choose\", \"Match\", \"Pair\"\n   - Give specific measurements: \"should fall to\", \"about half an inch\", \"no more than\"\n   - State clear rules: \"blue suits match with brown shoes\", \"belt should match your shoes\"\n   \n3. COMPLETELY IGNORE:\n   - Promotional text about the website/article\n   - Navigation or menu items\n   - Generic statements without specific advice\n   - Marketing messages or ads\n   - Links or references\n   - Anything about buying or shopping\n\nEXAMPLES OF GOOD RULES:\n✓ \"A suit jacket's sleeves should show about 1/4 inch of shirt cuff\"\n✓ \"Never wear a black belt with brown shoes\"\n✓ \"Your tie width should match your lapel width\"\n✓ \"The bottom button of a suit jacket should always remain unbuttoned\"\n\nEXAMPLES OF BAD RULES (DO NOT EXTRACT):\n✗ \"Check out our style guide for more tips\"\n✗ \"We have the best fashion advice\"\n✗ \"Learn more about men's fashion\"\n✗ \"Buy our style course for expert tips\"\n\nRules must be:\n- Specific and actionable\n- Related to fashion, style, or clothing\n- Independent of any website or platform\n- Clear and direct statements\n\nReturn your response as a JSON object with this EXACT structure:\n{\n  \"has_fashion_rule\": true,\n  \"rules\": [\n    {\"rule_text\": \"Clear statement of the fashion rule\", \"rule_type\": \"fit\", \"quality_score\": 7, \"word_count\": 8}\n  ]\n}\n\nRule types: fit, color, style, formality, accessories, general\nQuality score: 1-10 (10 = highly specific and actionable)\n\nExamples of GOOD rules:\n✓ \"Never wear a black belt with brown shoes\"\n✓ \"A suit jacket's sleeves should end at your wrist bone\"\n✓ \"Match your socks to your pants, not your shoes\"\n\nExamples of BAD rules (do not extract):\n✗ \"Check out our style guide\"\n✗ \"Learn more fashion tips\"\n✗ \"Subscribe to our newsletter\"\n✗ \"Visit our website for more\"\n\nInput: \"Never button the bottom button of a suit jacket\"\nOutput: {\"has_fashion_rule\": true, \"rules\": [{\"rule_text\": \"Never button the bottom button of a suit jacket\", \"rule_type\": \"formality\", \"quality_score\": 9, \"word_count\": 9}]}\n\nInput: \"Check out our top 10 fashion tips!\"\nOutput: {\"has_fashion_rule\": false, \"rules\": []}\n\nReturn ONLY valid JSON, no other text.\n\nAnalyze this text and extract any fashion rules or advice:\n\nLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL...\n\nReturn only valid JSON. [/INST]",
+   "max_tokens": 512
+  },
+  {
+   "text": "short",
+   "response": "{\"has_fashion_rule\": true, \"rules\": []}",
+   "rules": [],
+   "prompt": null,
+   "max_tokens": null
+  }
+ ],
+ "transformer": [
+  {
+   "text": "You should always wear a belt that matches your shoes for a formal outfit. Buy now! Casual style is about fit and color coordination of clothes. Short one.",
+   "rules": [
+    {
+     "rule_text": "You should always wear a belt that matches your shoes for a formal outfit",
+     "rule_type": "fit",
+     "quality_score": 6,
+     "word_count": 14
+    },
+    {
+     "rule_text": "Casual style is about fit and color coordination of clothes",
+     "rule_type": "fit",
+     "quality_score": 7,
+     "word_count": 10
+    }
+   ]
+  },
+  {
+   "text": "Nothing relevant here at all, just weather talk and sports results today.",
+   "rules": []
+  },
+  {
+   "text": "Wear a dark formal suit to a business dinner; pair shoes and accessories carefully with a watch? Yes! Match color and pattern.",
+   "rules": [
+    {
+     "rule_text": "Wear a dark formal suit to a business dinner; pair shoes and accessories carefully with a watch",
+     "rule_type": "formality",
+     "quality_score": 7,
+     "word_count": 17
+    },
+    {
+     "rule_text": "Match color and pattern",
+     "rule_type": "color",
+     "quality_score": 7,
+     "word_count": 4
+    }
+   ]
+  }
+ ],
+ "validator": [
+  {
+   "rule": {
+    "rule_text": "Always match your belt to your shoes."
+   },
+   "ok": true,
+   "err": null
+  },
+  {
+   "rule": {
+    "rule_text": "never lower case start."
+   },
+   "ok": false,
+   "err": "No capital start"
+  },
+  {
+   "rule": {
+    "rule_text": "Always match belts and shoes"
+   },
+   "ok": false,
+   "err": "No punctuation"
+  },
+  {
+   "rule": {
+    "rule_text": "Should you wear a suit with brown shoes?"
+   },
+   "ok": false,
+   "err": "No punctuation"
+  },
+  {
+   "rule": {
+    "rule_text": "Wear it."
+   },
+   "ok": false,
+   "err": "Too short (2 words)"
+  },
+  {
+   "rule": {
+    "rule_text": "Always wear a very long suit word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word ."
+   },
+   "ok": false,
+   "err": "Too long (37 words)"
+  },
+  {
+   "rule": {
+    "rule_text": "Always buy a shirt from our shop today."
+   },
+   "ok": false,
+   "err": "Prohibited content"
+  },
+  {
+   "rule": {
+    "rule_text": "Wear what you like, honestly, truly."
+   },
+   "ok": false,
+   "err": "No advice indicator"
+  },
+  {
+   "rule": {
+    "rule_text": "Always eat well and sleep early tonight."
+   },
+   "ok": false,
+   "err": "No fashion terms"
+  },
+  {
+   "rule": {
+    "rule_text": "Always Wear Your Best Suit To Every Event Today."
+   },
+   "ok": false,
+   "err": "Too many capitals (article title)"
+  },
+  {
+   "rule": {
+    "rule_text": "Always wear a suit.",
+    "word_count": 12
+   },
+   "ok": true,
+   "err": null
+  },
+  {
+   "rule": {
+    "rule_text": "Always wear a suit.",
+    "word_count": 2.5
+   },
+   "ok": false,
+   "err": "Too short (2.5 words)"
+  },
+  {
+   "rule": {
+    "rule_text": ""
+   },
+   "ok": false,
+   "err": "No capital start"
+  },
+  {
+   "rule": {},
+   "ok": false,
+   "err": "No capital start"
+  },
+  {
+   "rule": {
+    "rule_text": "Always click here for the best shirt style."
+   },
+   "ok": false,
+   "err": "Prohibited content"
+  },
+  {
+   "rule": {
+    "rule_text": "You must wear a tie, I've heard so for each suit."
+   },
+   "ok": false,
+   "err": "Prohibited content"
+  },
+  {
+   "rule": {
+    "rule_text": "Étoile: always wear a good suit jacket here."
+   },
+   "ok": true,
+   "err": null
+  },
+  {
+   "rule": {
+    "rule_text": "Always pay $20 for a shirt that you wear."
+   },
+   "ok": false,
+   "err": "Prohibited content"
+  },
+  {
+   "rule": {
+    "rule_text": "Always ensure your jacket fits well, it is best."
+   },
+   "ok": true,
+   "err": null
+  }
+ ],
+ "cleaner": [
+  {
+   "config": {},
+   "results": [
+    {
+     "rule": {
+      "rule_text": "Always pair a navy blazer with charcoal grey trousers for formal interviews",
+      "quality_score": 8
+     },
+     "res": {
+      "valid": true,
+      "reasons": []
+     }
+    },
+    {
+     "rule": {
+      "rule_text": "Check out our newsletter to learn more about style",
+      "quality_score": 8
+     },
+     "res": {
+      "valid": false,
+      "reasons": [
+       "Contains promotional content",
+       "Contains navigational content",
+       "No advice indicators found"
+      ]
+     }
+    },
+    {
+     "rule": {
+      "rule_text": "Wear it",
+      "quality_score": 9
+     },
+     "res": {
+      "valid": false,
+      "reasons": [
+       "Too short: 2 words",
+       "No advice indicators found"
+      ]
+     }
+    },
+    {
+     "rule": {
+      "rule_text": "You should avoid low quality ideas about shoes always",
+      "quality_score": 3
+     },
+     "res": {
+      "valid": false,
+      "reasons": [
+       "Low quality score: 3",
+       "Contains navigational content"
+      ]
+     }
+    },
+    {
+     "rule": {
+      "rule_text": "Visit the home page to search for shirts you should buy today",
+      "quality_score": 9
+     },
+     "res": {
+      "valid": false,
+      "reasons": [
+       "Contains promotional content",
+       "Contains navigational content"
+      ]
+     }
+    },
+    {
+     "rule": {
+      "rule_text": "Consider matching your belt and your shoes together for a polished outfit",
+      "quality_score": 7.5
+     },
+     "res": {
+      "valid": true,
+      "reasons": []
+     }
+    },
+    {
+     "rule": {
+      "rule_text": "Consider pairing shoes with a subscribe™ jacket you must wear",
+      "quality_score": 7
+     },
+     "res": {
+      "valid": false,
+      "reasons": [
+       "Contains promotional content"
+      ]
+     }
+    },
+    {
+     "rule": {
+      "quality_score": 8
+     },
+     "res": {
+      "valid": false,
+      "reasons": [
+       "Too short: 0 words",
+       "No fashion-related keywords found",
+       "No advice indicators found"
+      ]
+     }
+    },
+    {
+     "rule": {
+      "rule_text": "Try a ®ed shirt look",
+      "quality_score": 7
+     },
+     "res": {
+      "valid": false,
+      "reasons": [
+       "Contains promotional content"
+      ]
+     }
+    },
+    {
+     "rule": {
+      "rule_text": "Should wear this suit.",
+      "quality_score": 7
+     },
+     "res": {
+      "valid": false,
+      "reasons": [
+       "Too short: 4 words"
+      ]
+     }
+    },
+    {
+     "rule": {
+      "rule_text": "Dress to avoid sections",
+      "quality_score": 9
+     },
+     "res": {
+      "valid": false,
+      "reasons": [
+       "Too short: 4 words",
+       "Contains navigational content"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "config": {
+    "min_word_count": 3,
+    "max_word_count": 9,
+    "min_quality_score": 5
+   },
+   "results": [
+    {
+     "rule": {
+      "rule_text": "Always pair a navy blazer with charcoal grey trousers for formal interviews",
+      "quality_score": 8
+     },
+     "res": {
+      "valid": false,
+      "reasons": [
+       "Too long: 12 words"
+      ]
+     }
+    },
+    {
+     "rule": {
+      "rule_text": "Check out our newsletter to learn more about style",
+      "quality_score": 8
+     },
+     "res": {
+      "valid": false,
+      "reasons": [
+       "Contains promotional content",
+       "Contains navigational content",
+       "No advice indicators found"
+      ]
+     }
+    },
+    {
+     "rule": {
+      "rule_text": "Wear it",
+      "quality_score": 9
+     },
+     "res": {
+      "valid": false,
+      "reasons": [
+       "Too short: 2 words",
+       "No advice indicators found"
+      ]
+     }
+    },
+    {
+     "rule": {
+      "rule_text": "You should avoid low quality ideas about shoes always",
+      "quality_score": 3
+     },
+     "res": {
+      "valid": false,
+      "reasons": [
+       "Low quality score: 3",
+       "Contains navigational content"
+      ]
+     }
+    },
+    {
+     "rule": {
+      "rule_text": "Visit the home page to search for shirts you should buy today",
+      "quality_score": 9
+     },
+     "res": {
+      "valid": false,
+      "reasons": [
+       "Too long: 12 words",
+       "Contains promotional content",
+       "Contains navigational content"
+      ]
+     }
+    },
+    {
+     "rule": {
+      "rule_text": "Consider matching your belt and your shoes together for a polished outfit",
+      "quality_score": 7.5
+     },
+     "res": {
+      "valid": false,
+      "reasons": [
+       "Too long: 12 words"
+      ]
+     }
+    },
+    {
+     "rule": {
+      "rule_text": "Consider pairing shoes with a subscribe™ jacket you must wear",
+      "quality_score": 7
+     },
+     "res": {
+      "valid": false,
+      "reasons": [
+       "Too long: 10 words",
+       "Contains promotional content"
+      ]
+     }
+    },
+    {
+     "rule": {
+      "quality_score": 8
+     },
+     "res": {
+      "valid": false,
+      "reasons": [
+       "Too short: 0 words",
+       "No fashion-related keywords found",
+       "No advice indicators found"
+      ]
+     }
+    },
+    {
+     "rule": {
+      "rule_text": "Try a ®ed shirt look",
+      "quality_score": 7
+     },
+     "res": {
+      "valid": false,
+      "reasons": [
+       "Contains promotional content"
+      ]
+     }
+    },
+    {
+     "rule": {
+      "rule_text": "Should wear this suit.",
+      "quality_score": 7
+     },
+     "res": {
+      "valid": true,
+      "reasons": []
+     }
+    },
+    {
+     "rule": {
+      "rule_text": "Dress to avoid sections",
+      "quality_score": 9
+     },
+     "res": {
+      "valid": false,
+      "reasons": [
+       "Contains navigational content"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "html_text": [
+  {
+   "html": "<html><body><article><h1>Title of the big guide to everything</h1><p>Paragraph one is quite long enough to survive the filter.</p><p>tiny</p></article></body></html>",
+   "text": "Title of the big guide to everything Paragraph one is quite long enough to survive the filter."
+  },
+  {
+   "html": "<html><body><main><p>Main paragraph text that is long enough to be included here ok.</p><ul><li>List <b>item</b> with <i>inline</i> markup that is long enough to count.</li></ul></main></body></html>",
+   "text": "Main paragraph text that is long enough to be included here ok. List item with inline markup that is long enough to count."
+  },
+  {
+   "html": "<html><body><div class='post-content'><p>Inside post content div with a sufficiently long paragraph of text.</p></div><div class='widget'><p>Widget text that is long enough but removed by the class filter.</p></div></body></html>",
+   "text": "Inside post content div with a sufficiently long paragraph of text."
+  },
+  {
+   "html": "<html><body><p>Entities &amp; &lt;things&gt; &mdash; café are decoded in this sufficiently long paragraph.</p><!-- a comment that is long enough to count if it were text -->\n<p>  Whitespace   collapsing\n  across\tlines in a long enough paragraph here.  </p></body></html>",
+   "text": "Entities & <things> — café are decoded in this sufficiently long paragraph. Whitespace   collapsing\n  across\tlines in a long enough paragraph here."
+  },
+  {
+   "html": "<html><body><nav><p>Nav text which is long enough to count but removed.</p></nav><div class='article-body'><h2>Heading level two long enough to count as text</h2><p>Para with<br>break tag inside is long enough to count.</p></div></body></html>",
+   "text": "Heading level two long enough to count as text Para with break tag inside is long enough to count."
+  },
+  {
+   "html": "<html><body><div class='header-bar'><p>Contains the letters ad so it is removed by selector.</p></div><p>Plain paragraph outside any container that is long enough to keep.</p></body></html>",
+   "text": "Plain paragraph outside any container that is long enough to keep."
+  },
+  {
+   "html": "<html><body><script>alert('x should never appear in the output at all, really not')</script><style>p{color:red}</style><p>Only this paragraph with a long enough text remains.</p></body></html>",
+   "text": "Only this paragraph with a long enough text remains."
+  },
+  {
+   "html": "",
+   "text": ""
+  },
+  {
+   "html": "<html><body><ol><li>First numbered rule you should always follow in the wardrobe.</li><li>Second numbered rule: never wear a belt with brown shoes at formal events.</li></ol></body></html>",
+   "text": "First numbered rule you should always follow in the wardrobe. Second numbered rule: never wear a belt with brown shoes at formal events."
+  }
+ ],
+ "domain": [
+  {
+   "url": "http://a.example/x",
+   "domain": "a.example"
+  },
+  {
+   "url": "http://h:1",
+   "domain": "h:1"
+  },
+  {
+   "url": "nonsense",
+   "domain": "unknown"
+  },
+  {
+   "url": "a/b/c",
+   "domain": "c"
+  },
+  {
+   "url": "https://x.y.z:99/p?q",
+   "domain": "x.y.z:99"
+  }
+ ],
+ "candidates": [
+  {
+   "html": "<html><body><article><h1>Title of the big guide to everything</h1><p>Paragraph one is quite long enough to survive the filter.</p><p>tiny</p></article></body></html>",
+   "source": "http://s.example/p",
+   "out": []
+  },
+  {
+   "html": "<html><body><main><p>Main paragraph text that is long enough to be included here ok.</p><ul><li>List <b>item</b> with <i>inline</i> markup that is long enough to count.</li></ul></main></body></html>",
+   "source": "http://s.example/p",
+   "out": [
+    {
+     "text": "List item with inline markup that is long enough to count.",
+     "source": "http://s.example/p"
+    }
+   ]
+  },
+  {
+   "html": "<html><body><ol><li>First numbered rule you should always follow in the wardrobe.</li><li>Second numbered rule: never wear a belt with brown shoes at formal events.</li></ol></body></html>",
+   "source": "http://s.example/p",
+   "out": [
+    {
+     "text": "First numbered rule you should always follow in the wardrobe.",
+     "source": "http://s.example/p"
+    },
+    {
+     "text": "Second numbered rule: never wear a belt with brown shoes at formal events.",
+     "source": "http://s.example/p"
+    }
+   ]
+  },
+  {
+   "html": "<html><body><article><p>1. Always match your shoes with your belt for a clean look. 2. Never wear white socks with a suit jacket ever. 3) Avoid pairing patterns on patterns in outfits.</p><p>You should never roll your sleeves above the elbow because it looks sloppy overall.</p><p>Plain paragraph without any advice words but it is long enough to be a line really.</p></article></body></html>",
+   "source": "http://s.example/p",
+   "out": [
+    {
+     "text": "Always match your shoes with your belt for a clean look.",
+     "source": "http://s.example/p"
+    },
+    {
+     "text": "Never wear white socks with a suit jacket ever.",
+     "source": "http://s.example/p"
+    },
+    {
+     "text": "Avoid pairing patterns on patterns in outfits.",
+     "source": "http://s.example/p"
+    },
+    {
+     "text": "You should never roll your sleeves above the elbow because it looks sloppy overall.",
+     "source": "http://s.example/p"
+    }
+   ]
+  },
+  {
+   "html": "<html><body><div class='content'><ul><li>Item one long enough to be a candidate item okay.</li><li>Item one long enough to be a candidate item okay.</li></ul></div><main><p>main should be skipped because content div is found first, really long text, always.</p></main></body></html>",
+   "source": "http://s.example/p",
+   "out": [
+    {
+     "text": "Item one long enough to be a candidate item okay.",
+     "source": "http://s.example/p"
+    }
+   ]
+  },
+  {
+   "html": "<html><body><p>Duplicate candidate paragraph that must never appear twice in the output list here.</p><p>Duplicate candidate paragraph that must never appear twice in the output list here.</p></body></html>",
+   "source": "http://s.example/p",
+   "out": [
+    {
+     "text": "Duplicate candidate paragraph that must never appear twice in the output list here.",
+     "source": "http://s.example/p"
+    }
+   ]
+  }
+ ],
+ "urljoin": [
+  {
+   "base": "http://h:1",
+   "href": "/a/b",
+   "full": "http://h:1/a/b",
+   "netloc": "h:1",
+   "path": "/a/b"
+  },
+  {
+   "base": "http://h:1",
+   "href": "rules/x?y=1",
+   "full": "http://h:1/rules/x?y=1",
+   "netloc": "h:1",
+   "path": "/rules/x"
+  },
+  {
+   "base": "http://h:1",
+   "href": "#frag",
+   "full": "http://h:1#frag",
+   "netloc": "h:1",
+   "path": ""
+  },
+  {
+   "base": "http://h:1",
+   "href": "mailto:a@b.c",
+   "full": "mailto:a@b.c",
+   "netloc": "",
+   "path": "a@b.c"
+  },
+  {
+   "base": "http://h:1",
+   "href": "https://o.example/p",
+   "full": "https://o.example/p",
+   "netloc": "o.example",
+   "path": "/p"
+  },
+  {
+   "base": "http://h:1",
+   "href": "//cdn.example/x",
+   "full": "http://cdn.example/x",
+   "netloc": "cdn.example",
+   "path": "/x"
+  },
+  {
+   "base": "http://h:1",
+   "href": "/a/../b/./c",
+   "full": "http://h:1/b/c",
+   "netloc": "h:1",
+   "path": "/b/c"
+  },
+  {
+   "base": "http://h:1",
+   "href": "/guide/suits#fit",
+   "full": "http://h:1/guide/suits#fit",
+   "netloc": "h:1",
+   "path": "/guide/suits"
+  },
+  {
+   "base": "https://h",
+   "href": "/x?q=a b",
+   "full": "https://h/x?q=a b",
+   "netloc": "h",
+   "path": "/x"
+  }
+ ],
+ "classify": {
+  "fallback": [
+   true,
+   false,
+   true,
+   false,
+   true,
+   true
+  ],
+  "hash_model": [
+   false,
+   false,
+   true,
+   false,
+   true,
+   true
+  ],
+  "texts": [
+   "You should never wear a brown belt with black shoes.",
+   "Buy our newsletter today for exclusive deals on suits!",
+   "Always match your jacket and pants.",
+   "Never forget the weather forecast.",
+   "A tie must fit properly and match the shirt well.",
+   "Sleeve cuffs: avoid showing too much shirt cuff here."
+  ]
+ },
+ "standardize": {
+  "fallback": [
+   {
+    "rule_text": "Match the belt width and fit of your trousers with the shoe color today, always.",
+    "rule_type": "fit",
+    "quality_score": 7,
+    "word_count": 15,
+    "sources": [
+     {
+      "url": "https://x.example/a?b=1",
+      "domain": "x.example"
+     }
+    ],
+    "source_count": 1
+   },
+   {
+    "rule_text": "Avoid a loud tie.",
+    "rule_type": "accessories",
+    "quality_score": 5,
+    "word_count": 4,
+    "sources": [
+     {
+      "url": "http://y.example:8080/p",
+      "domain": "y.example:8080"
+     }
+    ],
+    "source_count": 1
+   },
+   {
+    "rule_text": "Dress code formal or casual should drive your sleeve choice always.",
+    "rule_type": "fit",
+    "quality_score": 7,
+    "word_count": 11,
+    "sources": [
+     {
+      "url": "https://z.example",
+      "domain": "z.example"
+     }
+    ],
+    "source_count": 1
+   },
+   {
+    "rule_text": "Pair and combine the trend of fashion in all your style choices.",
+    "rule_type": "style",
+    "quality_score": 7,
+    "word_count": 12,
+    "sources": [
+     {
+      "url": "https://z.example/q",
+      "domain": "z.example"
+     }
+    ],
+    "source_count": 1
+   },
+   {
+    "rule_text": "Nothing special about this plain sentence at all.",
+    "rule_type": "general",
+    "quality_score": 7,
+    "word_count": 8,
+    "sources": [
+     {
+      "url": "https://z.example/r",
+      "domain": "z.example"
+     }
+    ],
+    "source_count": 1
+   },
+   {
+    "rule_text": "The watch and belt are accessories to wear with a tie.",
+    "rule_type": "accessories",
+    "quality_score": 7,
+    "word_count": 11,
+    "sources": [
+     {
+      "url": "https://z.example/t",
+      "domain": "z.example"
+     }
+    ],
+    "source_count": 1
+   }
+  ],
+  "hash_model": [
+   {
+    "rule_text": "Match the belt width and fit of your trousers with the shoe color today, always.",
+    "rule_type": "fit",
+    "quality_score": 9,
+    "word_count": 15,
+    "sources": [
+     {
+      "url": "https://x.example/a?b=1",
+      "domain": "x.example"
+     }
+    ],
+    "source_count": 1
+   },
+   {
+    "rule_text": "Avoid a loud tie.",
+    "rule_type": "accessories",
+    "quality_score": 7,
+    "word_count": 4,
+    "sources": [
+     {
+      "url": "http://y.example:8080/p",
+      "domain": "y.example:8080"
+     }
+    ],
+    "source_count": 1
+   },
+   {
+    "rule_text": "Dress code formal or casual should drive your sleeve choice always.",
+    "rule_type": "fit",
+    "quality_score": 9,
+    "word_count": 11,
+    "sources": [
+     {
+      "url": "https://z.example",
+      "domain": "z.example"
+     }
+    ],
+    "source_count": 1
+   },
+   {
+    "rule_text": "Pair and combine the trend of fashion in all your style choices.",
+    "rule_type": "style",
+    "quality_score": 9,
+    "word_count": 12,
+    "sources": [
+     {
+      "url": "https://z.example/q",
+      "domain": "z.example"
+     }
+    ],
+    "source_count": 1
+   },
+   {
+    "rule_text": "Nothing special about this plain sentence at all.",
+    "rule_type": "general",
+    "quality_score": 9,
+    "word_count": 8,
+    "sources": [
+     {
+      "url": "https://z.example/r",
+      "domain": "z.example"
+     }
+    ],
+    "source_count": 1
+   },
+   {
+    "rule_text": "The watch and belt are accessories to wear with a tie.",
+    "rule_type": "accessories",
+    "quality_score": 9,
+    "word_count": 11,
+    "sources": [
+     {
+      "url": "https://z.example/t",
+      "domain": "z.example"
+     }
+    ],
+    "source_count": 1
+   }
+  ],
+  "input": [
+   {
+    "text": "Match the belt width and fit of your trousers with the shoe color today, always.",
+    "source": "https://x.example/a?b=1"
+   },
+   {
+    "text": "Avoid a loud tie.",
+    "source": "http://y.example:8080/p"
+   },
+   {
+    "text": "Dress code formal or casual should drive your sleeve choice always.",
+    "source": "https://z.example"
+   },
+   {
+    "text": "Pair and combine the trend of fashion in all your style choices.",
+    "source": "https://z.example/q"
+   },
+   {
+    "text": "Nothing special about this plain sentence at all.",
+    "source": "https://z.example/r"
+   },
+   {
+    "text": "The watch and belt are accessories to wear with a tie.",
+    "source": "https://z.example/t"
+   }
+  ]
+ },
+ "budget": [
+  {
+   "rpm": 1000,
+   "daily": 3,
+   "calls": [
+    {
+     "now": null,
+     "ok": true,
+     "sleeps": [],
+     "remaining": 2,
+     "exhausted": false
+    },
+    {
+     "now": null,
+     "ok": true,
+     "sleeps": [],
+     "remaining": 1,
+     "exhausted": false
+    },
+    {
+     "now": null,
+     "ok": true,
+     "sleeps": [],
+     "remaining": 0,
+     "exhausted": true
+    },
+    {
+     "now": null,
+     "ok": false,
+     "sleeps": [],
+     "remaining": 0,
+     "exhausted": true
+    },
+    {
+     "now": null,
+     "ok": false,
+     "sleeps": [],
+     "remaining": 0,
+     "exhausted": true
+    }
+   ]
+  },
+  {
+   "rpm": 2,
+   "daily": 10,
+   "calls": [
+    {
+     "now": 1000.0,
+     "ok": true,
+     "sleeps": [],
+     "remaining": 9,
+     "exhausted": false
+    },
+    {
+     "now": 1000.0,
+     "ok": true,
+     "sleeps": [
+      30.0
+     ],
+     "remaining": 8,
+     "exhausted": false
+    },
+    {
+     "now": 1000.0,
+     "ok": true,
+     "sleeps": [
+      60.0
+     ],
+     "remaining": 7,
+     "exhausted": false
+    },
+    {
+     "now": 1000.0,
+     "ok": true,
+     "sleeps": [
+      90.0
+     ],
+     "remaining": 6,
+     "exhausted": false
+    }
+   ]
+  },
+  {
+   "rpm": 60,
+   "daily": 5,
+   "calls": [
+    {
+     "now": 100.0,
+     "ok": true,
+     "sleeps": [],
+     "remaining": 4,
+     "exhausted": false
+    },
+    {
+     "now": 100.5,
+     "ok": true,
+     "sleeps": [
+      0.5
+     ],
+     "remaining": 3,
+     "exhausted": false
+    },
+    {
+     "now": 101.0,
+     "ok": true,
+     "sleeps": [
+      1.0
+     ],
+     "remaining": 2,
+     "exhausted": false
+    },
+    {
+     "now": 130.0,
+     "ok": true,
+     "sleeps": [],
+     "remaining": 1,
+     "exhausted": false
+    },
+    {
+     "now": 130.0,
+     "ok": true,
+     "sleeps": [],
+     "remaining": 0,
+     "exhausted": true
+    }
+   ]
+  },
+  {
+   "rpm": 3,
+   "daily": 100,
+   "calls": [
+    {
+     "now": 0.0,
+     "ok": true,
+     "sleeps": [],
+     "remaining": 99,
+     "exhausted": false
+    },
+    {
+     "now": 0.0,
+     "ok": true,
+     "sleeps": [
+      20.0
+     ],
+     "remaining": 98,
+     "exhausted": false
+    },
+    {
+     "now": 0.0,
+     "ok": true,
+     "sleeps": [
+      40.0
+     ],
+     "remaining": 97,
+     "exhausted": false
+    },
+    {
+     "now": 0.0,
+     "ok": true,
+     "sleeps": [
+      60.0
+     ],
+     "remaining": 96,
+     "exhausted": false
+    },
+    {
+     "now": 5.0,
+     "ok": true,
+     "sleeps": [
+      75.0
+     ],
+     "remaining": 95,
+     "exhausted": false
+    },
+    {
+     "now": 61.0,
+     "ok": true,
+     "sleeps": [
+      39.0
+     ],
+     "remaining": 94,
+     "exhausted": false
+    },
+    {
+     "now": 61.0,
+     "ok": true,
+     "sleeps": [
+      59.0
+     ],
+     "remaining": 93,
+     "exhausted": false
+    }
+   ]
+  },
+  {
+   "rpm": 0,
+   "daily": 2,
+   "calls": [
+    {
+     "now": 10.0,
+     "ok": true,
+     "sleeps": [],
+     "remaining": 1,
+     "exhausted": false
+    },
+    {
+     "now": 10.0,
+     "ok": true,
+     "sleeps": [
+      60.0
+     ],
+     "remaining": 0,
+     "exhausted": true
+    },
+    {
+     "now": 10.0,
+     "ok": false,
+     "sleeps": [],
+     "remaining": 0,
+     "exhausted": true
+    }
+   ]
+  },
+  {
+   "rpm": 120,
+   "daily": 4,
+   "calls": [
+    {
+     "now": 500.0,
+     "ok": true,
+     "sleeps": [],
+     "remaining": 3,
+     "exhausted": false
+    },
+    {
+     "now": 500.2,
+     "ok": true,
+     "sleeps": [
+      0.30000000000001137
+     ],
+     "remaining": 2,
+     "exhausted": false
+    },
+    {
+     "now": 500.2,
+     "ok": true,
+     "sleeps": [
+      0.8000000000000114
+     ],
+     "remaining": 1,
+     "exhausted": false
+    },
+    {
+     "now": 1000.0,
+     "ok": true,
+     "sleeps": [],
+     "remaining": 0,
+     "exhausted": true
+    }
+   ]
+  }
+ ],
+ "checkpoint": [
+  {
+   "op": [
+    "get",
+    "a"
+   ],
+   "res": null
+  },
+  {
+   "op": [
+    "skip",
+    "a",
+    "t3_aaa",
+    false
+   ],
+   "res": false
+  },
+  {
+   "op": [
+    "set",
+    "a",
+    "t3_bbb"
+   ],
+   "res": {
+    "subreddit": "a",
+    "last_fullname": "t3_bbb"
+   }
+  },
+  {
+   "op": [
+    "get",
+    "a"
+   ],
+   "res": {
+    "subreddit": "a",
+    "last_fullname": "t3_bbb"
+   }
+  },
+  {
+   "op": [
+    "skip",
+    "a",
+    "t3_aaa",
+    false
+   ],
+   "res": true
+  },
+  {
+   "op": [
+    "skip",
+    "a",
+    "t3_bbb",
+    false
+   ],
+   "res": true
+  },
+  {
+   "op": [
+    "skip",
+    "a",
+    "t3_ccc",
+    false
+   ],
+   "res": false
+  },
+  {
+   "op": [
+    "skip",
+    "a",
+    "t3_aaa",
+    true
+   ],
+   "res": false
+  },
+  {
+   "op": [
+    "skip",
+    "a",
+    "",
+    false
+   ],
+   "res": false
+  },
+  {
+   "op": [
+    "skip",
+    "b",
+    "t3_aaa",
+    false
+   ],
+   "res": false
+  },
+  {
+   "op": [
+    "set",
+    "a",
+    "t3_zzz"
+   ],
+   "res": {
+    "subreddit": "a",
+    "last_fullname": "t3_zzz"
+   }
+  },
+  {
+   "op": [
+    "get",
+    "a"
+   ],
+   "res": {
+    "subreddit": "a",
+    "last_fullname": "t3_zzz"
+   }
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "name": "check_edge_list_json",
+ "setup": {
+  "w.csv": "parity/fashiondb/fixtures/wardrobe_edge.csv",
+  "r.json": "parity/fashiondb/fixtures/rules_list.json"
+ },
+ "write": {},
+ "http": null,
+ "env": {
+  "FASHIONDB_EXTRACTOR": "stub"
+ },
+ "steps": [
+  {
+   "rust": [
+    "check",
+    "--wardrobe",
+    "w.csv",
+    "--rules",
+    "r.json",
+    "--json-report",
+    "rep.json"
+   ],
+   "exit": 1,
+   "stdout": ""
+  }
+ ],
+ "files": {},
+ "listing": [
+  "r.json",
+  "w.csv"
+ ],
+ "requests": null
+}

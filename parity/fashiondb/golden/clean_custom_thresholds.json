@@ -1,0 +1,41 @@
+{
+ "name": "clean_custom_thresholds",
+ "setup": {
+  "raw.json": "parity/fashiondb/fixtures/beans_raw.json"
+ },
+ "write": {},
+ "http": null,
+ "env": {
+  "FASHIONDB_EXTRACTOR": "stub"
+ },
+ "steps": [
+  {
+   "rust": [
+    "beans",
+    "clean",
+    "raw.json",
+    "--output",
+    "cleaned.json",
+    "--min-words",
+    "3",
+    "--max-words",
+    "9",
+    "--min-quality",
+    "5"
+   ],
+   "exit": 0,
+   "stdout": ""
+  }
+ ],
+ "files": {
+  "cleaned.json": {
+   "kind": "text",
+   "text": "{\n  \"rules\": [\n    {\n      \"rule_text\": \"Never wear white socks with a business suit.\",\n      \"rule_type\": \"formality\",\n      \"quality_score\": 9,\n      \"word_count\": 9,\n      \"sources\": [\n        {\n          \"url\": \"https://b.example/y\",\n          \"domain\": \"b.example\"\n        }\n      ]\n    }\n  ],\n  \"statistics\": {\n    \"total_rules\": 8,\n    \"original_count\": 8,\n    \"valid_count\": 1,\n    \"rejected_count\": 7,\n    \"validation_rate\": 12.5\n  },\n  \"rejected_rules\": [\n    {\n      \"rule\": {\n        \"rule_text\": \"Always pair a navy blazer with charcoal grey trousers for formal interviews\",\n        \"rule_type\": \"color\",\n        \"quality_score\": 8,\n        \"word_count\": 12,\n        \"sources\": [\n          {\n            \"url\": \"https://a.example/x\",\n            \"domain\": \"a.example\"\n          }\n        ]\n      },\n      \"reasons\": [\n        \"Too long: 12 words\"\n      ]\n    },\n    {\n      \"rule\": {\n        \"rule_text\": \"Check out our newsletter to learn more about style\",\n        \"rule_type\": \"general\",\n        \"quality_score\": 8\n      },\n      \"reasons\": [\n        \"Contains promotional content\",\n        \"Contains navigational content\",\n        \"No advice indicators found\"\n      ]\n    },\n    {\n      \"rule\": {\n        \"rule_text\": \"Wear it\",\n        \"rule_type\": \"general\",\n        \"quality_score\": 9\n      },\n      \"reasons\": [\n        \"Too short: 2 words\",\n        \"No advice indicators found\"\n      ]\n    },\n    {\n      \"rule\": {\n        \"rule_text\": \"You should avoid low quality ideas about shoes always\",\n        \"rule_type\": \"general\",\n        \"quality_score\": 3\n      },\n      \"reasons\": [\n        \"Low quality score: 3\",\n        \"Contains navigational content\"\n      ]\n    },\n    {\n      \"rule\": {\n        \"rule_text\": \"Visit the home page to search for shirts you should buy today\",\n        \"rule_type\": \"general\",\n        \"quality_score\": 9\n      },\n      \"reasons\": [\n        \"Too long: 12 words\",\n        \"Contains promotional content\",\n        \"Contains navigational content\"\n      ]\n    },\n    {\n      \"rule\": {\n        \"rule_text\": \"Remember to consider matching your belt and your shoes together for a polished outfit\",\n        \"quality_score\": 7.5\n      },\n      \"reasons\": [\n        \"Too long: 14 words\"\n      ]\n    },\n    {\n      \"rule\": {\n        \"quality_score\": 8\n      },\n      \"reasons\": [\n        \"Too short: 0 words\",\n        \"No fashion-related keywords found\",\n        \"No advice indicators found\"\n      ]\n    }\n  ]\n}"
+  }
+ },
+ "listing": [
+  "cleaned.json",
+  "raw.json"
+ ],
+ "requests": null
+}

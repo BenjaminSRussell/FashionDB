@@ -1,0 +1,27 @@
+{
+ "name": "validate_empty",
+ "setup": {},
+ "write": {
+  "e.json": "{\"rules\": []}"
+ },
+ "http": null,
+ "env": {
+  "FASHIONDB_EXTRACTOR": "stub"
+ },
+ "steps": [
+  {
+   "rust": [
+    "beans",
+    "validate",
+    "e.json"
+   ],
+   "exit": 0,
+   "stdout": "Validated 0 rules: 0 valid (0%)\n"
+  }
+ ],
+ "files": {},
+ "listing": [
+  "e.json"
+ ],
+ "requests": null
+}

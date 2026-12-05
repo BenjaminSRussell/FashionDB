@@ -1,0 +1,30 @@
+{
+ "name": "scrape_bad_config_json",
+ "setup": {},
+ "write": {
+  "urls.txt": "{BASE}/\n",
+  "config/extraction_rules.json": "{oops"
+ },
+ "http": "web_isolated",
+ "env": {
+  "FASHIONDB_EXTRACTOR": "stub"
+ },
+ "steps": [
+  {
+   "rust": [
+    "beans",
+    "scrape",
+    "urls.txt",
+    "data/raw.json"
+   ],
+   "exit": 1,
+   "stdout": ""
+  }
+ ],
+ "files": {},
+ "listing": [
+  "config/extraction_rules.json",
+  "urls.txt"
+ ],
+ "requests": []
+}

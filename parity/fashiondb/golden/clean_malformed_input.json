@@ -1,0 +1,29 @@
+{
+ "name": "clean_malformed_input",
+ "setup": {
+  "m.json": "parity/fashiondb/fixtures/malformed.json"
+ },
+ "write": {},
+ "http": null,
+ "env": {
+  "FASHIONDB_EXTRACTOR": "stub"
+ },
+ "steps": [
+  {
+   "rust": [
+    "beans",
+    "clean",
+    "m.json",
+    "-o",
+    "o.json"
+   ],
+   "exit": 1,
+   "stdout": ""
+  }
+ ],
+ "files": {},
+ "listing": [
+  "m.json"
+ ],
+ "requests": null
+}

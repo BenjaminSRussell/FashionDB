@@ -1,0 +1,27 @@
+{
+ "name": "clean_no_output",
+ "setup": {
+  "raw.json": "parity/fashiondb/fixtures/beans_raw.json"
+ },
+ "write": {},
+ "http": null,
+ "env": {
+  "FASHIONDB_EXTRACTOR": "stub"
+ },
+ "steps": [
+  {
+   "rust": [
+    "beans",
+    "clean",
+    "raw.json"
+   ],
+   "exit": 0,
+   "stdout": ""
+  }
+ ],
+ "files": {},
+ "listing": [
+  "raw.json"
+ ],
+ "requests": null
+}

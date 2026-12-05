@@ -1,0 +1,51 @@
+{
+ "kind": "Listing",
+ "data": {
+  "after": "t3_p3",
+  "before": null,
+  "children": [
+   {
+    "kind": "t3",
+    "data": {
+     "id": "p1",
+     "name": "t3_p1",
+     "title": "How to wear a navy blazer",
+     "score": 100,
+     "permalink": "/r/x/comments/p1/slug/",
+     "link_flair_text": "Advice",
+     "selftext": "Body with café — unicode 👔",
+     "author": "someone",
+     "ups": 100
+    }
+   },
+   {
+    "kind": "t3",
+    "data": {
+     "id": "p2",
+     "name": "t3_p2",
+     "title": "Low score post",
+     "score": 10,
+     "permalink": "/r/x/comments/p2/slug/",
+     "link_flair_text": null,
+     "selftext": "",
+     "author": "someone",
+     "ups": 10
+    }
+   },
+   {
+    "kind": "t3",
+    "data": {
+     "id": "p3",
+     "name": "t3_p3",
+     "title": "Guide to brown shoes",
+     "score": 50,
+     "permalink": "/r/x/comments/p3/slug/",
+     "link_flair_text": null,
+     "selftext": "Line1\nLine2",
+     "author": "someone",
+     "ups": 50
+    }
+   }
+  ]
+ }
+}
