@@ -163,7 +163,9 @@ fn smoke_prints_ok() {
 fn schema_validation_matches_python_for_all_mutations() {
     let g = gold("validate_rules.json");
     use sha2::{Digest, Sha256};
-    let sha: String = Sha256::digest(rules::SCHEMA_JSON.as_bytes())
+    let sha: String = Sha256::digest(rules::SCHEMA_JSON.replace("
+", "
+").as_bytes())
         .iter()
         .map(|b| format!("{b:02x}"))
         .collect();
