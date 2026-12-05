@@ -1,6 +1,0 @@
-"""Shared helpers for case definitions."""
-CFG_OK = "[DEFAULT]\nclient_id = abc\nclient_secret = def\nrefresh_token = refresh123\nuser_agent = FashionDB/1.0 by tester\nrequests_per_minute = 6000\ndaily_max = {daily}\n"
-CFG_PW = "[DEFAULT]\nclient_id = abc\nclient_secret = def\nusername = u\npassword = p\nuser_agent = FashionDB/1.0 by tester\n"
-CFG_PLACEHOLDER_UA = "[DEFAULT]\nclient_id = abc\nclient_secret = def\nrefresh_token = r\nuser_agent = FashionDB/1.0 by YOUR_USERNAME\n"
-CFG_PLACEHOLDER_RT = "[DEFAULT]\nclient_id = abc\nclient_secret = def\nrefresh_token = YOUR_REFRESH_TOKEN\nuser_agent = FashionDB/1.0 by tester\n"
-CFG_BADTOKEN = "[DEFAULT]\nclient_id = abc\nclient_secret = def\nrefresh_token = r\nuser_agent = FashionDB/1.0 by tester\n"
