@@ -1,0 +1,51 @@
+[
+  {
+    "post_id": "t3_1",
+    "title": "Shoes",
+    "url": "http://p1",
+    "selftext": "sel",
+    "comments": [
+      {
+        "comment_id": "t1_a",
+        "score": 5,
+        "body": "Break in leather shoes"
+      },
+      {
+        "comment_id": "t1_b",
+        "score": 3,
+        "body": "[deleted]"
+      }
+    ]
+  },
+  {
+    "post_id": "t3_2",
+    "title": "Dupe",
+    "comments": [
+      {
+        "comment_id": "t1_c",
+        "score": 1,
+        "body": "same rule"
+      }
+    ]
+  },
+  {
+    "post_id": "t3_3",
+    "title": "Broken",
+    "comments": []
+  },
+  {
+    "title": "No id",
+    "comments": [
+      {
+        "comment_id": "t1_z",
+        "score": 1,
+        "body": "never wear x"
+      }
+    ]
+  },
+  {
+    "post_id": "t3_5",
+    "title": "Empty",
+    "comments": []
+  }
+]

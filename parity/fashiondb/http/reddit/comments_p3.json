@@ -1,0 +1,121 @@
+[
+ {
+  "kind": "Listing",
+  "data": {
+   "after": null,
+   "before": null,
+   "children": [
+    {
+     "kind": "t3",
+     "data": {
+      "id": "p3",
+      "name": "t3_p3",
+      "title": "Guide to brown shoes",
+      "score": 50,
+      "permalink": "/r/x/comments/p3/slug/",
+      "link_flair_text": null,
+      "selftext": "Line1\nLine2",
+      "author": "someone",
+      "ups": 50
+     }
+    }
+   ]
+  }
+ },
+ {
+  "kind": "Listing",
+  "data": {
+   "after": null,
+   "before": null,
+   "children": [
+    {
+     "kind": "t1",
+     "data": {
+      "id": "c1",
+      "body": "Top comment é",
+      "score": 30,
+      "author": "a",
+      "replies": {
+       "kind": "Listing",
+       "data": {
+        "after": null,
+        "before": null,
+        "children": [
+         {
+          "kind": "t1",
+          "data": {
+           "id": "c1a",
+           "body": "reply a",
+           "score": 12,
+           "author": "a",
+           "replies": ""
+          }
+         },
+         {
+          "kind": "t1",
+          "data": {
+           "id": "c1b",
+           "body": "reply b low",
+           "score": 5,
+           "author": "a",
+           "replies": {
+            "kind": "Listing",
+            "data": {
+             "after": null,
+             "before": null,
+             "children": [
+              {
+               "kind": "t1",
+               "data": {
+                "id": "c1b1",
+                "body": "deep reply",
+                "score": 50,
+                "author": "a",
+                "replies": ""
+               }
+              }
+             ]
+            }
+           }
+          }
+         }
+        ]
+       }
+      }
+     }
+    },
+    {
+     "kind": "t1",
+     "data": {
+      "id": "c2",
+      "body": "low",
+      "score": 5,
+      "author": "a",
+      "replies": ""
+     }
+    },
+    {
+     "kind": "t1",
+     "data": {
+      "id": "c3",
+      "body": "third",
+      "score": 11,
+      "author": "a",
+      "replies": ""
+     }
+    },
+    {
+     "kind": "more",
+     "data": {
+      "count": 5,
+      "children": [
+       "zz1",
+       "zz2"
+      ],
+      "id": "more1"
+     }
+    }
+   ]
+  }
+ }
+]

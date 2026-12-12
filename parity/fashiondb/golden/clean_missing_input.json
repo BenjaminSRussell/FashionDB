@@ -1,0 +1,23 @@
+{
+ "name": "clean_missing_input",
+ "setup": {},
+ "write": {},
+ "http": null,
+ "env": {
+  "FASHIONDB_EXTRACTOR": "stub"
+ },
+ "steps": [
+  {
+   "rust": [
+    "beans",
+    "clean",
+    "nope.json"
+   ],
+   "exit": 1,
+   "stdout": ""
+  }
+ ],
+ "files": {},
+ "listing": [],
+ "requests": null
+}

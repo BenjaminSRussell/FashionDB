@@ -1,0 +1,52 @@
+{
+ "rules": [
+  {
+   "id": "e1",
+   "claim": "Never wear brown shoes with a black belt, ever",
+   "category": "accessories",
+   "polarity": "negative",
+   "confidence": 0.95,
+   "strength": "rule",
+   "context": {
+    "dress_code_level": "formal",
+    "note": "caf\u00e9 \u2014 \ud83d\udc54"
+   },
+   "source_url": "https://example.com/shoes"
+  },
+  {
+   "rule_text": "Always match belt and shoes",
+   "domain": "color",
+   "confidence": "0.7",
+   "url": "https://example.com/belt",
+   "formality": "casual"
+  },
+  {
+   "text": "Avoid loud socks at the office",
+   "polarity": "avoid",
+   "category": "socks",
+   "confidence": 1
+  },
+  {
+   "claim": "",
+   "category": "skipped-empty-claim"
+  },
+  {
+   "category": "skipped-no-claim"
+  },
+  {
+   "claim": "Sleeves should never cover the wrist bone, and trousers break once",
+   "category": "fit",
+   "polarity": "negative",
+   "confidence": 0,
+   "strength": "guideline",
+   "context": {}
+  },
+  {
+   "claim": "Pair navy with grey flannel; a rule about wool",
+   "confidence": 1e-05,
+   "context": {
+    "dress_code_level": null
+   }
+  }
+ ]
+}

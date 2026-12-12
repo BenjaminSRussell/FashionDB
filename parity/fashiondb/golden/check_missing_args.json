@@ -1,0 +1,21 @@
+{
+ "name": "check_missing_args",
+ "setup": {},
+ "write": {},
+ "http": null,
+ "env": {
+  "FASHIONDB_EXTRACTOR": "stub"
+ },
+ "steps": [
+  {
+   "rust": [
+    "check"
+   ],
+   "exit": 2,
+   "stdout": ""
+  }
+ ],
+ "files": {},
+ "listing": [],
+ "requests": null
+}

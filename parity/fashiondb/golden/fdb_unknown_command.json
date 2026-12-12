@@ -1,0 +1,21 @@
+{
+ "name": "fdb_unknown_command",
+ "setup": {},
+ "write": {},
+ "http": null,
+ "env": {
+  "FASHIONDB_EXTRACTOR": "stub"
+ },
+ "steps": [
+  {
+   "rust": [
+    "bogus"
+   ],
+   "exit": 2,
+   "stdout": ""
+  }
+ ],
+ "files": {},
+ "listing": [],
+ "requests": null
+}

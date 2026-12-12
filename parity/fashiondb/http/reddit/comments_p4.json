@@ -1,0 +1,54 @@
+[
+ {
+  "kind": "Listing",
+  "data": {
+   "after": null,
+   "before": null,
+   "children": [
+    {
+     "kind": "t3",
+     "data": {
+      "id": "p4",
+      "name": "t3_p4",
+      "title": "Sock rules",
+      "score": 20,
+      "permalink": "/r/x/comments/p4/slug/",
+      "link_flair_text": null,
+      "selftext": "",
+      "author": "someone",
+      "ups": 20
+     }
+    }
+   ]
+  }
+ },
+ {
+  "kind": "Listing",
+  "data": {
+   "after": null,
+   "before": null,
+   "children": [
+    {
+     "kind": "t1",
+     "data": {
+      "id": "p4c1",
+      "body": "only comment for p4",
+      "score": 25,
+      "author": "a",
+      "replies": ""
+     }
+    },
+    {
+     "kind": "t1",
+     "data": {
+      "id": "p4c2",
+      "body": "nine",
+      "score": 9,
+      "author": "a",
+      "replies": ""
+     }
+    }
+   ]
+  }
+ }
+]

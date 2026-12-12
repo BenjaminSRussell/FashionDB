@@ -1,0 +1,4 @@
+- `en.json.gz`: English word-frequency list from pyspellchecker 0.9.1 (MIT, (c) Tyler Barrus), unchanged.
+- `schema.json`: byte-identical copy of `data_analysis/src/standardization/schema.json` (hash-checked by the tests).
+- `model_rule_digest.schema.json`: `ModelRuleDigest.model_json_schema()` (pydantic 2.14.4), sent as Ollama `format`.
+- `extractor_system_prompt.txt`: `SYSTEM_PROMPT` of `fashion_rule_extractor.py`, verbatim.

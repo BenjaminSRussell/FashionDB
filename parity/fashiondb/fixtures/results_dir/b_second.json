@@ -1,0 +1,6 @@
+{"rules": [
+ {"rule_text": "Always match your belt to your shoes!", "rule_type": "accessories", "quality_score": 7, "word_count": 7, "sources": [{"url": "https://b.example/1", "domain": "b.example"}]},
+ {"rule_text": "always match your belt to your shoe", "rule_type": "accessories", "quality_score": 5, "word_count": 7},
+ {"rule_text": "Should shirts be tucked? Never tuck a short-sleeve dress shirt.", "rule_type": "fit", "quality_score": 4, "word_count": 10},
+ {"rule_text": "Unrelated: pocket squares must not match your tie exactly.", "rule_type": "style", "word_count": 9}
+]}

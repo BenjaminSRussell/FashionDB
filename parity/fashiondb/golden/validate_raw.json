@@ -1,0 +1,27 @@
+{
+ "name": "validate_raw",
+ "setup": {
+  "raw.json": "parity/fashiondb/fixtures/beans_raw.json"
+ },
+ "write": {},
+ "http": null,
+ "env": {
+  "FASHIONDB_EXTRACTOR": "stub"
+ },
+ "steps": [
+  {
+   "rust": [
+    "beans",
+    "validate",
+    "raw.json"
+   ],
+   "exit": 0,
+   "stdout": "Validated 8 rules: 1 valid (12.5%)\nSample issues:\n  Always pair a navy blazer with charcoal grey trousers for fo... - No punctuation\n  Check out our newsletter to learn more about style... - No punctuation\n  Wear it... - No punctuation\n  You should avoid low quality ideas about shoes always... - No punctuation\n  Visit the home page to search for shirts you should buy toda... - No punctuation\n"
+  }
+ ],
+ "files": {},
+ "listing": [
+  "raw.json"
+ ],
+ "requests": null
+}

@@ -1,0 +1,154 @@
+[
+ {
+  "method": "POST",
+  "path": "/api/v1/access_token",
+  "status": 200,
+  "content_type": "application/json",
+  "body": "{\"access_token\": \"tok123\", \"token_type\": \"bearer\", \"expires_in\": 3600, \"scope\": \"*\"}"
+ },
+ {
+  "method": "GET",
+  "path": "/api/v1/me",
+  "status": 200,
+  "content_type": "application/json; charset=UTF-8",
+  "body_file": "me.json"
+ },
+ {
+  "method": "GET",
+  "path": "/r/malefashionadvice/about",
+  "status": 200,
+  "content_type": "application/json; charset=UTF-8",
+  "body_file": "about_mfa.json"
+ },
+ {
+  "method": "GET",
+  "path": "/r/streetwear/about",
+  "status": 200,
+  "content_type": "application/json; charset=UTF-8",
+  "body_file": "about_sw.json"
+ },
+ {
+  "method": "GET",
+  "path": "/r/ghostsub/about",
+  "status": 404,
+  "content_type": "application/json; charset=UTF-8",
+  "body": ""
+ },
+ {
+  "method": "GET",
+  "path": "/r/forbiddensub/about",
+  "status": 403,
+  "content_type": "application/json; charset=UTF-8",
+  "body": ""
+ },
+ {
+  "method": "GET",
+  "path": "/r/redirsub/about",
+  "status": 302,
+  "content_type": "application/json; charset=UTF-8",
+  "headers": {
+   "Location": "/subreddits/search?q=redirsub"
+  },
+  "body": ""
+ },
+ {
+  "method": "GET",
+  "path": "/r/malefashionadvice/search",
+  "status": 200,
+  "content_type": "application/json; charset=UTF-8",
+  "query": {
+   "q": "title:\"how to wear\" OR title:\"guide\"",
+   "after": "t3_p3"
+  },
+  "body_file": "search_mfa_q1_p2.json"
+ },
+ {
+  "method": "GET",
+  "path": "/r/malefashionadvice/search",
+  "status": 200,
+  "content_type": "application/json; charset=UTF-8",
+  "query": {
+   "q": "title:\"how to wear\" OR title:\"guide\""
+  },
+  "body_file": "search_mfa_q1_p1.json"
+ },
+ {
+  "method": "GET",
+  "path": "/r/malefashionadvice/search",
+  "status": 200,
+  "content_type": "application/json; charset=UTF-8",
+  "query": {
+   "q": "title:\"always\""
+  },
+  "body_file": "search_mfa_q2.json"
+ },
+ {
+  "method": "GET",
+  "path": "/r/streetwear/search",
+  "status": 200,
+  "content_type": "application/json; charset=UTF-8",
+  "query": {
+   "q": "title:\"how to wear\" OR title:\"guide\""
+  },
+  "body_file": "search_sw_q1.json"
+ },
+ {
+  "method": "GET",
+  "path": "/r/streetwear/search",
+  "status": 200,
+  "content_type": "application/json; charset=UTF-8",
+  "query": {
+   "q": "title:\"always\""
+  },
+  "body_file": "search_sw_q2.json"
+ },
+ {
+  "method": "GET",
+  "path": "/comments/p1",
+  "status": 200,
+  "content_type": "application/json; charset=UTF-8",
+  "body_file": "comments_p1.json"
+ },
+ {
+  "method": "GET",
+  "path": "/comments/p2",
+  "status": 200,
+  "content_type": "application/json; charset=UTF-8",
+  "body_file": "comments_p2.json"
+ },
+ {
+  "method": "GET",
+  "path": "/comments/p3",
+  "status": 200,
+  "content_type": "application/json; charset=UTF-8",
+  "body_file": "comments_p3.json"
+ },
+ {
+  "method": "GET",
+  "path": "/comments/p4",
+  "status": 200,
+  "content_type": "application/json; charset=UTF-8",
+  "body_file": "comments_p4.json"
+ },
+ {
+  "method": "GET",
+  "path": "/comments/p5",
+  "status": 200,
+  "content_type": "application/json; charset=UTF-8",
+  "body_file": "comments_p5.json"
+ },
+ {
+  "method": "GET",
+  "path": "/comments/p6",
+  "status": 200,
+  "content_type": "application/json; charset=UTF-8",
+  "body_file": "comments_p6.json"
+ },
+ {
+  "method": "GET",
+  "path": "/comments/s1",
+  "status": 200,
+  "content_type": "application/json; charset=UTF-8",
+  "body_file": "comments_s1.json"
+ }
+]

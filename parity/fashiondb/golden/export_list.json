@@ -1,0 +1,31 @@
+{
+ "name": "export_list",
+ "setup": {
+  "e.json": "parity/fashiondb/fixtures/rules_list.json"
+ },
+ "write": {},
+ "http": null,
+ "env": {
+  "FASHIONDB_EXTRACTOR": "stub"
+ },
+ "steps": [
+  {
+   "rust": [
+    "export",
+    "--rules",
+    "e.json",
+    "--out",
+    "rules.parquet",
+    "--format",
+    "parquet"
+   ],
+   "exit": 1,
+   "stdout": ""
+  }
+ ],
+ "files": {},
+ "listing": [
+  "e.json"
+ ],
+ "requests": null
+}

@@ -1,0 +1,5 @@
+{"rules": [
+ {"id": 7, "claim": "Never wear OnlyTwo none things", "polarity": "negative", "category": ""},
+ {"claim": "Never wear extra1 'extra2' socks", "polarity": "negative"},
+ {"id": "x", "claim": "Please never wear it's \"quoted\" extra1 ever", "category": "socks"}
+]}

@@ -1,0 +1,29 @@
+{
+ "name": "export_bad_confidence",
+ "setup": {},
+ "write": {
+  "e.json": "{\"rules\":[{\"id\":\"a\",\"claim\":\"c\",\"confidence\":\"abc\"}]}"
+ },
+ "http": null,
+ "env": {
+  "FASHIONDB_EXTRACTOR": "stub"
+ },
+ "steps": [
+  {
+   "rust": [
+    "export",
+    "--rules",
+    "e.json",
+    "--out",
+    "rules.parquet"
+   ],
+   "exit": 1,
+   "stdout": ""
+  }
+ ],
+ "files": {},
+ "listing": [
+  "e.json"
+ ],
+ "requests": null
+}

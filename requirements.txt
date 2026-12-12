@@ -1,7 +1,0 @@
-# Install base requirements
--r requirements/base.txt
-
-# Component-specific requirements (uncomment as needed)
--r requirements/reddit.txt
--r requirements/beans.txt
--r requirements/analysis.txt

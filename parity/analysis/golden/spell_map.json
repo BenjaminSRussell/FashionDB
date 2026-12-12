@@ -1,0 +1,401 @@
+{
+ "topic_rows": [
+  {
+   "topic_id": 0,
+   "count": 2,
+   "top_terms": "loafer oxford"
+  },
+  {
+   "topic_id": 1,
+   "count": 7,
+   "top_terms": "café \"q\", x"
+  }
+ ],
+ "topic0": [
+  [
+   "loafer",
+   0.5
+  ],
+  [
+   "oxford",
+   0.4123456789
+  ],
+  [
+   "it's",
+   1e-05
+  ],
+  [
+   "café",
+   3.0
+  ]
+ ],
+ "cases": {
+  "small_test_params|out=True": {
+   "fixture": "spellmap_small.json",
+   "kwargs": {
+    "top_k": 20,
+    "min_misspell": 5,
+    "min_ratio": 3,
+    "min_sim": 0.7,
+    "min_topic_size": 2
+   },
+   "with_out": true,
+   "result": {
+    "docs": 3,
+    "map_rows": 1,
+    "change_rows": 1,
+    "out": "<TMP>/t.csv",
+    "map_csv": "<TMP>/sub/m.csv",
+    "changes_csv": "<TMP>/c.csv"
+   },
+   "stdout": "",
+   "exc": null,
+   "n_docs": [
+    3
+   ],
+   "map_csv": "misspelling,correction,similarity,misspell_count,correct_count\r\nbeautiful,beutiful,0.9412,8,15\r\n",
+   "changes_csv": "original,replacement,similarity\r\nbeautiful,beutiful,0.9412\r\n",
+   "topics_csv": "topic_id,count,top_terms\r\n0,2,loafer oxford\r\n1,7,\"café \"\"q\"\", x\"\r\n# topic_0_terms\t[('loafer', 0.5), ('oxford', 0.4123456789), (\"it's\", 1e-05), ('café', 3.0)]\n"
+  },
+  "small_test_params|out=False": {
+   "fixture": "spellmap_small.json",
+   "kwargs": {
+    "top_k": 20,
+    "min_misspell": 5,
+    "min_ratio": 3,
+    "min_sim": 0.7,
+    "min_topic_size": 2
+   },
+   "with_out": false,
+   "result": {
+    "docs": 3,
+    "map_rows": 1,
+    "change_rows": 1,
+    "out": null,
+    "map_csv": "<TMP>/sub/m.csv",
+    "changes_csv": "<TMP>/c.csv"
+   },
+   "stdout": "[{'topic_id': 0, 'count': 2, 'top_terms': 'loafer oxford'}, {'topic_id': 1, 'count': 7, 'top_terms': 'café \"q\", x'}]\n[('loafer', 0.5), ('oxford', 0.4123456789), (\"it's\", 1e-05), ('café', 3.0)]\n",
+   "exc": null,
+   "n_docs": [
+    3
+   ],
+   "map_csv": "misspelling,correction,similarity,misspell_count,correct_count\r\nbeautiful,beutiful,0.9412,8,15\r\n",
+   "changes_csv": "original,replacement,similarity\r\nbeautiful,beutiful,0.9412\r\n",
+   "topics_csv": null
+  },
+  "small_defaults|out=True": {
+   "fixture": "spellmap_small.json",
+   "kwargs": {},
+   "with_out": true,
+   "result": {
+    "docs": 3,
+    "map_rows": 1,
+    "change_rows": 1,
+    "out": "<TMP>/t.csv",
+    "map_csv": "<TMP>/sub/m.csv",
+    "changes_csv": "<TMP>/c.csv"
+   },
+   "stdout": "",
+   "exc": null,
+   "n_docs": [
+    3
+   ],
+   "map_csv": "misspelling,correction,similarity,misspell_count,correct_count\r\nbeutiful,beautiful,0.9412,15,8\r\n",
+   "changes_csv": "original,replacement,similarity\r\nbeutiful,beautiful,0.9412\r\n",
+   "topics_csv": "topic_id,count,top_terms\r\n0,2,loafer oxford\r\n1,7,\"café \"\"q\"\", x\"\r\n# topic_0_terms\t[('loafer', 0.5), ('oxford', 0.4123456789), (\"it's\", 1e-05), ('café', 3.0)]\n"
+  },
+  "small_defaults|out=False": {
+   "fixture": "spellmap_small.json",
+   "kwargs": {},
+   "with_out": false,
+   "result": {
+    "docs": 3,
+    "map_rows": 1,
+    "change_rows": 1,
+    "out": null,
+    "map_csv": "<TMP>/sub/m.csv",
+    "changes_csv": "<TMP>/c.csv"
+   },
+   "stdout": "[{'topic_id': 0, 'count': 2, 'top_terms': 'loafer oxford'}, {'topic_id': 1, 'count': 7, 'top_terms': 'café \"q\", x'}]\n[('loafer', 0.5), ('oxford', 0.4123456789), (\"it's\", 1e-05), ('café', 3.0)]\n",
+   "exc": null,
+   "n_docs": [
+    3
+   ],
+   "map_csv": "misspelling,correction,similarity,misspell_count,correct_count\r\nbeutiful,beautiful,0.9412,15,8\r\n",
+   "changes_csv": "original,replacement,similarity\r\nbeutiful,beautiful,0.9412\r\n",
+   "topics_csv": null
+  },
+  "big_defaults|out=True": {
+   "fixture": "spellmap_big.json",
+   "kwargs": {},
+   "with_out": true,
+   "result": {
+    "docs": 77,
+    "map_rows": 10,
+    "change_rows": 10,
+    "out": "<TMP>/t.csv",
+    "map_csv": "<TMP>/sub/m.csv",
+    "changes_csv": "<TMP>/c.csv"
+   },
+   "stdout": "",
+   "exc": null,
+   "n_docs": [
+    77
+   ],
+   "map_csv": "misspelling,correction,similarity,misspell_count,correct_count\r\nbeautiful,beutiful,0.9412,30,16\r\nloafers,loafres,0.8571,25,15\r\ncotton,coton,0.9091,22,16\r\nfits,fit,0.8571,20,60\r\ncafe,caf,0.8571,19,14\r\ntrousers,trousres,0.875,18,15\r\nbeutiful,beautiful,0.9412,16,30\r\ncoton,cotton,0.9091,16,22\r\nloafres,loafers,0.8571,15,25\r\ntrousres,trousers,0.875,15,18\r\n",
+   "changes_csv": "original,replacement,similarity\r\nbeautiful,beutiful,0.9412\r\nloafers,loafres,0.8571\r\ncotton,coton,0.9091\r\nfits,fit,0.8571\r\ncafe,caf,0.8571\r\ntrousers,trousres,0.875\r\nbeutiful,beautiful,0.9412\r\ncoton,cotton,0.9091\r\nloafres,loafers,0.8571\r\ntrousres,trousers,0.875\r\n",
+   "topics_csv": "topic_id,count,top_terms\r\n0,2,loafer oxford\r\n1,7,\"café \"\"q\"\", x\"\r\n# topic_0_terms\t[('loafer', 0.5), ('oxford', 0.4123456789), (\"it's\", 1e-05), ('café', 3.0)]\n"
+  },
+  "big_defaults|out=False": {
+   "fixture": "spellmap_big.json",
+   "kwargs": {},
+   "with_out": false,
+   "result": {
+    "docs": 77,
+    "map_rows": 10,
+    "change_rows": 10,
+    "out": null,
+    "map_csv": "<TMP>/sub/m.csv",
+    "changes_csv": "<TMP>/c.csv"
+   },
+   "stdout": "[{'topic_id': 0, 'count': 2, 'top_terms': 'loafer oxford'}, {'topic_id': 1, 'count': 7, 'top_terms': 'café \"q\", x'}]\n[('loafer', 0.5), ('oxford', 0.4123456789), (\"it's\", 1e-05), ('café', 3.0)]\n",
+   "exc": null,
+   "n_docs": [
+    77
+   ],
+   "map_csv": "misspelling,correction,similarity,misspell_count,correct_count\r\nbeautiful,beutiful,0.9412,30,16\r\nloafers,loafres,0.8571,25,15\r\ncotton,coton,0.9091,22,16\r\nfits,fit,0.8571,20,60\r\ncafe,caf,0.8571,19,14\r\ntrousers,trousres,0.875,18,15\r\nbeutiful,beautiful,0.9412,16,30\r\ncoton,cotton,0.9091,16,22\r\nloafres,loafers,0.8571,15,25\r\ntrousres,trousers,0.875,15,18\r\n",
+   "changes_csv": "original,replacement,similarity\r\nbeautiful,beutiful,0.9412\r\nloafers,loafres,0.8571\r\ncotton,coton,0.9091\r\nfits,fit,0.8571\r\ncafe,caf,0.8571\r\ntrousers,trousres,0.875\r\nbeutiful,beautiful,0.9412\r\ncoton,cotton,0.9091\r\nloafres,loafers,0.8571\r\ntrousres,trousers,0.875\r\n",
+   "topics_csv": null
+  },
+  "big_loose|out=True": {
+   "fixture": "spellmap_big.json",
+   "kwargs": {
+    "top_k": 5,
+    "min_misspell": 10,
+    "min_ratio": 5,
+    "min_sim": 0.6
+   },
+   "with_out": true,
+   "result": {
+    "docs": 77,
+    "map_rows": 5,
+    "change_rows": 5,
+    "out": "<TMP>/t.csv",
+    "map_csv": "<TMP>/sub/m.csv",
+    "changes_csv": "<TMP>/c.csv"
+   },
+   "stdout": "",
+   "exc": null,
+   "n_docs": [
+    77
+   ],
+   "map_csv": "misspelling,correction,similarity,misspell_count,correct_count\r\nbeautiful,beutiful,0.9412,30,16\r\nloafers,loafres,0.8571,25,15\r\ncotton,coton,0.9091,22,16\r\nfits,fit,0.8571,20,60\r\ncafe,caf,0.8571,19,14\r\n",
+   "changes_csv": "original,replacement,similarity\r\nbeautiful,beutiful,0.9412\r\nloafers,loafres,0.8571\r\ncotton,coton,0.9091\r\nfits,fit,0.8571\r\ncafe,caf,0.8571\r\n",
+   "topics_csv": "topic_id,count,top_terms\r\n0,2,loafer oxford\r\n1,7,\"café \"\"q\"\", x\"\r\n# topic_0_terms\t[('loafer', 0.5), ('oxford', 0.4123456789), (\"it's\", 1e-05), ('café', 3.0)]\n"
+  },
+  "big_loose|out=False": {
+   "fixture": "spellmap_big.json",
+   "kwargs": {
+    "top_k": 5,
+    "min_misspell": 10,
+    "min_ratio": 5,
+    "min_sim": 0.6
+   },
+   "with_out": false,
+   "result": {
+    "docs": 77,
+    "map_rows": 5,
+    "change_rows": 5,
+    "out": null,
+    "map_csv": "<TMP>/sub/m.csv",
+    "changes_csv": "<TMP>/c.csv"
+   },
+   "stdout": "[{'topic_id': 0, 'count': 2, 'top_terms': 'loafer oxford'}, {'topic_id': 1, 'count': 7, 'top_terms': 'café \"q\", x'}]\n[('loafer', 0.5), ('oxford', 0.4123456789), (\"it's\", 1e-05), ('café', 3.0)]\n",
+   "exc": null,
+   "n_docs": [
+    77
+   ],
+   "map_csv": "misspelling,correction,similarity,misspell_count,correct_count\r\nbeautiful,beutiful,0.9412,30,16\r\nloafers,loafres,0.8571,25,15\r\ncotton,coton,0.9091,22,16\r\nfits,fit,0.8571,20,60\r\ncafe,caf,0.8571,19,14\r\n",
+   "changes_csv": "original,replacement,similarity\r\nbeautiful,beutiful,0.9412\r\nloafers,loafres,0.8571\r\ncotton,coton,0.9091\r\nfits,fit,0.8571\r\ncafe,caf,0.8571\r\n",
+   "topics_csv": null
+  },
+  "big_topk3|out=True": {
+   "fixture": "spellmap_big.json",
+   "kwargs": {
+    "top_k": 3,
+    "min_misspell": 2,
+    "min_ratio": 2,
+    "min_sim": 0.5
+   },
+   "with_out": true,
+   "result": {
+    "docs": 77,
+    "map_rows": 1,
+    "change_rows": 1,
+    "out": "<TMP>/t.csv",
+    "map_csv": "<TMP>/sub/m.csv",
+    "changes_csv": "<TMP>/c.csv"
+   },
+   "stdout": "",
+   "exc": null,
+   "n_docs": [
+    77
+   ],
+   "map_csv": "misspelling,correction,similarity,misspell_count,correct_count\r\nshirt,fit,0.5,50,60\r\n",
+   "changes_csv": "original,replacement,similarity\r\nshirt,fit,0.5\r\n",
+   "topics_csv": "topic_id,count,top_terms\r\n0,2,loafer oxford\r\n1,7,\"café \"\"q\"\", x\"\r\n# topic_0_terms\t[('loafer', 0.5), ('oxford', 0.4123456789), (\"it's\", 1e-05), ('café', 3.0)]\n"
+  },
+  "big_topk3|out=False": {
+   "fixture": "spellmap_big.json",
+   "kwargs": {
+    "top_k": 3,
+    "min_misspell": 2,
+    "min_ratio": 2,
+    "min_sim": 0.5
+   },
+   "with_out": false,
+   "result": {
+    "docs": 77,
+    "map_rows": 1,
+    "change_rows": 1,
+    "out": null,
+    "map_csv": "<TMP>/sub/m.csv",
+    "changes_csv": "<TMP>/c.csv"
+   },
+   "stdout": "[{'topic_id': 0, 'count': 2, 'top_terms': 'loafer oxford'}, {'topic_id': 1, 'count': 7, 'top_terms': 'café \"q\", x'}]\n[('loafer', 0.5), ('oxford', 0.4123456789), (\"it's\", 1e-05), ('café', 3.0)]\n",
+   "exc": null,
+   "n_docs": [
+    77
+   ],
+   "map_csv": "misspelling,correction,similarity,misspell_count,correct_count\r\nshirt,fit,0.5,50,60\r\n",
+   "changes_csv": "original,replacement,similarity\r\nshirt,fit,0.5\r\n",
+   "topics_csv": null
+  }
+ },
+ "tokenize": [
+  [
+   "Don't stop-me now",
+   [
+    "Don't",
+    "stop-me",
+    "now"
+   ]
+  ],
+  [
+   "a b c",
+   []
+  ],
+  [
+   "x\\y-z",
+   [
+    "x\\y-z"
+   ]
+  ],
+  [
+   "café naïve",
+   [
+    "caf",
+    "na",
+    "ve"
+   ]
+  ],
+  [
+   "it's -- 'quoted'",
+   [
+    "it's",
+    "quoted'"
+   ]
+  ],
+  [
+   "ab1cd",
+   [
+    "ab",
+    "cd"
+   ]
+  ],
+  [
+   "A",
+   []
+  ]
+ ],
+ "load_docs": [
+  "jacket loafers fit jacket jacket Café shrit",
+  "shirt loafers café navy Fit",
+  "shrit Loafers fit cotton fit beutiful beautiful",
+  "shirt loafers shirt Nvay Jacket",
+  "Fit fit loafres nvay oxford fit Fits",
+  "fit fit fit shirt cotton",
+  "cotton loafers café beutiful cafe beutiful Jackte",
+  "coton loafres fits Shirt navy",
+  "Fit Beautiful beautiful Nvay Shirt Fit shirt",
+  "fit jacket navy shirt shirt",
+  "navy fits Trousres cotton oxford fit Coton",
+  "oxford beautiful loafres fit cafe",
+  "jackte Beautiful Fit loafres Shirt Navy coton",
+  "jackte Jacket jackte Oxford shrit",
+  "café jacket navy Jacket Shirt shirt navy",
+  "loafers fit cotton Fit navy",
+  "trousers navy jacket loafers Jacket loafers Fit",
+  "jacket fit Beautiful beautiful shirt",
+  "Trousers Cafe trousers navy Jacket fit cotton",
+  "trousres loafers cafe navy Coton",
+  "Navy Loafers fits fitted navy loafres beautiful",
+  "coton Jacket Fit Shirt fit",
+  "jackte beutiful beutiful trousres Beautiful trousers Fits",
+  "coton loafres jackte jacket Cafe",
+  "Jackte beautiful cotton jackte Loafres Navy fits",
+  "shirt fits beutiful Café coton",
+  "navy trousers loafers fit navy trousres Navy",
+  "trousres shirt Nvay Beautiful shirt",
+  "jacket Coton Cafe Fits fits Fit Beutiful",
+  "beutiful Fits trousres coton cotton",
+  "café jacket fitted trousers fit Fit Beautiful",
+  "shirt café Fitted Coton Loafers",
+  "Fits café Jackte café jacket shirt shrit",
+  "fit shirt shirt navy Fit",
+  "Shirt navy shrit Coton loafers Fit Cotton",
+  "cafe jackte cafe Jacket Navy",
+  "trousers café shirt shirt shrit shirt jacket",
+  "loafres trousres Fitted shirt Fit",
+  "fit navy jacket fits cotton beautiful Navy",
+  "Navy loafers coton trousres loafers",
+  "Fit loafers fits jacket coton café fits",
+  "fit Cotton Fit Beautiful beautiful",
+  "Cotton Trousers Fit Shrit loafers Beautiful cotton",
+  "Jacket Loafres nvay cafe Trousres",
+  "Shirt loafres fitted fitted loafers Shirt shirt",
+  "Shirt Cafe jackte loafres jacket",
+  "beautiful Shirt beutiful cafe fit shirt shirt",
+  "Shirt trousers cotton shrit fitted",
+  "trousres jackte Beautiful jacket beautiful beutiful Fit",
+  "shirt jacket Oxford cotton Jackte",
+  "fits Trousres cafe Shirt oxford Trousers shirt",
+  "Trousers jacket jacket Shrit Fits",
+  "beautiful shirt coton Trousers jacket jacket Oxford",
+  "cotton nvay cafe Cotton shirt",
+  "fit beautiful navy Fit Cafe cotton trousers",
+  "beutiful loafers cotton shirt jacket",
+  "Beautiful fit Fit shirt fit cotton navy",
+  "fitted trousres navy jacket nvay",
+  "Shirt Shirt Fit fits jacket shirt jackte",
+  "Trousers Fit Fits Trousres fit",
+  "fit Beautiful Cafe Fit loafres Beautiful Jackte",
+  "beutiful oxford Loafers fit beutiful",
+  "Jacket Fit cafe Navy shrit Jackte shrit",
+  "Jacket jackte coton shirt fit",
+  "Fit shirt jacket coton Beautiful Shrit cotton",
+  "Loafers jacket nvay trousers shirt",
+  "trousers loafers Navy cafe Nvay shirt beutiful",
+  "Beautiful loafres navy Cafe trousres",
+  "fits Fits loafers navy oxford navy fit",
+  "Loafers Navy Trousers oxford beautiful",
+  "shirt Navy café jacket Fitted trousers fit",
+  "jacket beautiful café Loafres fit",
+  "beautiful Fit Loafers oxford Cotton loafres Jacket",
+  "Jackte trousres shirt shrit Fit",
+  "beutiful café oxford Jackte shrit fit beutiful",
+  "cafe fit fit Fitted beautiful",
+  "x"
+ ]
+}

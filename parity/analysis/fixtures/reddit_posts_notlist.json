@@ -1,0 +1,13 @@
+{
+  "posts": "nope",
+  "cat": [
+    {
+      "post_id": "q1",
+      "source_category": "keep"
+    },
+    {
+      "post_id": "q2"
+    }
+  ],
+  "oops": 1
+}

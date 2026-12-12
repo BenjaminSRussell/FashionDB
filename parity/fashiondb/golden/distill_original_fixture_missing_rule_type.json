@@ -1,0 +1,28 @@
+{
+ "name": "distill_original_fixture_missing_rule_type",
+ "setup": {
+  "data/fixtures/sample_rules_original.json": "parity/fashiondb/fixtures/results_broken/sample_rules_original.json"
+ },
+ "write": {},
+ "http": null,
+ "env": {
+  "FASHIONDB_EXTRACTOR": "stub"
+ },
+ "steps": [
+  {
+   "rust": [
+    "beans",
+    "distill",
+    "data/fixtures",
+    "data/rules_raw.json"
+   ],
+   "exit": 1,
+   "stdout": ""
+  }
+ ],
+ "files": {},
+ "listing": [
+  "data/fixtures/sample_rules_original.json"
+ ],
+ "requests": null
+}

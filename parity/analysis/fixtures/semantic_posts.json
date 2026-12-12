@@ -1,0 +1,517 @@
+{
+  "shoes": [
+    {
+      "post_id": "shoes_0",
+      "title": "sneakers and oxfords  question",
+      "selftext": "i think boots is great. teh sole   matters!",
+      "comments": [
+        {
+          "comment_id": "c0a",
+          "body": "Top: oxfords wins. thanks",
+          "score": 10
+        },
+        {
+          "comment_id": "c0b",
+          "body": "low",
+          "score": 1
+        },
+        "junk"
+      ]
+    },
+    {
+      "post_id": "shoes_1",
+      "title": "leather and oxfords  question",
+      "selftext": "i think loafres is great. teh boots   matters!",
+      "comments": [
+        {
+          "comment_id": "c1a",
+          "body": "Top: oxfords wins. thanks",
+          "score": 11
+        },
+        {
+          "comment_id": "c1b",
+          "body": "low",
+          "score": 1
+        },
+        "junk"
+      ]
+    },
+    {
+      "post_id": "shoes_2",
+      "title": "leather and loafers  question",
+      "selftext": "i think oxfords is great. teh sneakers   matters!",
+      "comments": [
+        {
+          "comment_id": "c2a",
+          "body": "Top: loafers wins. thanks",
+          "score": 12
+        },
+        {
+          "comment_id": "c2b",
+          "body": "low",
+          "score": 1
+        },
+        "junk"
+      ]
+    },
+    {
+      "post_id": "shoes_3",
+      "title": "oxfords and loafers  question",
+      "selftext": "i think sole is great. teh boots   matters!",
+      "comments": [
+        {
+          "comment_id": "c3a",
+          "body": "Top: loafers wins. thanks",
+          "score": 13
+        },
+        {
+          "comment_id": "c3b",
+          "body": "low",
+          "score": 1
+        },
+        "junk"
+      ]
+    },
+    {
+      "post_id": "shoes_4",
+      "title": "sole and oxfords  question",
+      "selftext": "i think loafres is great. teh sneakers   matters!",
+      "comments": [
+        {
+          "comment_id": "c4a",
+          "body": "Top: oxfords wins. thanks",
+          "score": 14
+        },
+        {
+          "comment_id": "c4b",
+          "body": "low",
+          "score": 1
+        },
+        "junk"
+      ]
+    },
+    {
+      "post_id": "shoes_5",
+      "title": "leather and loafers  question",
+      "selftext": "i think oxfords is great. teh boots   matters!",
+      "comments": [
+        {
+          "comment_id": "c5a",
+          "body": "Top: loafers wins. thanks",
+          "score": 15
+        },
+        {
+          "comment_id": "c5b",
+          "body": "low",
+          "score": 1
+        },
+        "junk"
+      ]
+    },
+    {
+      "post_id": "shoes_6",
+      "title": "boots and sneakers  question",
+      "selftext": "i think leathr is great. teh loafers   matters!",
+      "comments": [
+        {
+          "comment_id": "c6a",
+          "body": "Top: sneakers wins. thanks",
+          "score": 16
+        },
+        {
+          "comment_id": "c6b",
+          "body": "low",
+          "score": 1
+        },
+        "junk"
+      ]
+    },
+    {
+      "post_id": "shoes_7",
+      "title": "leather and boots  question",
+      "selftext": "i think sneakers is great. teh sole   matters!",
+      "comments": [
+        {
+          "comment_id": "c7a",
+          "body": "Top: boots wins. thanks",
+          "score": 17
+        },
+        {
+          "comment_id": "c7b",
+          "body": "low",
+          "score": 1
+        },
+        "junk"
+      ]
+    },
+    {
+      "post_id": "shoes_8",
+      "title": "oxfords and sneakers  question",
+      "selftext": "i think sole is great. teh boots   matters!",
+      "comments": [
+        {
+          "comment_id": "c8a",
+          "body": "Top: sneakers wins. thanks",
+          "score": 18
+        },
+        {
+          "comment_id": "c8b",
+          "body": "low",
+          "score": 1
+        },
+        "junk"
+      ]
+    },
+    "notadict"
+  ],
+  "jackets": [
+    {
+      "post_id": "jackets_0",
+      "title": "sleeves and coat  question",
+      "selftext": "i think tailord is great. teh lapel   matters!",
+      "comments": [
+        {
+          "comment_id": "c0a",
+          "body": "Top: coat wins. thanks",
+          "score": 10
+        },
+        {
+          "comment_id": "c0b",
+          "body": "low",
+          "score": 1
+        },
+        "junk"
+      ]
+    },
+    {
+      "post_id": "jackets_1",
+      "title": "sleeves and lapel  question",
+      "selftext": "i think blazer is great. teh tailored   matters!",
+      "comments": [
+        {
+          "comment_id": "c1a",
+          "body": "Top: lapel wins. thanks",
+          "score": 11
+        },
+        {
+          "comment_id": "c1b",
+          "body": "low",
+          "score": 1
+        },
+        "junk"
+      ]
+    },
+    {
+      "post_id": "jackets_2",
+      "title": "lapel and sleeves  question",
+      "selftext": "i think coat is great. teh tailored   matters!",
+      "comments": [
+        {
+          "comment_id": "c2a",
+          "body": "Top: sleeves wins. thanks",
+          "score": 12
+        },
+        {
+          "comment_id": "c2b",
+          "body": "low",
+          "score": 1
+        },
+        "junk"
+      ]
+    },
+    {
+      "post_id": "jackets_3",
+      "title": "lapel and blazer  question",
+      "selftext": "i think bomber is great. teh coat   matters!",
+      "comments": [
+        {
+          "comment_id": "c3a",
+          "body": "Top: blazer wins. thanks",
+          "score": 13
+        },
+        {
+          "comment_id": "c3b",
+          "body": "low",
+          "score": 1
+        },
+        "junk"
+      ]
+    },
+    {
+      "post_id": "jackets_4",
+      "title": "blazer and bomber  question",
+      "selftext": "i think lapel is great. teh tailored   matters!",
+      "comments": [
+        {
+          "comment_id": "c4a",
+          "body": "Top: bomber wins. thanks",
+          "score": 14
+        },
+        {
+          "comment_id": "c4b",
+          "body": "low",
+          "score": 1
+        },
+        "junk"
+      ]
+    },
+    {
+      "post_id": "jackets_5",
+      "title": "sleeves and lapel  question",
+      "selftext": "i think coat is great. teh tailord   matters!",
+      "comments": [
+        {
+          "comment_id": "c5a",
+          "body": "Top: lapel wins. thanks",
+          "score": 15
+        },
+        {
+          "comment_id": "c5b",
+          "body": "low",
+          "score": 1
+        },
+        "junk"
+      ]
+    },
+    {
+      "post_id": "jackets_6",
+      "title": "bomber and coat  question",
+      "selftext": "i think blazer is great. teh tailord   matters!",
+      "comments": [
+        {
+          "comment_id": "c6a",
+          "body": "Top: coat wins. thanks",
+          "score": 16
+        },
+        {
+          "comment_id": "c6b",
+          "body": "low",
+          "score": 1
+        },
+        "junk"
+      ]
+    },
+    {
+      "post_id": "jackets_7",
+      "title": "tailored and sleeves  question",
+      "selftext": "i think coat is great. teh blazer   matters!",
+      "comments": [
+        {
+          "comment_id": "c7a",
+          "body": "Top: sleeves wins. thanks",
+          "score": 17
+        },
+        {
+          "comment_id": "c7b",
+          "body": "low",
+          "score": 1
+        },
+        "junk"
+      ]
+    },
+    {
+      "post_id": "jackets_8",
+      "title": "blazer and lapel  question",
+      "selftext": "i think tailored is great. teh bomber   matters!",
+      "comments": [
+        {
+          "comment_id": "c8a",
+          "body": "Top: lapel wins. thanks",
+          "score": 18
+        },
+        {
+          "comment_id": "c8b",
+          "body": "low",
+          "score": 1
+        },
+        "junk"
+      ]
+    }
+  ],
+  "colors": [
+    {
+      "post_id": "colors_0",
+      "title": "navy and grey  question",
+      "selftext": "i think contrst is great. teh pattern   matters!",
+      "comments": [
+        {
+          "comment_id": "c0a",
+          "body": "Top: grey wins. thanks",
+          "score": 10
+        },
+        {
+          "comment_id": "c0b",
+          "body": "low",
+          "score": 1
+        },
+        "junk"
+      ]
+    },
+    {
+      "post_id": "colors_1",
+      "title": "palete and navy  question",
+      "selftext": "i think olive is great. teh contrst   matters!",
+      "comments": [
+        {
+          "comment_id": "c1a",
+          "body": "Top: navy wins. thanks",
+          "score": 11
+        },
+        {
+          "comment_id": "c1b",
+          "body": "low",
+          "score": 1
+        },
+        "junk"
+      ]
+    },
+    {
+      "post_id": "colors_2",
+      "title": "olive and pattern  question",
+      "selftext": "i think palette is great. teh grey   matters!",
+      "comments": [
+        {
+          "comment_id": "c2a",
+          "body": "Top: pattern wins. thanks",
+          "score": 12
+        },
+        {
+          "comment_id": "c2b",
+          "body": "low",
+          "score": 1
+        },
+        "junk"
+      ]
+    },
+    {
+      "post_id": "colors_3",
+      "title": "contrst and olive  question",
+      "selftext": "i think navy is great. teh pattern   matters!",
+      "comments": [
+        {
+          "comment_id": "c3a",
+          "body": "Top: olive wins. thanks",
+          "score": 13
+        },
+        {
+          "comment_id": "c3b",
+          "body": "low",
+          "score": 1
+        },
+        "junk"
+      ]
+    },
+    {
+      "post_id": "colors_4",
+      "title": "grey and palette  question",
+      "selftext": "i think navy is great. teh contrast   matters!",
+      "comments": [
+        {
+          "comment_id": "c4a",
+          "body": "Top: palette wins. thanks",
+          "score": 14
+        },
+        {
+          "comment_id": "c4b",
+          "body": "low",
+          "score": 1
+        },
+        "junk"
+      ]
+    },
+    {
+      "post_id": "colors_5",
+      "title": "navy and palette  question",
+      "selftext": "i think olive is great. teh contrst   matters!",
+      "comments": [
+        {
+          "comment_id": "c5a",
+          "body": "Top: palette wins. thanks",
+          "score": 15
+        },
+        {
+          "comment_id": "c5b",
+          "body": "low",
+          "score": 1
+        },
+        "junk"
+      ]
+    },
+    {
+      "post_id": "colors_6",
+      "title": "grey and olive  question",
+      "selftext": "i think pattern is great. teh palette   matters!",
+      "comments": [
+        {
+          "comment_id": "c6a",
+          "body": "Top: olive wins. thanks",
+          "score": 16
+        },
+        {
+          "comment_id": "c6b",
+          "body": "low",
+          "score": 1
+        },
+        "junk"
+      ]
+    },
+    {
+      "post_id": "colors_7",
+      "title": "grey and pattern  question",
+      "selftext": "i think contrast is great. teh olive   matters!",
+      "comments": [
+        {
+          "comment_id": "c7a",
+          "body": "Top: pattern wins. thanks",
+          "score": 17
+        },
+        {
+          "comment_id": "c7b",
+          "body": "low",
+          "score": 1
+        },
+        "junk"
+      ]
+    },
+    {
+      "post_id": "colors_8",
+      "title": "navy and olive  question",
+      "selftext": "i think contrst is great. teh grey   matters!",
+      "comments": [
+        {
+          "comment_id": "c8a",
+          "body": "Top: olive wins. thanks",
+          "score": 18
+        },
+        {
+          "comment_id": "c8b",
+          "body": "low",
+          "score": 1
+        },
+        "junk"
+      ]
+    },
+    {
+      "post_id": "empty",
+      "title": "",
+      "selftext": "",
+      "comments": []
+    },
+    {
+      "post_id": "nulls",
+      "title": "UPPER CASE TITLE",
+      "selftext": null,
+      "comments": [
+        {
+          "body": null,
+          "score": 1
+        },
+        {
+          "body": "Mixed Case ok.",
+          "score": 2
+        }
+      ]
+    }
+  ],
+  "extras": "notalist"
+}

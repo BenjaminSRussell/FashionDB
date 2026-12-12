@@ -1,0 +1,1 @@
+{"name": "check_not_sqlite", "setup": {"w.csv": "parity/fashiondb/fixtures/orig/wardrobe_ok.csv", "bad.db": "parity/fashiondb/fixtures/not_a_db.db"}, "write": {}, "http": null, "env": {"FASHIONDB_EXTRACTOR": "stub"}, "steps": [{"rust": ["check", "--wardrobe", "w.csv", "--rules", "bad.db"], "exit": 1, "stdout": ""}], "files": {}, "listing": ["bad.db", "w.csv"], "requests": null}

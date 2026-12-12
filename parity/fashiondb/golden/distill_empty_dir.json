@@ -1,0 +1,34 @@
+{
+ "name": "distill_empty_dir",
+ "setup": {},
+ "write": {
+  "data/empty/readme.txt": "x"
+ },
+ "http": null,
+ "env": {
+  "FASHIONDB_EXTRACTOR": "stub"
+ },
+ "steps": [
+  {
+   "rust": [
+    "beans",
+    "distill",
+    "data/empty",
+    "data/rules_raw.json"
+   ],
+   "exit": 0,
+   "stdout": "Distilled to 0 unique rules\nDomains: 0 | Multi-source: 0.0%\n"
+  }
+ ],
+ "files": {
+  "data/rules_raw.json": {
+   "kind": "text",
+   "text": "{\n  \"rules\": [],\n  \"statistics\": {\n    \"total_rules\": 0,\n    \"unique_domains\": 0,\n    \"domains\": [],\n    \"rule_types\": {},\n    \"multi_source_rules\": 0,\n    \"multi_source_percentage\": 0,\n    \"avg_quality_score\": 0,\n    \"avg_word_count\": 0,\n    \"completeness_rate\": 0.0\n  }\n}"
+  }
+ },
+ "listing": [
+  "data/empty/readme.txt",
+  "data/rules_raw.json"
+ ],
+ "requests": null
+}

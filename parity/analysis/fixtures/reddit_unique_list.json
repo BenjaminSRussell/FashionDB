@@ -1,0 +1,22 @@
+[
+  {
+    "post_id": "t3_1",
+    "title": "White socks?",
+    "selftext": "x",
+    "comments": [
+      {
+        "comment_id": "t1_a",
+        "body": "Dark socks",
+        "score": 3
+      }
+    ]
+  },
+  {
+    "post_id": "t3_2",
+    "title": "Belts",
+    "selftext": "y",
+    "comments": []
+  },
+  "skip me",
+  5
+]

@@ -1,0 +1,23 @@
+{
+ "name": "migrate_no_inputs",
+ "setup": {},
+ "write": {},
+ "http": null,
+ "env": {
+  "FASHIONDB_EXTRACTOR": "stub"
+ },
+ "steps": [
+  {
+   "rust": [
+    "migrate-json",
+    "--db",
+    "out.db"
+   ],
+   "exit": 1,
+   "stdout": "no JSON inputs found\n"
+  }
+ ],
+ "files": {},
+ "listing": [],
+ "requests": null
+}

@@ -1,0 +1,29 @@
+{
+ "name": "export_context_not_dict",
+ "setup": {
+  "e.json": "parity/fashiondb/fixtures/rules_edge.json"
+ },
+ "write": {},
+ "http": null,
+ "env": {
+  "FASHIONDB_EXTRACTOR": "stub"
+ },
+ "steps": [
+  {
+   "rust": [
+    "export",
+    "--rules",
+    "e.json",
+    "--out",
+    "rules.parquet"
+   ],
+   "exit": 1,
+   "stdout": ""
+  }
+ ],
+ "files": {},
+ "listing": [
+  "e.json"
+ ],
+ "requests": null
+}

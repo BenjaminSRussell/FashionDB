@@ -1,0 +1,39 @@
+{
+ "name": "check_alt_db_rule_text",
+ "setup": {
+  "w.csv": "parity/fashiondb/fixtures/wardrobe_ragged.csv",
+  "r.db": "parity/fashiondb/fixtures/rules_alt.db"
+ },
+ "write": {},
+ "http": null,
+ "env": {
+  "FASHIONDB_EXTRACTOR": "stub"
+ },
+ "steps": [
+  {
+   "rust": [
+    "check",
+    "--wardrobe",
+    "w.csv",
+    "--rules",
+    "r.db",
+    "--json-report",
+    "rep.json"
+   ],
+   "exit": 1,
+   "stdout": "{\"ok\": false, \"violations\": 2, \"checked\": 3}\n"
+  }
+ ],
+ "files": {
+  "rep.json": {
+   "kind": "text",
+   "text": "{\n  \"ok\": false,\n  \"checked\": 3,\n  \"rules_loaded\": 3,\n  \"violations\": [\n    {\n      \"item\": {\n        \"id\": \"1\",\n        \"brand\": \"Generic\",\n        \"name\": \"White athletic socks with suit\",\n        \"category\": \"socks\"\n      },\n      \"rule_id\": 1,\n      \"claim\": \"Never wear white socks with a business suit\",\n      \"polarity\": \"nuanced\"\n    },\n    {\n      \"item\": {\n        \"id\": \"1\",\n        \"brand\": \"Generic\",\n        \"name\": \"White athletic socks with suit\",\n        \"category\": \"socks\"\n      },\n      \"rule_id\": 2,\n      \"claim\": \"Avoid wearing athletic socks with suits\",\n      \"polarity\": \"avoid\"\n    }\n  ],\n  \"schema\": \"fashiondb.check.v1\"\n}"
+  }
+ },
+ "listing": [
+  "r.db",
+  "rep.json",
+  "w.csv"
+ ],
+ "requests": null
+}

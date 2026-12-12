@@ -1,0 +1,10 @@
+[
+ {"method":"GET","path":"/","body_file":"index.html"},
+ {"method":"GET","path":"/guide/suits","body_file":"guide_suits.html"},
+ {"method":"GET","path":"/tips-for-ties","body_file":"tips_for_ties.html"},
+ {"method":"GET","path":"/rules/shoes","body_file":"rules_shoes.html"},
+ {"method":"GET","path":"/ways-to-wear","body_file":"ways_to_wear.html"},
+ {"method":"GET","path":"/about","body_file":"about.html"},
+ {"method":"GET","path":"/empty-tips","body_file":"empty_tips.html"},
+ {"method":"GET","path":"/broken-how","status":500,"body":"boom"}
+]

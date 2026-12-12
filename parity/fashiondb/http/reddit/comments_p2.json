@@ -1,0 +1,54 @@
+[
+ {
+  "kind": "Listing",
+  "data": {
+   "after": null,
+   "before": null,
+   "children": [
+    {
+     "kind": "t3",
+     "data": {
+      "id": "p2",
+      "name": "t3_p2",
+      "title": "Low score post",
+      "score": 10,
+      "permalink": "/r/x/comments/p2/slug/",
+      "link_flair_text": null,
+      "selftext": "",
+      "author": "someone",
+      "ups": 10
+     }
+    }
+   ]
+  }
+ },
+ {
+  "kind": "Listing",
+  "data": {
+   "after": null,
+   "before": null,
+   "children": [
+    {
+     "kind": "t1",
+     "data": {
+      "id": "p2c1",
+      "body": "only comment for p2",
+      "score": 25,
+      "author": "a",
+      "replies": ""
+     }
+    },
+    {
+     "kind": "t1",
+     "data": {
+      "id": "p2c2",
+      "body": "nine",
+      "score": 9,
+      "author": "a",
+      "replies": ""
+     }
+    }
+   ]
+  }
+ }
+]

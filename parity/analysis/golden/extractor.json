@@ -1,0 +1,1111 @@
+{
+ "prompts": [
+  [
+   {
+    "title": " Title é ",
+    "selftext": "ssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss",
+    "comments": [
+     {
+      "score": 1,
+      "body": "low"
+     },
+     {
+      "score": 9,
+      "body": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc end"
+     }
+    ]
+   },
+   "<s>[INST] You are a fashion expert analyzing Reddit posts from fashion communities.\n\nYour task is to extract specific fashion rules, advice, or guidelines mentioned in the post.\n\nFor each post, you should:\n1. Identify if the post mentions any specific fashion rules, guidelines, or advice\n2. Extract those rules in a clear, concise format\n3. Indicate if NO fashion rules are being discussed (e.g., just a question, discussion, or off-topic)\n\nReturn your response as a JSON object with this EXACT structure:\n{\n  \"has_fashion_rule\": true,\n  \"rules\": [\n    \"Rule 1: Clear statement of the fashion rule\",\n    \"Rule 2: Another fashion rule if multiple are mentioned\"\n  ],\n  \"category\": \"fit\",\n  \"confidence\": \"high\"\n}\n\nCategories: fit, color, style, formality, accessories, general, none\nConfidence levels: high, medium, low\n\nExamples:\nInput: \"Never button the bottom button of a suit jacket\"\nOutput: {\"has_fashion_rule\": true, \"rules\": [\"Never button the bottom button of a suit jacket\"], \"category\": \"formality\", \"confidence\": \"high\"}\n\nInput: \"Black shoes don't go with brown belts\"\nOutput: {\"has_fashion_rule\": true, \"rules\": [\"Black shoes don't go with brown belts\"], \"category\": \"color\", \"confidence\": \"high\"}\n\nInput: \"Where can I buy cheap jeans?\"\nOutput: {\"has_fashion_rule\": false, \"rules\": [], \"category\": \"none\", \"confidence\": \"high\"}\n\nReturn ONLY valid JSON, no other text.\n\nAnalyze this Reddit fashion post and extract any fashion rules or advice:\n\nTitle: Title é\n\nPost Content: ssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss...\n\nTop Comment: cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc...\n\nReturn only valid JSON. [/INST]"
+  ],
+  [
+   {
+    "title": "t"
+   },
+   "<s>[INST] You are a fashion expert analyzing Reddit posts from fashion communities.\n\nYour task is to extract specific fashion rules, advice, or guidelines mentioned in the post.\n\nFor each post, you should:\n1. Identify if the post mentions any specific fashion rules, guidelines, or advice\n2. Extract those rules in a clear, concise format\n3. Indicate if NO fashion rules are being discussed (e.g., just a question, discussion, or off-topic)\n\nReturn your response as a JSON object with this EXACT structure:\n{\n  \"has_fashion_rule\": true,\n  \"rules\": [\n    \"Rule 1: Clear statement of the fashion rule\",\n    \"Rule 2: Another fashion rule if multiple are mentioned\"\n  ],\n  \"category\": \"fit\",\n  \"confidence\": \"high\"\n}\n\nCategories: fit, color, style, formality, accessories, general, none\nConfidence levels: high, medium, low\n\nExamples:\nInput: \"Never button the bottom button of a suit jacket\"\nOutput: {\"has_fashion_rule\": true, \"rules\": [\"Never button the bottom button of a suit jacket\"], \"category\": \"formality\", \"confidence\": \"high\"}\n\nInput: \"Black shoes don't go with brown belts\"\nOutput: {\"has_fashion_rule\": true, \"rules\": [\"Black shoes don't go with brown belts\"], \"category\": \"color\", \"confidence\": \"high\"}\n\nInput: \"Where can I buy cheap jeans?\"\nOutput: {\"has_fashion_rule\": false, \"rules\": [], \"category\": \"none\", \"confidence\": \"high\"}\n\nReturn ONLY valid JSON, no other text.\n\nAnalyze this Reddit fashion post and extract any fashion rules or advice:\n\nTitle: t\n\nReturn only valid JSON. [/INST]"
+  ],
+  [
+   {
+    "title": "t",
+    "selftext": "  x  ",
+    "comments": [
+     {
+      "body": " only ",
+      "score": 0
+     }
+    ]
+   },
+   "<s>[INST] You are a fashion expert analyzing Reddit posts from fashion communities.\n\nYour task is to extract specific fashion rules, advice, or guidelines mentioned in the post.\n\nFor each post, you should:\n1. Identify if the post mentions any specific fashion rules, guidelines, or advice\n2. Extract those rules in a clear, concise format\n3. Indicate if NO fashion rules are being discussed (e.g., just a question, discussion, or off-topic)\n\nReturn your response as a JSON object with this EXACT structure:\n{\n  \"has_fashion_rule\": true,\n  \"rules\": [\n    \"Rule 1: Clear statement of the fashion rule\",\n    \"Rule 2: Another fashion rule if multiple are mentioned\"\n  ],\n  \"category\": \"fit\",\n  \"confidence\": \"high\"\n}\n\nCategories: fit, color, style, formality, accessories, general, none\nConfidence levels: high, medium, low\n\nExamples:\nInput: \"Never button the bottom button of a suit jacket\"\nOutput: {\"has_fashion_rule\": true, \"rules\": [\"Never button the bottom button of a suit jacket\"], \"category\": \"formality\", \"confidence\": \"high\"}\n\nInput: \"Black shoes don't go with brown belts\"\nOutput: {\"has_fashion_rule\": true, \"rules\": [\"Black shoes don't go with brown belts\"], \"category\": \"color\", \"confidence\": \"high\"}\n\nInput: \"Where can I buy cheap jeans?\"\nOutput: {\"has_fashion_rule\": false, \"rules\": [], \"category\": \"none\", \"confidence\": \"high\"}\n\nReturn ONLY valid JSON, no other text.\n\nAnalyze this Reddit fashion post and extract any fashion rules or advice:\n\nTitle: t\n\nPost Content: x\n\nTop Comment: only\n\nReturn only valid JSON. [/INST]"
+  ],
+  [
+   {},
+   "<s>[INST] You are a fashion expert analyzing Reddit posts from fashion communities.\n\nYour task is to extract specific fashion rules, advice, or guidelines mentioned in the post.\n\nFor each post, you should:\n1. Identify if the post mentions any specific fashion rules, guidelines, or advice\n2. Extract those rules in a clear, concise format\n3. Indicate if NO fashion rules are being discussed (e.g., just a question, discussion, or off-topic)\n\nReturn your response as a JSON object with this EXACT structure:\n{\n  \"has_fashion_rule\": true,\n  \"rules\": [\n    \"Rule 1: Clear statement of the fashion rule\",\n    \"Rule 2: Another fashion rule if multiple are mentioned\"\n  ],\n  \"category\": \"fit\",\n  \"confidence\": \"high\"\n}\n\nCategories: fit, color, style, formality, accessories, general, none\nConfidence levels: high, medium, low\n\nExamples:\nInput: \"Never button the bottom button of a suit jacket\"\nOutput: {\"has_fashion_rule\": true, \"rules\": [\"Never button the bottom button of a suit jacket\"], \"category\": \"formality\", \"confidence\": \"high\"}\n\nInput: \"Black shoes don't go with brown belts\"\nOutput: {\"has_fashion_rule\": true, \"rules\": [\"Black shoes don't go with brown belts\"], \"category\": \"color\", \"confidence\": \"high\"}\n\nInput: \"Where can I buy cheap jeans?\"\nOutput: {\"has_fashion_rule\": false, \"rules\": [], \"category\": \"none\", \"confidence\": \"high\"}\n\nReturn ONLY valid JSON, no other text.\n\nAnalyze this Reddit fashion post and extract any fashion rules or advice:\n\nTitle: \n\nReturn only valid JSON. [/INST]"
+  ],
+  [
+   {
+    "title": "t",
+    "selftext": "",
+    "comments": [
+     {
+      "score": 2,
+      "body": ""
+     },
+     {
+      "score": 2,
+      "body": "  "
+     }
+    ]
+   },
+   "<s>[INST] You are a fashion expert analyzing Reddit posts from fashion communities.\n\nYour task is to extract specific fashion rules, advice, or guidelines mentioned in the post.\n\nFor each post, you should:\n1. Identify if the post mentions any specific fashion rules, guidelines, or advice\n2. Extract those rules in a clear, concise format\n3. Indicate if NO fashion rules are being discussed (e.g., just a question, discussion, or off-topic)\n\nReturn your response as a JSON object with this EXACT structure:\n{\n  \"has_fashion_rule\": true,\n  \"rules\": [\n    \"Rule 1: Clear statement of the fashion rule\",\n    \"Rule 2: Another fashion rule if multiple are mentioned\"\n  ],\n  \"category\": \"fit\",\n  \"confidence\": \"high\"\n}\n\nCategories: fit, color, style, formality, accessories, general, none\nConfidence levels: high, medium, low\n\nExamples:\nInput: \"Never button the bottom button of a suit jacket\"\nOutput: {\"has_fashion_rule\": true, \"rules\": [\"Never button the bottom button of a suit jacket\"], \"category\": \"formality\", \"confidence\": \"high\"}\n\nInput: \"Black shoes don't go with brown belts\"\nOutput: {\"has_fashion_rule\": true, \"rules\": [\"Black shoes don't go with brown belts\"], \"category\": \"color\", \"confidence\": \"high\"}\n\nInput: \"Where can I buy cheap jeans?\"\nOutput: {\"has_fashion_rule\": false, \"rules\": [], \"category\": \"none\", \"confidence\": \"high\"}\n\nReturn ONLY valid JSON, no other text.\n\nAnalyze this Reddit fashion post and extract any fashion rules or advice:\n\nTitle: t\n\nReturn only valid JSON. [/INST]"
+  ],
+  [
+   {
+    "title": "ex",
+    "selftext": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+    "comments": [
+     {
+      "score": 1,
+      "body": "zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz"
+     }
+    ]
+   },
+   "<s>[INST] You are a fashion expert analyzing Reddit posts from fashion communities.\n\nYour task is to extract specific fashion rules, advice, or guidelines mentioned in the post.\n\nFor each post, you should:\n1. Identify if the post mentions any specific fashion rules, guidelines, or advice\n2. Extract those rules in a clear, concise format\n3. Indicate if NO fashion rules are being discussed (e.g., just a question, discussion, or off-topic)\n\nReturn your response as a JSON object with this EXACT structure:\n{\n  \"has_fashion_rule\": true,\n  \"rules\": [\n    \"Rule 1: Clear statement of the fashion rule\",\n    \"Rule 2: Another fashion rule if multiple are mentioned\"\n  ],\n  \"category\": \"fit\",\n  \"confidence\": \"high\"\n}\n\nCategories: fit, color, style, formality, accessories, general, none\nConfidence levels: high, medium, low\n\nExamples:\nInput: \"Never button the bottom button of a suit jacket\"\nOutput: {\"has_fashion_rule\": true, \"rules\": [\"Never button the bottom button of a suit jacket\"], \"category\": \"formality\", \"confidence\": \"high\"}\n\nInput: \"Black shoes don't go with brown belts\"\nOutput: {\"has_fashion_rule\": true, \"rules\": [\"Black shoes don't go with brown belts\"], \"category\": \"color\", \"confidence\": \"high\"}\n\nInput: \"Where can I buy cheap jeans?\"\nOutput: {\"has_fashion_rule\": false, \"rules\": [], \"category\": \"none\", \"confidence\": \"high\"}\n\nReturn ONLY valid JSON, no other text.\n\nAnalyze this Reddit fashion post and extract any fashion rules or advice:\n\nTitle: ex\n\nPost Content: eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee\n\nTop Comment: zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz\n\nReturn only valid JSON. [/INST]"
+  ],
+  [
+   {
+    "title": "ex",
+    "selftext": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+    "comments": [
+     {
+      "score": 1,
+      "body": "zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz"
+     }
+    ]
+   },
+   "<s>[INST] You are a fashion expert analyzing Reddit posts from fashion communities.\n\nYour task is to extract specific fashion rules, advice, or guidelines mentioned in the post.\n\nFor each post, you should:\n1. Identify if the post mentions any specific fashion rules, guidelines, or advice\n2. Extract those rules in a clear, concise format\n3. Indicate if NO fashion rules are being discussed (e.g., just a question, discussion, or off-topic)\n\nReturn your response as a JSON object with this EXACT structure:\n{\n  \"has_fashion_rule\": true,\n  \"rules\": [\n    \"Rule 1: Clear statement of the fashion rule\",\n    \"Rule 2: Another fashion rule if multiple are mentioned\"\n  ],\n  \"category\": \"fit\",\n  \"confidence\": \"high\"\n}\n\nCategories: fit, color, style, formality, accessories, general, none\nConfidence levels: high, medium, low\n\nExamples:\nInput: \"Never button the bottom button of a suit jacket\"\nOutput: {\"has_fashion_rule\": true, \"rules\": [\"Never button the bottom button of a suit jacket\"], \"category\": \"formality\", \"confidence\": \"high\"}\n\nInput: \"Black shoes don't go with brown belts\"\nOutput: {\"has_fashion_rule\": true, \"rules\": [\"Black shoes don't go with brown belts\"], \"category\": \"color\", \"confidence\": \"high\"}\n\nInput: \"Where can I buy cheap jeans?\"\nOutput: {\"has_fashion_rule\": false, \"rules\": [], \"category\": \"none\", \"confidence\": \"high\"}\n\nReturn ONLY valid JSON, no other text.\n\nAnalyze this Reddit fashion post and extract any fashion rules or advice:\n\nTitle: ex\n\nPost Content: eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee...\n\nTop Comment: zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz...\n\nReturn only valid JSON. [/INST]"
+  ]
+ ],
+ "system_prompt": "You are a fashion expert analyzing Reddit posts from fashion communities.\n\nYour task is to extract specific fashion rules, advice, or guidelines mentioned in the post.\n\nFor each post, you should:\n1. Identify if the post mentions any specific fashion rules, guidelines, or advice\n2. Extract those rules in a clear, concise format\n3. Indicate if NO fashion rules are being discussed (e.g., just a question, discussion, or off-topic)\n\nReturn your response as a JSON object with this EXACT structure:\n{\n  \"has_fashion_rule\": true,\n  \"rules\": [\n    \"Rule 1: Clear statement of the fashion rule\",\n    \"Rule 2: Another fashion rule if multiple are mentioned\"\n  ],\n  \"category\": \"fit\",\n  \"confidence\": \"high\"\n}\n\nCategories: fit, color, style, formality, accessories, general, none\nConfidence levels: high, medium, low\n\nExamples:\nInput: \"Never button the bottom button of a suit jacket\"\nOutput: {\"has_fashion_rule\": true, \"rules\": [\"Never button the bottom button of a suit jacket\"], \"category\": \"formality\", \"confidence\": \"high\"}\n\nInput: \"Black shoes don't go with brown belts\"\nOutput: {\"has_fashion_rule\": true, \"rules\": [\"Black shoes don't go with brown belts\"], \"category\": \"color\", \"confidence\": \"high\"}\n\nInput: \"Where can I buy cheap jeans?\"\nOutput: {\"has_fashion_rule\": false, \"rules\": [], \"category\": \"none\", \"confidence\": \"high\"}\n\nReturn ONLY valid JSON, no other text.",
+ "extract_json": [
+  [
+   "{\"has_fashion_rule\": true, \"rules\": [\"a\", \"b\",], \"category\": \"fit\", \"confidence\": \"high\",}",
+   {
+    "has_fashion_rule": true,
+    "rules": [
+     "a",
+     "b"
+    ],
+    "category": "fit",
+    "confidence": "high"
+   }
+  ],
+  [
+   "Sure! Here you go: {\"has_fashion_rule\": false, \"rules\": []} hope that helps",
+   {
+    "has_fashion_rule": false,
+    "rules": []
+   }
+  ],
+  [
+   "{\"has_fashion_rule\": true, \"rules\": [\"x\"], \"nested\": {\"a\": 1}, \"category\": \"color\"}",
+   {
+    "has_fashion_rule": true,
+    "rules": [
+     "x"
+    ],
+    "nested": {
+     "a": 1
+    },
+    "category": "color"
+   }
+  ],
+  [
+   "prefix {\"a\": {\"b\": {\"c\": 1}}} tail",
+   {
+    "b": {
+     "c": 1
+    }
+   }
+  ],
+  [
+   "{\"a\": 1} {\"b\": 2}",
+   {
+    "a": 1
+   }
+  ],
+  [
+   "no json at all",
+   null
+  ],
+  [
+   "",
+   null
+  ],
+  [
+   "[1, 2,]",
+   [
+    1,
+    2
+   ]
+  ],
+  [
+   "[{\"a\":1}]",
+   {
+    "a": 1
+   }
+  ],
+  [
+   "{\"rules\": [\"a\",\n ]\n}",
+   {
+    "rules": [
+     "a"
+    ]
+   }
+  ],
+  [
+   "  {\"x\": \"}\"}  ",
+   {
+    "x": "}"
+   }
+  ],
+  [
+   "{\"a\": \"unterminated",
+   null
+  ],
+  [
+   "```json\n{\"has_fashion_rule\": true,\n \"rules\": [],}\n```",
+   {
+    "has_fashion_rule": true,
+    "rules": []
+   }
+  ],
+  [
+   "{}",
+   {}
+  ],
+  [
+   "{\"k\": [1, 2, {\"z\": 3}]}",
+   {
+    "k": [
+     1,
+     2,
+     {
+      "z": 3
+     }
+    ]
+   }
+  ],
+  [
+   "{\"a\": 1,\t}",
+   {
+    "a": 1
+   }
+  ],
+  [
+   "{'single': 1}",
+   null
+  ],
+  [
+   "{\"u\": \"café ☃\"}",
+   {
+    "u": "café ☃"
+   }
+  ],
+  [
+   "{\"rules\": [ ,]}",
+   {
+    "rules": []
+   }
+  ]
+ ],
+ "run_full": {
+  "posts": [
+   {
+    "post_id": "p1",
+    "title": "title p1",
+    "selftext": "body",
+    "url": "u/p1",
+    "source_category": "mfa",
+    "comments": [
+     {
+      "score": 1,
+      "body": "c"
+     }
+    ]
+   },
+   {
+    "post_id": "p2",
+    "title": "title p2",
+    "selftext": "body",
+    "url": "u/p2",
+    "source_category": "mfa",
+    "comments": [
+     {
+      "score": 1,
+      "body": "c"
+     }
+    ]
+   },
+   {
+    "post_id": "p3",
+    "title": "title p3",
+    "selftext": "body",
+    "url": "u/p3",
+    "source_category": "mfa",
+    "comments": [
+     {
+      "score": 1,
+      "body": "c"
+     }
+    ]
+   },
+   {
+    "post_id": "p4",
+    "title": "title p4",
+    "selftext": "body",
+    "url": "u/p4",
+    "source_category": "mfa",
+    "comments": [
+     {
+      "score": 1,
+      "body": "c"
+     }
+    ]
+   },
+   {
+    "post_id": "p5",
+    "title": "title p5",
+    "selftext": "body",
+    "url": "u/p5",
+    "source_category": "mfa",
+    "comments": [
+     {
+      "score": 1,
+      "body": "c"
+     }
+    ]
+   },
+   {
+    "post_id": "p6",
+    "title": "title p6",
+    "selftext": "body",
+    "url": "u/p6",
+    "source_category": "mfa",
+    "comments": [
+     {
+      "score": 1,
+      "body": "c"
+     }
+    ]
+   },
+   {
+    "post_id": "p7",
+    "title": "title p7",
+    "selftext": "body",
+    "url": "u/p7",
+    "source_category": "mfa",
+    "comments": [
+     {
+      "score": 1,
+      "body": "c"
+     }
+    ]
+   },
+   {
+    "post_id": "p8",
+    "title": "no category field",
+    "comments": []
+   }
+  ],
+  "results": [
+   {
+    "post_id": "p1",
+    "title": "title p1",
+    "source_category": "mfa",
+    "url": "u/p1",
+    "extraction": {
+     "has_fashion_rule": true,
+     "rules": [
+      "Never wear white socks"
+     ],
+     "category": "formality",
+     "confidence": "high"
+    },
+    "success": true
+   },
+   {
+    "post_id": "p2",
+    "title": "title p2",
+    "source_category": "mfa",
+    "url": "u/p2",
+    "extraction": {
+     "has_fashion_rule": false,
+     "rules": [],
+     "category": "none",
+     "confidence": "low"
+    },
+    "success": true
+   },
+   {
+    "post_id": "p3",
+    "title": "title p3",
+    "source_category": "mfa",
+    "url": "u/p3",
+    "extraction": null,
+    "success": false,
+    "error": "Failed to parse JSON from response: garbage",
+    "raw_response": "garbage"
+   },
+   {
+    "post_id": "p4",
+    "title": "title p4",
+    "source_category": "mfa",
+    "url": "u/p4",
+    "extraction": null,
+    "success": false,
+    "error": "boom"
+   },
+   {
+    "post_id": "p5",
+    "title": "title p5",
+    "source_category": "mfa",
+    "url": "u/p5",
+    "extraction": {
+     "has_fashion_rule": true,
+     "rules": [
+      "r"
+     ],
+     "category": "fit",
+     "confidence": "low"
+    },
+    "success": true
+   },
+   {
+    "post_id": "p6",
+    "title": "title p6",
+    "source_category": "mfa",
+    "url": "u/p6",
+    "extraction": {
+     "has_fashion_rule": true,
+     "rules": [],
+     "category": "fit",
+     "confidence": "low"
+    },
+    "success": true
+   },
+   {
+    "post_id": "p7",
+    "title": "title p7",
+    "source_category": "mfa",
+    "url": "u/p7",
+    "extraction": {
+     "has_fashion_rule": true,
+     "rules": [
+      "r2"
+     ],
+     "category": "color",
+     "confidence": "high"
+    },
+    "success": true
+   },
+   {
+    "post_id": "p8",
+    "title": "no category field",
+    "source_category": "",
+    "url": "",
+    "extraction": {
+     "has_fashion_rule": false,
+     "rules": [],
+     "category": "none",
+     "confidence": "low"
+    },
+    "success": true
+   }
+  ],
+  "stdout": "\n================================================================================\nRUNNING FULL EXTRACTION\n================================================================================\n\nProcessing post 1/8 (12.5%)...\nProcessing post 4/8 (50.0%)...\nProcessing post 7/8 (87.5%)...\nProcessing post 8/8 (100.0%)...\n",
+  "save_stdout": "\n================================================================================\nResults saved to <TMP>/res.json\n\nFinal Statistics:\n  Total posts processed: 8\n  Successful extractions: 6 (75.0%)\n  Posts with fashion rules: 4\n  Posts without rules: 2\n\nCategory Distribution:\n  fit: 2\n  formality: 1\n  color: 1\n\nConfidence Distribution:\n  high: 2\n  low: 2\n================================================================================\n\n",
+  "saved": "{\n  \"metadata\": {\n    \"model_name\": \"mlx-community/Mistral-7B-Instruct-v0.2-4bit\",\n    \"total_posts\": 8,\n    \"successful_extractions\": 6,\n    \"failed_extractions\": 2,\n    \"posts_with_rules\": 4,\n    \"posts_without_rules\": 2,\n    \"category_distribution\": {\n      \"formality\": 1,\n      \"fit\": 2,\n      \"color\": 1\n    },\n    \"confidence_distribution\": {\n      \"high\": 2,\n      \"low\": 2\n    }\n  },\n  \"results\": [\n    {\n      \"post_id\": \"p1\",\n      \"title\": \"title p1\",\n      \"source_category\": \"mfa\",\n      \"url\": \"u/p1\",\n      \"extraction\": {\n        \"has_fashion_rule\": true,\n        \"rules\": [\n          \"Never wear white socks\"\n        ],\n        \"category\": \"formality\",\n        \"confidence\": \"high\"\n      },\n      \"success\": true\n    },\n    {\n      \"post_id\": \"p2\",\n      \"title\": \"title p2\",\n      \"source_category\": \"mfa\",\n      \"url\": \"u/p2\",\n      \"extraction\": {\n        \"has_fashion_rule\": false,\n        \"rules\": [],\n        \"category\": \"none\",\n        \"confidence\": \"low\"\n      },\n      \"success\": true\n    },\n    {\n      \"post_id\": \"p3\",\n      \"title\": \"title p3\",\n      \"source_category\": \"mfa\",\n      \"url\": \"u/p3\",\n      \"extraction\": null,\n      \"success\": false,\n      \"error\": \"Failed to parse JSON from response: garbage\",\n      \"raw_response\": \"garbage\"\n    },\n    {\n      \"post_id\": \"p4\",\n      \"title\": \"title p4\",\n      \"source_category\": \"mfa\",\n      \"url\": \"u/p4\",\n      \"extraction\": null,\n      \"success\": false,\n      \"error\": \"boom\"\n    },\n    {\n      \"post_id\": \"p5\",\n      \"title\": \"title p5\",\n      \"source_category\": \"mfa\",\n      \"url\": \"u/p5\",\n      \"extraction\": {\n        \"has_fashion_rule\": true,\n        \"rules\": [\n          \"r\"\n        ],\n        \"category\": \"fit\",\n        \"confidence\": \"low\"\n      },\n      \"success\": true\n    },\n    {\n      \"post_id\": \"p6\",\n      \"title\": \"title p6\",\n      \"source_category\": \"mfa\",\n      \"url\": \"u/p6\",\n      \"extraction\": {\n        \"has_fashion_rule\": true,\n        \"rules\": [],\n        \"category\": \"fit\",\n        \"confidence\": \"low\"\n      },\n      \"success\": true\n    },\n    {\n      \"post_id\": \"p7\",\n      \"title\": \"title p7\",\n      \"source_category\": \"mfa\",\n      \"url\": \"u/p7\",\n      \"extraction\": {\n        \"has_fashion_rule\": true,\n        \"rules\": [\n          \"r2\"\n        ],\n        \"category\": \"color\",\n        \"confidence\": \"high\"\n      },\n      \"success\": true\n    },\n    {\n      \"post_id\": \"p8\",\n      \"title\": \"no category field\",\n      \"source_category\": \"\",\n      \"url\": \"\",\n      \"extraction\": {\n        \"has_fashion_rule\": false,\n        \"rules\": [],\n        \"category\": \"none\",\n        \"confidence\": \"low\"\n      },\n      \"success\": true\n    }\n  ]\n}",
+  "calls": [
+   {
+    "max_tokens": 512,
+    "verbose": false,
+    "kwargs": {
+     "temperature": 0.3
+    }
+   },
+   {
+    "max_tokens": 512,
+    "verbose": false,
+    "kwargs": {
+     "temperature": 0.3
+    }
+   },
+   {
+    "max_tokens": 512,
+    "verbose": false,
+    "kwargs": {
+     "temperature": 0.3
+    }
+   },
+   {
+    "max_tokens": 512,
+    "verbose": false,
+    "kwargs": {
+     "temperature": 0.3
+    }
+   },
+   {
+    "max_tokens": 512,
+    "verbose": false,
+    "kwargs": {
+     "temperature": 0.3
+    }
+   },
+   {
+    "max_tokens": 512,
+    "verbose": false,
+    "kwargs": {
+     "temperature": 0.3
+    }
+   },
+   {
+    "max_tokens": 512,
+    "verbose": false,
+    "kwargs": {
+     "temperature": 0.3
+    }
+   },
+   {
+    "max_tokens": 512,
+    "verbose": false,
+    "kwargs": {
+     "temperature": 0.3
+    }
+   }
+  ],
+  "config": {
+   "model_name": "mlx-community/Mistral-7B-Instruct-v0.2-4bit",
+   "max_tokens": 512,
+   "temperature": 0.3
+  }
+ },
+ "run_many": {
+  "posts": [
+   {
+    "post_id": "m0",
+    "title": "title p1",
+    "comments": []
+   },
+   {
+    "post_id": "m1",
+    "title": "title p2",
+    "comments": []
+   },
+   {
+    "post_id": "m2",
+    "title": "title p1",
+    "comments": []
+   },
+   {
+    "post_id": "m3",
+    "title": "title p2",
+    "comments": []
+   },
+   {
+    "post_id": "m4",
+    "title": "title p1",
+    "comments": []
+   },
+   {
+    "post_id": "m5",
+    "title": "title p2",
+    "comments": []
+   },
+   {
+    "post_id": "m6",
+    "title": "title p1",
+    "comments": []
+   },
+   {
+    "post_id": "m7",
+    "title": "title p2",
+    "comments": []
+   },
+   {
+    "post_id": "m8",
+    "title": "title p1",
+    "comments": []
+   },
+   {
+    "post_id": "m9",
+    "title": "title p2",
+    "comments": []
+   },
+   {
+    "post_id": "m10",
+    "title": "title p1",
+    "comments": []
+   },
+   {
+    "post_id": "m11",
+    "title": "title p2",
+    "comments": []
+   },
+   {
+    "post_id": "m12",
+    "title": "title p1",
+    "comments": []
+   },
+   {
+    "post_id": "m13",
+    "title": "title p2",
+    "comments": []
+   },
+   {
+    "post_id": "m14",
+    "title": "title p1",
+    "comments": []
+   },
+   {
+    "post_id": "m15",
+    "title": "title p2",
+    "comments": []
+   },
+   {
+    "post_id": "m16",
+    "title": "title p1",
+    "comments": []
+   },
+   {
+    "post_id": "m17",
+    "title": "title p2",
+    "comments": []
+   },
+   {
+    "post_id": "m18",
+    "title": "title p1",
+    "comments": []
+   },
+   {
+    "post_id": "m19",
+    "title": "title p2",
+    "comments": []
+   },
+   {
+    "post_id": "m20",
+    "title": "title p1",
+    "comments": []
+   },
+   {
+    "post_id": "m21",
+    "title": "title p2",
+    "comments": []
+   },
+   {
+    "post_id": "m22",
+    "title": "title p1",
+    "comments": []
+   },
+   {
+    "post_id": "m23",
+    "title": "title p2",
+    "comments": []
+   },
+   {
+    "post_id": "m24",
+    "title": "title p1",
+    "comments": []
+   },
+   {
+    "post_id": "m25",
+    "title": "title p2",
+    "comments": []
+   },
+   {
+    "post_id": "m26",
+    "title": "title p1",
+    "comments": []
+   },
+   {
+    "post_id": "m27",
+    "title": "title p2",
+    "comments": []
+   },
+   {
+    "post_id": "m28",
+    "title": "title p1",
+    "comments": []
+   },
+   {
+    "post_id": "m29",
+    "title": "title p2",
+    "comments": []
+   },
+   {
+    "post_id": "m30",
+    "title": "title p1",
+    "comments": []
+   },
+   {
+    "post_id": "m31",
+    "title": "title p2",
+    "comments": []
+   },
+   {
+    "post_id": "m32",
+    "title": "title p1",
+    "comments": []
+   },
+   {
+    "post_id": "m33",
+    "title": "title p2",
+    "comments": []
+   },
+   {
+    "post_id": "m34",
+    "title": "title p1",
+    "comments": []
+   },
+   {
+    "post_id": "m35",
+    "title": "title p2",
+    "comments": []
+   },
+   {
+    "post_id": "m36",
+    "title": "title p1",
+    "comments": []
+   },
+   {
+    "post_id": "m37",
+    "title": "title p2",
+    "comments": []
+   },
+   {
+    "post_id": "m38",
+    "title": "title p1",
+    "comments": []
+   },
+   {
+    "post_id": "m39",
+    "title": "title p2",
+    "comments": []
+   },
+   {
+    "post_id": "m40",
+    "title": "title p1",
+    "comments": []
+   },
+   {
+    "post_id": "m41",
+    "title": "title p2",
+    "comments": []
+   },
+   {
+    "post_id": "m42",
+    "title": "title p1",
+    "comments": []
+   },
+   {
+    "post_id": "m43",
+    "title": "title p2",
+    "comments": []
+   },
+   {
+    "post_id": "m44",
+    "title": "title p1",
+    "comments": []
+   },
+   {
+    "post_id": "m45",
+    "title": "title p2",
+    "comments": []
+   },
+   {
+    "post_id": "m46",
+    "title": "title p1",
+    "comments": []
+   },
+   {
+    "post_id": "m47",
+    "title": "title p2",
+    "comments": []
+   },
+   {
+    "post_id": "m48",
+    "title": "title p1",
+    "comments": []
+   },
+   {
+    "post_id": "m49",
+    "title": "title p2",
+    "comments": []
+   },
+   {
+    "post_id": "m50",
+    "title": "title p1",
+    "comments": []
+   },
+   {
+    "post_id": "m51",
+    "title": "title p2",
+    "comments": []
+   },
+   {
+    "post_id": "m52",
+    "title": "title p1",
+    "comments": []
+   },
+   {
+    "post_id": "m53",
+    "title": "title p2",
+    "comments": []
+   },
+   {
+    "post_id": "m54",
+    "title": "title p1",
+    "comments": []
+   },
+   {
+    "post_id": "m55",
+    "title": "title p2",
+    "comments": []
+   },
+   {
+    "post_id": "m56",
+    "title": "title p1",
+    "comments": []
+   },
+   {
+    "post_id": "m57",
+    "title": "title p2",
+    "comments": []
+   },
+   {
+    "post_id": "m58",
+    "title": "title p1",
+    "comments": []
+   },
+   {
+    "post_id": "m59",
+    "title": "title p2",
+    "comments": []
+   },
+   {
+    "post_id": "m60",
+    "title": "title p1",
+    "comments": []
+   },
+   {
+    "post_id": "m61",
+    "title": "title p2",
+    "comments": []
+   },
+   {
+    "post_id": "m62",
+    "title": "title p1",
+    "comments": []
+   },
+   {
+    "post_id": "m63",
+    "title": "title p2",
+    "comments": []
+   },
+   {
+    "post_id": "m64",
+    "title": "title p1",
+    "comments": []
+   },
+   {
+    "post_id": "m65",
+    "title": "title p2",
+    "comments": []
+   },
+   {
+    "post_id": "m66",
+    "title": "title p1",
+    "comments": []
+   },
+   {
+    "post_id": "m67",
+    "title": "title p2",
+    "comments": []
+   },
+   {
+    "post_id": "m68",
+    "title": "title p1",
+    "comments": []
+   },
+   {
+    "post_id": "m69",
+    "title": "title p2",
+    "comments": []
+   },
+   {
+    "post_id": "m70",
+    "title": "title p1",
+    "comments": []
+   },
+   {
+    "post_id": "m71",
+    "title": "title p2",
+    "comments": []
+   },
+   {
+    "post_id": "m72",
+    "title": "title p1",
+    "comments": []
+   },
+   {
+    "post_id": "m73",
+    "title": "title p2",
+    "comments": []
+   },
+   {
+    "post_id": "m74",
+    "title": "title p1",
+    "comments": []
+   },
+   {
+    "post_id": "m75",
+    "title": "title p2",
+    "comments": []
+   },
+   {
+    "post_id": "m76",
+    "title": "title p1",
+    "comments": []
+   },
+   {
+    "post_id": "m77",
+    "title": "title p2",
+    "comments": []
+   },
+   {
+    "post_id": "m78",
+    "title": "title p1",
+    "comments": []
+   },
+   {
+    "post_id": "m79",
+    "title": "title p2",
+    "comments": []
+   },
+   {
+    "post_id": "m80",
+    "title": "title p1",
+    "comments": []
+   },
+   {
+    "post_id": "m81",
+    "title": "title p2",
+    "comments": []
+   },
+   {
+    "post_id": "m82",
+    "title": "title p1",
+    "comments": []
+   },
+   {
+    "post_id": "m83",
+    "title": "title p2",
+    "comments": []
+   },
+   {
+    "post_id": "m84",
+    "title": "title p1",
+    "comments": []
+   },
+   {
+    "post_id": "m85",
+    "title": "title p2",
+    "comments": []
+   },
+   {
+    "post_id": "m86",
+    "title": "title p1",
+    "comments": []
+   },
+   {
+    "post_id": "m87",
+    "title": "title p2",
+    "comments": []
+   },
+   {
+    "post_id": "m88",
+    "title": "title p1",
+    "comments": []
+   },
+   {
+    "post_id": "m89",
+    "title": "title p2",
+    "comments": []
+   },
+   {
+    "post_id": "m90",
+    "title": "title p1",
+    "comments": []
+   },
+   {
+    "post_id": "m91",
+    "title": "title p2",
+    "comments": []
+   },
+   {
+    "post_id": "m92",
+    "title": "title p1",
+    "comments": []
+   },
+   {
+    "post_id": "m93",
+    "title": "title p2",
+    "comments": []
+   },
+   {
+    "post_id": "m94",
+    "title": "title p1",
+    "comments": []
+   },
+   {
+    "post_id": "m95",
+    "title": "title p2",
+    "comments": []
+   },
+   {
+    "post_id": "m96",
+    "title": "title p1",
+    "comments": []
+   },
+   {
+    "post_id": "m97",
+    "title": "title p2",
+    "comments": []
+   },
+   {
+    "post_id": "m98",
+    "title": "title p1",
+    "comments": []
+   },
+   {
+    "post_id": "m99",
+    "title": "title p2",
+    "comments": []
+   },
+   {
+    "post_id": "m100",
+    "title": "title p1",
+    "comments": []
+   }
+  ],
+  "stdout": "\n================================================================================\nRUNNING FULL EXTRACTION\n================================================================================\n\nProcessing post 1/101 (1.0%)...\nProcessing post 51/101 (50.5%)...\n  Stats: 100/100 successful (100.0%), 50 with rules\nProcessing post 101/101 (100.0%)...\n"
+ },
+ "temperature": {
+  "temperature": {
+   "accepts": [
+    "temperature"
+   ],
+   "seen": [
+    [
+     "temperature"
+    ],
+    [
+     "temperature"
+    ],
+    [
+     "temperature"
+    ]
+   ],
+   "outs": [
+    "out1",
+    "out2",
+    "out3"
+   ],
+   "warnings": 0,
+   "cache": {
+    "temperature": true
+   },
+   "fallback_logged": false
+  },
+  "temp_only": {
+   "accepts": [
+    "temp"
+   ],
+   "seen": [
+    [
+     "temperature"
+    ],
+    [
+     "temp"
+    ],
+    [
+     "temp"
+    ],
+    [
+     "temp"
+    ]
+   ],
+   "outs": [
+    "out2",
+    "out3",
+    "out4"
+   ],
+   "warnings": 1,
+   "cache": {
+    "temperature": false,
+    "temp": true
+   },
+   "fallback_logged": true
+  },
+  "neither": {
+   "accepts": [],
+   "seen": [
+    [
+     "temperature"
+    ],
+    [
+     "temp"
+    ],
+    [],
+    [],
+    []
+   ],
+   "outs": [
+    "out3",
+    "out4",
+    "out5"
+   ],
+   "warnings": 1,
+   "cache": {
+    "temperature": false,
+    "temp": false
+   },
+   "fallback_logged": true
+  },
+  "both": {
+   "accepts": [
+    "temperature",
+    "temp"
+   ],
+   "seen": [
+    [
+     "temperature"
+    ],
+    [
+     "temperature"
+    ],
+    [
+     "temperature"
+    ]
+   ],
+   "outs": [
+    "out1",
+    "out2",
+    "out3"
+   ],
+   "warnings": 0,
+   "cache": {
+    "temperature": true
+   },
+   "fallback_logged": false
+  }
+ }
+}

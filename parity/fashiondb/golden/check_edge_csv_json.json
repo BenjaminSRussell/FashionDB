@@ -1,0 +1,39 @@
+{
+ "name": "check_edge_csv_json",
+ "setup": {
+  "w.csv": "parity/fashiondb/fixtures/wardrobe_edge.csv",
+  "r.json": "parity/fashiondb/fixtures/rules_edge.json"
+ },
+ "write": {},
+ "http": null,
+ "env": {
+  "FASHIONDB_EXTRACTOR": "stub"
+ },
+ "steps": [
+  {
+   "rust": [
+    "check",
+    "--wardrobe",
+    "w.csv",
+    "--rules",
+    "r.json",
+    "--json-report",
+    "rep.json"
+   ],
+   "exit": 1,
+   "stdout": "{\"ok\": false, \"violations\": 2, \"checked\": 4}\n"
+  }
+ ],
+ "files": {
+  "rep.json": {
+   "kind": "text",
+   "text": "{\n  \"ok\": false,\n  \"checked\": 4,\n  \"rules_loaded\": 8,\n  \"violations\": [\n    {\n      \"item\": {\n        \"id\": \"1\",\n        \"brand\": \"Acme\",\n        \"name\": \"Brown shoes, with black belt\"\n      },\n      \"rule_id\": \"e1\",\n      \"claim\": \"Never wear brown shoes with a black belt, ever\",\n      \"polarity\": \"negative\"\n    },\n    {\n      \"item\": {\n        \"id\": \"4\",\n        \"brand\": \"Brand\",\n        \"name\": \"Sleeves cover wrist bone\"\n      },\n      \"rule_id\": \"6\",\n      \"claim\": \"Sleeves should never cover the wrist bone, and trousers break once\",\n      \"polarity\": \"negative\"\n    }\n  ],\n  \"schema\": \"fashiondb.check.v1\"\n}"
+  }
+ },
+ "listing": [
+  "r.json",
+  "rep.json",
+  "w.csv"
+ ],
+ "requests": null
+}

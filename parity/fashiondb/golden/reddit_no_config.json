@@ -1,0 +1,44 @@
+{
+ "name": "reddit_no_config",
+ "setup": {},
+ "write": {
+  "reddit_db/target_subreddits.json": "[\"malefashionadvice\",\"ghostsub\",\"forbiddensub\",\"redirsub\",\"streetwear\"]"
+ },
+ "http": "reddit",
+ "env": {
+  "FASHIONDB_EXTRACTOR": "stub"
+ },
+ "steps": [
+  {
+   "rust": [
+    "reddit",
+    "scrape"
+   ],
+   "exit": 0,
+   "stdout": "Warning: <WD>/reddit_db/search_queries.json not found. Using empty dict.\nReddit Fashion Scraper\nPress Ctrl+C to save and exit.\nError: Configuration file not found at <WD>/config/config.ini.\n"
+  }
+ ],
+ "files": {
+  "data/reddit_checkpoints.sqlite": {
+   "kind": "sqlite",
+   "schema": {
+    "scrape_checkpoints": "CREATE TABLE scrape_checkpoints ( subreddit TEXT PRIMARY KEY, last_fullname TEXT NOT NULL, fetched_at TEXT NOT NULL )"
+   },
+   "rows": {
+    "scrape_checkpoints": {
+     "columns": [
+      "subreddit",
+      "last_fullname",
+      "fetched_at"
+     ],
+     "rows": []
+    }
+   }
+  }
+ },
+ "listing": [
+  "data/reddit_checkpoints.sqlite",
+  "reddit_db/target_subreddits.json"
+ ],
+ "requests": []
+}

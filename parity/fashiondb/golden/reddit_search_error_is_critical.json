@@ -1,0 +1,58 @@
+{
+ "name": "reddit_search_error_is_critical",
+ "setup": {},
+ "write": {
+  "config/config.ini": "[DEFAULT]\nclient_id = abc\nclient_secret = def\nrefresh_token = refresh123\nuser_agent = FashionDB/1.0 by tester\nrequests_per_minute = 6000\ndaily_max = 2000\n",
+  "reddit_db/target_subreddits.json": "[\"streetwear\"]",
+  "reddit_db/search_queries.json": "{\"quoted\": [\"say \\\"hi\\\"\"]}"
+ },
+ "http": "reddit",
+ "env": {
+  "FASHIONDB_EXTRACTOR": "stub"
+ },
+ "steps": [
+  {
+   "rust": [
+    "reddit",
+    "scrape"
+   ],
+   "exit": 1,
+   "stdout": "Reddit Fashion Scraper\nPress Ctrl+C to save and exit.\nAuthenticated as u/tester (refresh_token OAuth)\nRequest budget: 6000.0/min, daily_max=2000\nNo existing data file found. Starting fresh.\n\n--- Scraping r/streetwear ---\n\n  [Query: quoted]\n\n\nCRITICAL ERROR: received 404 HTTP response\nAttempting to save data...\n\n[<T>] CRASH SAVE #1: 0 total posts from 1 subreddits saved to <WD>/data/reddit_fashion_data.json\nData saved successfully!\n"
+  }
+ ],
+ "files": {
+  "data/reddit_checkpoints.sqlite": {
+   "kind": "sqlite",
+   "schema": {
+    "scrape_checkpoints": "CREATE TABLE scrape_checkpoints ( subreddit TEXT PRIMARY KEY, last_fullname TEXT NOT NULL, fetched_at TEXT NOT NULL )"
+   },
+   "rows": {
+    "scrape_checkpoints": {
+     "columns": [
+      "subreddit",
+      "last_fullname",
+      "fetched_at"
+     ],
+     "rows": []
+    }
+   }
+  },
+  "data/reddit_fashion_data.json": {
+   "kind": "text",
+   "text": "{\n    \"streetwear\": []\n}"
+  }
+ },
+ "listing": [
+  "config/config.ini",
+  "data/reddit_checkpoints.sqlite",
+  "data/reddit_fashion_data.json",
+  "reddit_db/search_queries.json",
+  "reddit_db/target_subreddits.json"
+ ],
+ "requests": [
+  "POST /api/v1/access_token ua=FashionDB/1.0 by tester auth=basic:abc:def body=grant_type=refresh_token&refresh_token=refresh123",
+  "GET /api/v1/me ua=FashionDB/1.0 by tester auth=bearer:tok123 body=",
+  "GET /r/streetwear/about ua=FashionDB/1.0 by tester auth=bearer:tok123 body=",
+  "GET /r/streetwear/search?limit=100&q=title:\"say \\\"hi\\\"\"&raw_json=1&restrict_sr=1&sort=top&t=all ua=FashionDB/1.0 by tester auth=bearer:tok123 body="
+ ]
+}

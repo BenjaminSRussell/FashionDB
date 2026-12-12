@@ -1,0 +1,36 @@
+{
+ "name": "discover_isolated_seed_fallback",
+ "setup": {},
+ "write": {},
+ "http": "web_isolated",
+ "env": {
+  "FASHIONDB_EXTRACTOR": "stub",
+  "FASHIONDB_DISCOVER_DELAY": "0"
+ },
+ "steps": [
+  {
+   "rust": [
+    "beans",
+    "discover",
+    "{BASE}/",
+    "--out",
+    "data/found.json"
+   ],
+   "exit": 0,
+   "stdout": "{\n  \"rules\": [\n    {\n      \"rule_text\": \"You should always match your belt with your shoes for a clean look overall.\",\n      \"rule_type\": \"color\",\n      \"quality_score\": 7,\n      \"word_count\": 14,\n      \"sources\": [\n        {\n          \"url\": \"http://<HOST>/\",\n          \"domain\": \"<HOST>\"\n        }\n      ],\n      \"source_count\": 1\n    }\n  ],\n  \"statistics\": {\n    \"total_rules\": 1,\n    \"unique_domains\": 1,\n    \"domains\": [\n      \"<HOST>\"\n    ],\n    \"rule_types\": {\n      \"color\": 1\n    },\n    \"multi_source_rules\": 0,\n    \"multi_source_percentage\": 0.0,\n    \"avg_quality_score\": 7.0,\n    \"avg_word_count\": 14.0,\n    \"completeness_rate\": 100.0\n  }\n}\n"
+  }
+ ],
+ "files": {
+  "data/found.json": {
+   "kind": "text",
+   "text": "{\n  \"rules\": [\n    {\n      \"rule_text\": \"You should always match your belt with your shoes for a clean look overall.\",\n      \"rule_type\": \"color\",\n      \"quality_score\": 7,\n      \"word_count\": 14,\n      \"sources\": [\n        {\n          \"url\": \"http://<HOST>/\",\n          \"domain\": \"<HOST>\"\n        }\n      ],\n      \"source_count\": 1\n    }\n  ],\n  \"statistics\": {\n    \"total_rules\": 1,\n    \"unique_domains\": 1,\n    \"domains\": [\n      \"<HOST>\"\n    ],\n    \"rule_types\": {\n      \"color\": 1\n    },\n    \"multi_source_rules\": 0,\n    \"multi_source_percentage\": 0.0,\n    \"avg_quality_score\": 7.0,\n    \"avg_word_count\": 14.0,\n    \"completeness_rate\": 100.0\n  }\n}"
+  }
+ },
+ "listing": [
+  "data/found.json"
+ ],
+ "requests": [
+  "GET / ua=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36 auth= body=",
+  "GET / ua=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36 auth= body="
+ ]
+}

@@ -1,0 +1,375 @@
+{
+ "delete_comments": {
+  "reddit_clean.json": {
+   "stdout": "Removed 3 deleted comments\n",
+   "exc": null,
+   "outputs": {
+    "reddit_fashion_deletions.json": "{\n    \"malefashionadvice\": [\n        {\n            \"post_id\": \"t3_a\",\n            \"title\": \"Fit check\",\n            \"selftext\": \"Is this slim fit? éè\",\n            \"url\": \"https://r/a\",\n            \"comments\": [\n                {\n                    \"comment_id\": \"t1_1\",\n                    \"body\": \"Looks good\",\n                    \"score\": 5\n                },\n                {\n                    \"comment_id\": \"t1_1\",\n                    \"body\": \"Looks good\",\n                    \"score\": 5\n                },\n                {\n                    \"comment_id\": \"t1_3\",\n                    \"body\": \"Café ☕ 😀 naïve   sep\",\n                    \"score\": 12\n                },\n                {\n                    \"comment_id\": \"\",\n                    \"body\": \"  padded body  \",\n                    \"score\": 2\n                },\n                {\n                    \"comment_id\": \"t1_9\",\n                    \"body\": \"same\",\n                    \"score\": 3\n                },\n                {\n                    \"comment_id\": \"t1_9\",\n                    \"body\": \"same\",\n                    \"score\": 4\n                },\n                {\n                    \"comment_id\": \"t1_8\",\n                    \"body\": \"same\",\n                    \"score\": 4\n                }\n            ]\n        },\n        {\n            \"post_id\": \"t3_b\",\n            \"title\": \"Fit check\",\n            \"selftext\": \"dup title other id\",\n            \"comments\": []\n        },\n        {\n            \"post_id\": \"t3_c\",\n            \"title\": \"Never wear white socks\",\n            \"selftext\": \"\",\n            \"url\": \"u\",\n            \"comments\": [\n                {\n                    \"comment_id\": \"t1_5\",\n                    \"body\": \"Always wear navy with grey. Never mix brown belt with black shoes.\",\n                    \"score\": 40\n                },\n                {\n                    \"comment_id\": \"t1_6\",\n                    \"body\": \"Rule: cuff once\",\n                    \"score\": 40\n                }\n            ]\n        },\n        {\n            \"title\": \"No id here\",\n            \"selftext\": \"x\",\n            \"comments\": [\n                {\n                    \"body\": \"only body\",\n                    \"score\": 1\n                }\n            ]\n        },\n        {\n            \"post_id\": \"\",\n            \"title\": \"\",\n            \"selftext\": null,\n            \"comments\": [\n                {\n                    \"comment_id\": \"t1_7\",\n                    \"body\": null,\n                    \"score\": 1\n                }\n            ]\n        }\n    ],\n    \"femalefashionadvice\": [\n        {\n            \"post_id\": \"t3_a\",\n            \"title\": \"Same id other sub\",\n            \"selftext\": \"Tops — \\\"quotes\\\" 'single'\",\n            \"comments\": [\n                {\n                    \"comment_id\": \"t1_2\",\n                    \"body\": \"tab\\there\",\n                    \"score\": -3\n                },\n                {\n                    \"comment_id\": \"t1_3\",\n                    \"body\": \"line\\nbreak\",\n                    \"score\": 1.5\n                }\n            ]\n        }\n    ],\n    \"empty\": []\n}"
+   }
+  },
+  "reddit_nested.json": {
+   "stdout": "",
+   "exc": "TypeError",
+   "outputs": {}
+  },
+  "reddit_no_comments_key.json": {
+   "stdout": "",
+   "exc": "KeyError",
+   "outputs": {}
+  },
+  "reddit_comment_no_body.json": {
+   "stdout": "",
+   "exc": "KeyError",
+   "outputs": {}
+  },
+  "reddit_posts_wrapper.json": {
+   "stdout": "",
+   "exc": "KeyError",
+   "outputs": {}
+  },
+  "reddit_clean_meta.json": {
+   "stdout": "",
+   "exc": "TypeError",
+   "outputs": {}
+  },
+  "<missing>": {
+   "stdout": "Error: Could not load <TMP>/reddit_fashion_data.json\n",
+   "exc": "SystemExit(1)",
+   "outputs": {}
+  },
+  "invalid.json": {
+   "stdout": "JSON decode error in <TMP>/reddit_fashion_data.json: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)\nError: Could not load <TMP>/reddit_fashion_data.json\n",
+   "exc": "SystemExit(1)",
+   "outputs": {}
+  }
+ },
+ "duplicates": {
+  "reddit_clean.json": {
+   "stdout": "Finding and removing duplicate posts...\nTotal posts processed: 6\nDuplicate posts removed: 1\nDuplicate comments removed: 4\nPosts remaining: 5\nWriting unique data to <TMP>/reddit_fashion_data_unique.json...\nSuccessfully created <TMP>/reddit_fashion_data_unique.json\n",
+   "exc": null,
+   "outputs": {
+    "reddit_fashion_deletions.json": "{\n  \"malefashionadvice\": [\n    {\n      \"post_id\": \"t3_a\",\n      \"title\": \"Fit check\",\n      \"selftext\": \"Is this slim fit? éè\",\n      \"url\": \"https://r/a\",\n      \"comments\": [\n        {\n          \"comment_id\": \"t1_1\",\n          \"body\": \"Looks good\",\n          \"score\": 5\n        },\n        {\n          \"comment_id\": \"t1_2\",\n          \"body\": \"[deleted]\",\n          \"score\": 1\n        },\n        {\n          \"comment_id\": \"t1_1\",\n          \"body\": \"Looks good\",\n          \"score\": 5\n        },\n        {\n          \"comment_id\": \"t1_3\",\n          \"body\": \"Café ☕ 😀 naïve   sep\",\n          \"score\": 12\n        },\n        {\n          \"comment_id\": \"\",\n          \"body\": \"  padded body  \",\n          \"score\": 2\n        },\n        {\n          \"body\": \"[deleted]\"\n        },\n        {\n          \"comment_id\": \"t1_9\",\n          \"body\": \"same\",\n          \"score\": 3\n        },\n        {\n          \"comment_id\": \"t1_9\",\n          \"body\": \"same\",\n          \"score\": 4\n        },\n        {\n          \"comment_id\": \"t1_8\",\n          \"body\": \"same\",\n          \"score\": 4\n        }\n      ]\n    },\n    {\n      \"post_id\": \"t3_b\",\n      \"title\": \"Fit check\",\n      \"selftext\": \"dup title other id\",\n      \"comments\": []\n    },\n    {\n      \"post_id\": \"t3_c\",\n      \"title\": \"Never wear white socks\",\n      \"selftext\": \"\",\n      \"url\": \"u\",\n      \"comments\": [\n        {\n          \"comment_id\": \"t1_5\",\n          \"body\": \"Always wear navy with grey. Never mix brown belt with black shoes.\",\n          \"score\": 40\n        },\n        {\n          \"comment_id\": \"t1_6\",\n          \"body\": \"Rule: cuff once\",\n          \"score\": 40\n        }\n      ]\n    },\n    {\n      \"title\": \"No id here\",\n      \"selftext\": \"x\",\n      \"comments\": [\n        {\n          \"body\": \"only body\",\n          \"score\": 1\n        }\n      ]\n    },\n    {\n      \"post_id\": \"\",\n      \"title\": \"\",\n      \"selftext\": null,\n      \"comments\": [\n        {\n          \"comment_id\": \"t1_7\",\n          \"body\": null,\n          \"score\": 1\n        }\n      ]\n    }\n  ],\n  \"femalefashionadvice\": [\n    {\n      \"post_id\": \"t3_a\",\n      \"title\": \"Same id other sub\",\n      \"selftext\": \"Tops — \\\"quotes\\\" 'single'\",\n      \"comments\": [\n        {\n          \"comment_id\": \"t1_1\",\n          \"body\": \"[deleted]\",\n          \"score\": 0\n        },\n        {\n          \"comment_id\": \"t1_2\",\n          \"body\": \"tab\\there\",\n          \"score\": -3\n        },\n        {\n          \"comment_id\": \"t1_3\",\n          \"body\": \"line\\nbreak\",\n          \"score\": 1.5\n        }\n      ]\n    }\n  ],\n  \"empty\": []\n}\n",
+    "reddit_fashion_data_unique.json": "{\n    \"malefashionadvice\": [\n        {\n            \"post_id\": \"t3_a\",\n            \"title\": \"Fit check\",\n            \"selftext\": \"Is this slim fit? éè\",\n            \"url\": \"https://r/a\",\n            \"comments\": [\n                {\n                    \"comment_id\": \"t1_1\",\n                    \"body\": \"Looks good\",\n                    \"score\": 5\n                },\n                {\n                    \"comment_id\": \"t1_2\",\n                    \"body\": \"[deleted]\",\n                    \"score\": 1\n                },\n                {\n                    \"comment_id\": \"t1_3\",\n                    \"body\": \"Café ☕ 😀 naïve   sep\",\n                    \"score\": 12\n                },\n                {\n                    \"comment_id\": \"\",\n                    \"body\": \"  padded body  \",\n                    \"score\": 2\n                },\n                {\n                    \"comment_id\": \"t1_9\",\n                    \"body\": \"same\",\n                    \"score\": 3\n                }\n            ]\n        },\n        {\n            \"post_id\": \"t3_c\",\n            \"title\": \"Never wear white socks\",\n            \"selftext\": \"\",\n            \"url\": \"u\",\n            \"comments\": [\n                {\n                    \"comment_id\": \"t1_5\",\n                    \"body\": \"Always wear navy with grey. Never mix brown belt with black shoes.\",\n                    \"score\": 40\n                },\n                {\n                    \"comment_id\": \"t1_6\",\n                    \"body\": \"Rule: cuff once\",\n                    \"score\": 40\n                }\n            ]\n        },\n        {\n            \"title\": \"No id here\",\n            \"selftext\": \"x\",\n            \"comments\": [\n                {\n                    \"body\": \"only body\",\n                    \"score\": 1\n                }\n            ]\n        },\n        {\n            \"post_id\": \"\",\n            \"title\": \"\",\n            \"selftext\": null,\n            \"comments\": [\n                {\n                    \"comment_id\": \"t1_7\",\n                    \"body\": null,\n                    \"score\": 1\n                }\n            ]\n        }\n    ],\n    \"femalefashionadvice\": [\n        {\n            \"post_id\": \"t3_a\",\n            \"title\": \"Same id other sub\",\n            \"selftext\": \"Tops — \\\"quotes\\\" 'single'\",\n            \"comments\": [\n                {\n                    \"comment_id\": \"t1_1\",\n                    \"body\": \"[deleted]\",\n                    \"score\": 0\n                },\n                {\n                    \"comment_id\": \"t1_2\",\n                    \"body\": \"tab\\there\",\n                    \"score\": -3\n                },\n                {\n                    \"comment_id\": \"t1_3\",\n                    \"body\": \"line\\nbreak\",\n                    \"score\": 1.5\n                }\n            ]\n        }\n    ],\n    \"empty\": []\n}"
+   }
+  },
+  "reddit_clean_meta.json": {
+   "stdout": "Finding and removing duplicate posts...\nTotal posts processed: 6\nDuplicate posts removed: 1\nDuplicate comments removed: 4\nPosts remaining: 5\nWriting unique data to <TMP>/reddit_fashion_data_unique.json...\nSuccessfully created <TMP>/reddit_fashion_data_unique.json\n",
+   "exc": null,
+   "outputs": {
+    "reddit_fashion_deletions.json": "{\n  \"malefashionadvice\": [\n    {\n      \"post_id\": \"t3_a\",\n      \"title\": \"Fit check\",\n      \"selftext\": \"Is this slim fit? éè\",\n      \"url\": \"https://r/a\",\n      \"comments\": [\n        {\n          \"comment_id\": \"t1_1\",\n          \"body\": \"Looks good\",\n          \"score\": 5\n        },\n        {\n          \"comment_id\": \"t1_2\",\n          \"body\": \"[deleted]\",\n          \"score\": 1\n        },\n        {\n          \"comment_id\": \"t1_1\",\n          \"body\": \"Looks good\",\n          \"score\": 5\n        },\n        {\n          \"comment_id\": \"t1_3\",\n          \"body\": \"Café ☕ 😀 naïve   sep\",\n          \"score\": 12\n        },\n        {\n          \"comment_id\": \"\",\n          \"body\": \"  padded body  \",\n          \"score\": 2\n        },\n        {\n          \"body\": \"[deleted]\"\n        },\n        {\n          \"comment_id\": \"t1_9\",\n          \"body\": \"same\",\n          \"score\": 3\n        },\n        {\n          \"comment_id\": \"t1_9\",\n          \"body\": \"same\",\n          \"score\": 4\n        },\n        {\n          \"comment_id\": \"t1_8\",\n          \"body\": \"same\",\n          \"score\": 4\n        }\n      ]\n    },\n    {\n      \"post_id\": \"t3_b\",\n      \"title\": \"Fit check\",\n      \"selftext\": \"dup title other id\",\n      \"comments\": []\n    },\n    {\n      \"post_id\": \"t3_c\",\n      \"title\": \"Never wear white socks\",\n      \"selftext\": \"\",\n      \"url\": \"u\",\n      \"comments\": [\n        {\n          \"comment_id\": \"t1_5\",\n          \"body\": \"Always wear navy with grey. Never mix brown belt with black shoes.\",\n          \"score\": 40\n        },\n        {\n          \"comment_id\": \"t1_6\",\n          \"body\": \"Rule: cuff once\",\n          \"score\": 40\n        }\n      ]\n    },\n    {\n      \"title\": \"No id here\",\n      \"selftext\": \"x\",\n      \"comments\": [\n        {\n          \"body\": \"only body\",\n          \"score\": 1\n        }\n      ]\n    },\n    {\n      \"post_id\": \"\",\n      \"title\": \"\",\n      \"selftext\": null,\n      \"comments\": [\n        {\n          \"comment_id\": \"t1_7\",\n          \"body\": null,\n          \"score\": 1\n        }\n      ]\n    }\n  ],\n  \"femalefashionadvice\": [\n    {\n      \"post_id\": \"t3_a\",\n      \"title\": \"Same id other sub\",\n      \"selftext\": \"Tops — \\\"quotes\\\" 'single'\",\n      \"comments\": [\n        {\n          \"comment_id\": \"t1_1\",\n          \"body\": \"[deleted]\",\n          \"score\": 0\n        },\n        {\n          \"comment_id\": \"t1_2\",\n          \"body\": \"tab\\there\",\n          \"score\": -3\n        },\n        {\n          \"comment_id\": \"t1_3\",\n          \"body\": \"line\\nbreak\",\n          \"score\": 1.5\n        }\n      ]\n    }\n  ],\n  \"empty\": [],\n  \"meta\": {\n    \"note\": \"not a list\"\n  }\n}\n",
+    "reddit_fashion_data_unique.json": "{\n    \"malefashionadvice\": [\n        {\n            \"post_id\": \"t3_a\",\n            \"title\": \"Fit check\",\n            \"selftext\": \"Is this slim fit? éè\",\n            \"url\": \"https://r/a\",\n            \"comments\": [\n                {\n                    \"comment_id\": \"t1_1\",\n                    \"body\": \"Looks good\",\n                    \"score\": 5\n                },\n                {\n                    \"comment_id\": \"t1_2\",\n                    \"body\": \"[deleted]\",\n                    \"score\": 1\n                },\n                {\n                    \"comment_id\": \"t1_3\",\n                    \"body\": \"Café ☕ 😀 naïve   sep\",\n                    \"score\": 12\n                },\n                {\n                    \"comment_id\": \"\",\n                    \"body\": \"  padded body  \",\n                    \"score\": 2\n                },\n                {\n                    \"comment_id\": \"t1_9\",\n                    \"body\": \"same\",\n                    \"score\": 3\n                }\n            ]\n        },\n        {\n            \"post_id\": \"t3_c\",\n            \"title\": \"Never wear white socks\",\n            \"selftext\": \"\",\n            \"url\": \"u\",\n            \"comments\": [\n                {\n                    \"comment_id\": \"t1_5\",\n                    \"body\": \"Always wear navy with grey. Never mix brown belt with black shoes.\",\n                    \"score\": 40\n                },\n                {\n                    \"comment_id\": \"t1_6\",\n                    \"body\": \"Rule: cuff once\",\n                    \"score\": 40\n                }\n            ]\n        },\n        {\n            \"title\": \"No id here\",\n            \"selftext\": \"x\",\n            \"comments\": [\n                {\n                    \"body\": \"only body\",\n                    \"score\": 1\n                }\n            ]\n        },\n        {\n            \"post_id\": \"\",\n            \"title\": \"\",\n            \"selftext\": null,\n            \"comments\": [\n                {\n                    \"comment_id\": \"t1_7\",\n                    \"body\": null,\n                    \"score\": 1\n                }\n            ]\n        }\n    ],\n    \"femalefashionadvice\": [\n        {\n            \"post_id\": \"t3_a\",\n            \"title\": \"Same id other sub\",\n            \"selftext\": \"Tops — \\\"quotes\\\" 'single'\",\n            \"comments\": [\n                {\n                    \"comment_id\": \"t1_1\",\n                    \"body\": \"[deleted]\",\n                    \"score\": 0\n                },\n                {\n                    \"comment_id\": \"t1_2\",\n                    \"body\": \"tab\\there\",\n                    \"score\": -3\n                },\n                {\n                    \"comment_id\": \"t1_3\",\n                    \"body\": \"line\\nbreak\",\n                    \"score\": 1.5\n                }\n            ]\n        }\n    ],\n    \"empty\": [],\n    \"meta\": {\n        \"note\": \"not a list\"\n    }\n}"
+   }
+  },
+  "reddit_nested.json": {
+   "stdout": "Finding and removing duplicate posts...\n",
+   "exc": "AttributeError",
+   "outputs": {
+    "reddit_fashion_deletions.json": "{\n  \"malefashionadvice\": [\n    {\n      \"post_id\": \"t3_a\",\n      \"title\": \"Fit check\",\n      \"selftext\": \"Is this slim fit? éè\",\n      \"url\": \"https://r/a\",\n      \"comments\": [\n        {\n          \"comment_id\": \"t1_1\",\n          \"body\": \"Looks good\",\n          \"score\": 5\n        },\n        {\n          \"comment_id\": \"t1_2\",\n          \"body\": \"[deleted]\",\n          \"score\": 1\n        },\n        {\n          \"comment_id\": \"t1_1\",\n          \"body\": \"Looks good\",\n          \"score\": 5\n        },\n        {\n          \"comment_id\": \"t1_3\",\n          \"body\": \"Café ☕ 😀 naïve   sep\",\n          \"score\": 12\n        },\n        {\n          \"comment_id\": \"\",\n          \"body\": \"  padded body  \",\n          \"score\": 2\n        },\n        {\n          \"body\": \"[deleted]\"\n        },\n        {\n          \"comment_id\": \"t1_9\",\n          \"body\": \"same\",\n          \"score\": 3\n        },\n        {\n          \"comment_id\": \"t1_9\",\n          \"body\": \"same\",\n          \"score\": 4\n        },\n        {\n          \"comment_id\": \"t1_8\",\n          \"body\": \"same\",\n          \"score\": 4\n        }\n      ]\n    },\n    {\n      \"post_id\": \"t3_b\",\n      \"title\": \"Fit check\",\n      \"selftext\": \"dup title other id\",\n      \"comments\": []\n    },\n    {\n      \"post_id\": \"t3_c\",\n      \"title\": \"Never wear white socks\",\n      \"selftext\": \"\",\n      \"url\": \"u\",\n      \"comments\": [\n        {\n          \"comment_id\": \"t1_5\",\n          \"body\": \"Always wear navy with grey. Never mix brown belt with black shoes.\",\n          \"score\": 40\n        },\n        {\n          \"comment_id\": \"t1_6\",\n          \"body\": \"Rule: cuff once\",\n          \"score\": 40\n        }\n      ]\n    },\n    {\n      \"title\": \"No id here\",\n      \"selftext\": \"x\",\n      \"comments\": [\n        {\n          \"body\": \"only body\",\n          \"score\": 1\n        }\n      ]\n    },\n    {\n      \"post_id\": \"\",\n      \"title\": \"\",\n      \"selftext\": null,\n      \"comments\": [\n        {\n          \"comment_id\": \"t1_7\",\n          \"body\": null,\n          \"score\": 1\n        }\n      ]\n    },\n    \"not a dict\"\n  ],\n  \"femalefashionadvice\": [\n    {\n      \"post_id\": \"t3_a\",\n      \"title\": \"Same id other sub\",\n      \"selftext\": \"Tops — \\\"quotes\\\" 'single'\",\n      \"comments\": [\n        {\n          \"comment_id\": \"t1_1\",\n          \"body\": \"[deleted]\",\n          \"score\": 0\n        },\n        {\n          \"comment_id\": \"t1_2\",\n          \"body\": \"tab\\there\",\n          \"score\": -3\n        },\n        {\n          \"comment_id\": \"t1_3\",\n          \"body\": \"line\\nbreak\",\n          \"score\": 1.5\n        }\n      ]\n    }\n  ],\n  \"meta\": {\n    \"note\": \"not a list\"\n  },\n  \"empty\": []\n}\n"
+   }
+  },
+  "reddit_no_comments_key.json": {
+   "stdout": "Finding and removing duplicate posts...\nTotal posts processed: 2\nDuplicate posts removed: 0\nDuplicate comments removed: 0\nPosts remaining: 2\nWriting unique data to <TMP>/reddit_fashion_data_unique.json...\nSuccessfully created <TMP>/reddit_fashion_data_unique.json\n",
+   "exc": null,
+   "outputs": {
+    "reddit_fashion_deletions.json": "{\n  \"s\": [\n    {\n      \"title\": \"t\",\n      \"comments\": []\n    },\n    {\n      \"title\": \"u\"\n    }\n  ]\n}\n",
+    "reddit_fashion_data_unique.json": "{\n    \"s\": [\n        {\n            \"title\": \"t\",\n            \"comments\": []\n        },\n        {\n            \"title\": \"u\"\n        }\n    ]\n}"
+   }
+  },
+  "reddit_unique_list.json": {
+   "stdout": "Finding and removing duplicate posts...\n",
+   "exc": "AttributeError",
+   "outputs": {
+    "reddit_fashion_deletions.json": "[\n  {\n    \"post_id\": \"t3_1\",\n    \"title\": \"White socks?\",\n    \"selftext\": \"x\",\n    \"comments\": [\n      {\n        \"comment_id\": \"t1_a\",\n        \"body\": \"Dark socks\",\n        \"score\": 3\n      }\n    ]\n  },\n  {\n    \"post_id\": \"t3_2\",\n    \"title\": \"Belts\",\n    \"selftext\": \"y\",\n    \"comments\": []\n  },\n  \"skip me\",\n  5\n]\n"
+   }
+  },
+  "<missing>": {
+   "stdout": "Error: Could not load <TMP>/reddit_fashion_deletions.json\n",
+   "exc": "SystemExit(1)",
+   "outputs": {}
+  }
+ },
+ "unique_records": {
+  "reddit_nested.json|skip=False": {
+   "stdout": "Reading data from <TMP>/reddit_nested.json...\nCreating record-oriented export...\nTotal posts processed: 6\nDuplicate posts removed: 0\nDuplicate comments removed: 2\nRecords retained: 6\nWriting 6 records to <TMP>/out.json...\nDone.\n",
+   "exc": null,
+   "output": "[\n  {\n    \"post_id\": \"t3_a\",\n    \"title\": \"Fit check\",\n    \"selftext\": \"Is this slim fit? éè\",\n    \"url\": \"https://r/a\",\n    \"comments\": [\n      {\n        \"comment_id\": \"t1_1\",\n        \"body\": \"Looks good\",\n        \"score\": 5\n      },\n      {\n        \"comment_id\": \"t1_2\",\n        \"body\": \"[deleted]\",\n        \"score\": 1\n      },\n      {\n        \"comment_id\": \"t1_3\",\n        \"body\": \"Café ☕ 😀 naïve   sep\",\n        \"score\": 12\n      },\n      {\n        \"comment_id\": \"\",\n        \"body\": \"  padded body  \",\n        \"score\": 2\n      },\n      {\n        \"body\": \"[deleted]\"\n      },\n      {\n        \"comment_id\": \"t1_9\",\n        \"body\": \"same\",\n        \"score\": 3\n      },\n      {\n        \"comment_id\": \"t1_8\",\n        \"body\": \"same\",\n        \"score\": 4\n      }\n    ],\n    \"subreddit\": \"malefashionadvice\",\n    \"label\": \"malefashionadvice\",\n    \"text\": \"Fit check\\n\\nIs this slim fit? éè\\n\\nCafé ☕ 😀 naïve   sep\"\n  },\n  {\n    \"post_id\": \"t3_b\",\n    \"title\": \"Fit check\",\n    \"selftext\": \"dup title other id\",\n    \"comments\": [],\n    \"subreddit\": \"malefashionadvice\",\n    \"label\": \"malefashionadvice\",\n    \"text\": \"Fit check\\n\\ndup title other id\"\n  },\n  {\n    \"post_id\": \"t3_c\",\n    \"title\": \"Never wear white socks\",\n    \"selftext\": \"\",\n    \"url\": \"u\",\n    \"comments\": [\n      {\n        \"comment_id\": \"t1_5\",\n        \"body\": \"Always wear navy with grey. Never mix brown belt with black shoes.\",\n        \"score\": 40\n      },\n      {\n        \"comment_id\": \"t1_6\",\n        \"body\": \"Rule: cuff once\",\n        \"score\": 40\n      }\n    ],\n    \"subreddit\": \"malefashionadvice\",\n    \"label\": \"malefashionadvice\",\n    \"text\": \"Never wear white socks\\n\\nAlways wear navy with grey. Never mix brown belt with black shoes.\"\n  },\n  {\n    \"title\": \"No id here\",\n    \"selftext\": \"x\",\n    \"comments\": [\n      {\n        \"body\": \"only body\",\n        \"score\": 1\n      }\n    ],\n    \"subreddit\": \"malefashionadvice\",\n    \"label\": \"malefashionadvice\",\n    \"text\": \"No id here\\n\\nx\\n\\nonly body\"\n  },\n  {\n    \"post_id\": \"\",\n    \"title\": \"\",\n    \"selftext\": null,\n    \"comments\": [\n      {\n        \"comment_id\": \"t1_7\",\n        \"body\": null,\n        \"score\": 1\n      }\n    ],\n    \"subreddit\": \"malefashionadvice\",\n    \"label\": \"malefashionadvice\",\n    \"text\": \"None\\n\\nNone\"\n  },\n  {\n    \"post_id\": \"t3_a\",\n    \"title\": \"Same id other sub\",\n    \"selftext\": \"Tops — \\\"quotes\\\" 'single'\",\n    \"comments\": [\n      {\n        \"comment_id\": \"t1_1\",\n        \"body\": \"[deleted]\",\n        \"score\": 0\n      },\n      {\n        \"comment_id\": \"t1_2\",\n        \"body\": \"tab\\there\",\n        \"score\": -3\n      },\n      {\n        \"comment_id\": \"t1_3\",\n        \"body\": \"line\\nbreak\",\n        \"score\": 1.5\n      }\n    ],\n    \"subreddit\": \"femalefashionadvice\",\n    \"label\": \"femalefashionadvice\",\n    \"text\": \"Same id other sub\\n\\nTops — \\\"quotes\\\" 'single'\\n\\nline\\nbreak\"\n  }\n]"
+  },
+  "reddit_nested.json|skip=True": {
+   "stdout": "Reading data from <TMP>/reddit_nested.json...\nCreating record-oriented export...\nTotal posts processed: 6\nDuplicate posts removed: 0\nDuplicate comments removed: 5\nRecords retained: 6\nWriting 6 records to <TMP>/out.json...\nDone.\n",
+   "exc": null,
+   "output": "[\n  {\n    \"post_id\": \"t3_a\",\n    \"title\": \"Fit check\",\n    \"selftext\": \"Is this slim fit? éè\",\n    \"url\": \"https://r/a\",\n    \"comments\": [\n      {\n        \"comment_id\": \"t1_1\",\n        \"body\": \"Looks good\",\n        \"score\": 5\n      },\n      {\n        \"comment_id\": \"t1_3\",\n        \"body\": \"Café ☕ 😀 naïve   sep\",\n        \"score\": 12\n      },\n      {\n        \"comment_id\": \"\",\n        \"body\": \"  padded body  \",\n        \"score\": 2\n      },\n      {\n        \"comment_id\": \"t1_9\",\n        \"body\": \"same\",\n        \"score\": 3\n      },\n      {\n        \"comment_id\": \"t1_8\",\n        \"body\": \"same\",\n        \"score\": 4\n      }\n    ],\n    \"subreddit\": \"malefashionadvice\",\n    \"label\": \"malefashionadvice\",\n    \"text\": \"Fit check\\n\\nIs this slim fit? éè\\n\\nCafé ☕ 😀 naïve   sep\"\n  },\n  {\n    \"post_id\": \"t3_b\",\n    \"title\": \"Fit check\",\n    \"selftext\": \"dup title other id\",\n    \"comments\": [],\n    \"subreddit\": \"malefashionadvice\",\n    \"label\": \"malefashionadvice\",\n    \"text\": \"Fit check\\n\\ndup title other id\"\n  },\n  {\n    \"post_id\": \"t3_c\",\n    \"title\": \"Never wear white socks\",\n    \"selftext\": \"\",\n    \"url\": \"u\",\n    \"comments\": [\n      {\n        \"comment_id\": \"t1_5\",\n        \"body\": \"Always wear navy with grey. Never mix brown belt with black shoes.\",\n        \"score\": 40\n      },\n      {\n        \"comment_id\": \"t1_6\",\n        \"body\": \"Rule: cuff once\",\n        \"score\": 40\n      }\n    ],\n    \"subreddit\": \"malefashionadvice\",\n    \"label\": \"malefashionadvice\",\n    \"text\": \"Never wear white socks\\n\\nAlways wear navy with grey. Never mix brown belt with black shoes.\"\n  },\n  {\n    \"title\": \"No id here\",\n    \"selftext\": \"x\",\n    \"comments\": [\n      {\n        \"body\": \"only body\",\n        \"score\": 1\n      }\n    ],\n    \"subreddit\": \"malefashionadvice\",\n    \"label\": \"malefashionadvice\",\n    \"text\": \"No id here\\n\\nx\\n\\nonly body\"\n  },\n  {\n    \"post_id\": \"\",\n    \"title\": \"\",\n    \"selftext\": null,\n    \"comments\": [\n      {\n        \"comment_id\": \"t1_7\",\n        \"body\": null,\n        \"score\": 1\n      }\n    ],\n    \"subreddit\": \"malefashionadvice\",\n    \"label\": \"malefashionadvice\",\n    \"text\": \"None\\n\\nNone\"\n  },\n  {\n    \"post_id\": \"t3_a\",\n    \"title\": \"Same id other sub\",\n    \"selftext\": \"Tops — \\\"quotes\\\" 'single'\",\n    \"comments\": [\n      {\n        \"comment_id\": \"t1_2\",\n        \"body\": \"tab\\there\",\n        \"score\": -3\n      },\n      {\n        \"comment_id\": \"t1_3\",\n        \"body\": \"line\\nbreak\",\n        \"score\": 1.5\n      }\n    ],\n    \"subreddit\": \"femalefashionadvice\",\n    \"label\": \"femalefashionadvice\",\n    \"text\": \"Same id other sub\\n\\nTops — \\\"quotes\\\" 'single'\\n\\nline\\nbreak\"\n  }\n]"
+  },
+  "reddit_posts_wrapper.json|skip=False": {
+   "stdout": "Reading data from <TMP>/reddit_posts_wrapper.json...\nCreating record-oriented export...\nTotal posts processed: 2\nDuplicate posts removed: 0\nDuplicate comments removed: 0\nRecords retained: 2\nWriting 2 records to <TMP>/out.json...\nDone.\n",
+   "exc": null,
+   "output": "[\n  {\n    \"post_id\": \"p1\",\n    \"title\": \"T\",\n    \"comments\": [],\n    \"subreddit\": \"posts\",\n    \"label\": \"posts\",\n    \"text\": \"T\"\n  },\n  {\n    \"post_id\": \"p2\",\n    \"comments\": [],\n    \"subreddit\": \"posts\",\n    \"label\": \"posts\",\n    \"text\": \"\"\n  }\n]"
+  },
+  "reddit_posts_wrapper.json|skip=True": {
+   "stdout": "Reading data from <TMP>/reddit_posts_wrapper.json...\nCreating record-oriented export...\nTotal posts processed: 2\nDuplicate posts removed: 0\nDuplicate comments removed: 0\nRecords retained: 2\nWriting 2 records to <TMP>/out.json...\nDone.\n",
+   "exc": null,
+   "output": "[\n  {\n    \"post_id\": \"p1\",\n    \"title\": \"T\",\n    \"comments\": [],\n    \"subreddit\": \"posts\",\n    \"label\": \"posts\",\n    \"text\": \"T\"\n  },\n  {\n    \"post_id\": \"p2\",\n    \"comments\": [],\n    \"subreddit\": \"posts\",\n    \"label\": \"posts\",\n    \"text\": \"\"\n  }\n]"
+  },
+  "reddit_unique_list.json|skip=False": {
+   "stdout": "Reading data from <TMP>/reddit_unique_list.json...\nCreating record-oriented export...\n",
+   "exc": "AttributeError",
+   "output": null
+  },
+  "reddit_unique_list.json|skip=True": {
+   "stdout": "Reading data from <TMP>/reddit_unique_list.json...\nCreating record-oriented export...\n",
+   "exc": "AttributeError",
+   "output": null
+  }
+ },
+ "load_posts": {
+  "reddit_nested.json": [
+   {
+    "post_id": "t3_a",
+    "title": "Fit check",
+    "selftext": "Is this slim fit? éè",
+    "url": "https://r/a",
+    "comments": [
+     {
+      "comment_id": "t1_1",
+      "body": "Looks good",
+      "score": 5
+     },
+     {
+      "comment_id": "t1_2",
+      "body": "[deleted]",
+      "score": 1
+     },
+     {
+      "comment_id": "t1_1",
+      "body": "Looks good",
+      "score": 5
+     },
+     {
+      "comment_id": "t1_3",
+      "body": "Café ☕ 😀 naïve   sep",
+      "score": 12
+     },
+     {
+      "comment_id": "",
+      "body": "  padded body  ",
+      "score": 2
+     },
+     {
+      "body": "[deleted]"
+     },
+     {
+      "comment_id": "t1_9",
+      "body": "same",
+      "score": 3
+     },
+     {
+      "comment_id": "t1_9",
+      "body": "same",
+      "score": 4
+     },
+     {
+      "comment_id": "t1_8",
+      "body": "same",
+      "score": 4
+     }
+    ],
+    "source_category": "malefashionadvice"
+   },
+   {
+    "post_id": "t3_b",
+    "title": "Fit check",
+    "selftext": "dup title other id",
+    "comments": [],
+    "source_category": "malefashionadvice"
+   },
+   {
+    "post_id": "t3_c",
+    "title": "Never wear white socks",
+    "selftext": "",
+    "url": "u",
+    "comments": [
+     {
+      "comment_id": "t1_5",
+      "body": "Always wear navy with grey. Never mix brown belt with black shoes.",
+      "score": 40
+     },
+     {
+      "comment_id": "t1_6",
+      "body": "Rule: cuff once",
+      "score": 40
+     }
+    ],
+    "source_category": "malefashionadvice"
+   },
+   {
+    "title": "No id here",
+    "selftext": "x",
+    "comments": [
+     {
+      "body": "only body",
+      "score": 1
+     }
+    ],
+    "source_category": "malefashionadvice"
+   },
+   {
+    "post_id": "",
+    "title": "",
+    "selftext": null,
+    "comments": [
+     {
+      "comment_id": "t1_7",
+      "body": null,
+      "score": 1
+     }
+    ],
+    "source_category": "malefashionadvice"
+   },
+   {
+    "post_id": "t3_a",
+    "title": "Same id other sub",
+    "selftext": "Tops — \"quotes\" 'single'",
+    "comments": [
+     {
+      "comment_id": "t1_1",
+      "body": "[deleted]",
+      "score": 0
+     },
+     {
+      "comment_id": "t1_2",
+      "body": "tab\there",
+      "score": -3
+     },
+     {
+      "comment_id": "t1_3",
+      "body": "line\nbreak",
+      "score": 1.5
+     }
+    ],
+    "source_category": "femalefashionadvice"
+   }
+  ],
+  "reddit_unique_list.json": [
+   {
+    "post_id": "t3_1",
+    "title": "White socks?",
+    "selftext": "x",
+    "comments": [
+     {
+      "comment_id": "t1_a",
+      "body": "Dark socks",
+      "score": 3
+     }
+    ]
+   },
+   {
+    "post_id": "t3_2",
+    "title": "Belts",
+    "selftext": "y",
+    "comments": []
+   }
+  ],
+  "reddit_posts_wrapper.json": [
+   {
+    "post_id": "p1",
+    "title": "T"
+   },
+   {
+    "post_id": "p2"
+   }
+  ],
+  "reddit_records_wrapper.json": [
+   {
+    "post_id": "r1",
+    "title": "R"
+   }
+  ],
+  "reddit_posts_notlist.json": [
+   {
+    "post_id": "q1",
+    "source_category": "keep"
+   },
+   {
+    "post_id": "q2",
+    "source_category": "cat"
+   }
+  ]
+ },
+ "smoke": {
+  "stdout": "ok\n",
+  "rc": 0
+ },
+ "utils": {
+  "normalize_whitespace": [
+   [
+    "  a \t b\n\nc  ",
+    "a b c"
+   ],
+   [
+    "",
+    ""
+   ],
+   [
+    " x y z",
+    "x y z"
+   ],
+   [
+    "a\u001cb\u001fc",
+    "a b c"
+   ],
+   [
+    "ok",
+    "ok"
+   ]
+  ],
+  "get_top_comment": [
+   [
+    {
+     "comments": []
+    },
+    null
+   ],
+   [
+    {},
+    null
+   ],
+   [
+    {
+     "comments": [
+      {
+       "score": 1,
+       "body": "a"
+      },
+      {
+       "score": 3,
+       "body": "b"
+      },
+      {
+       "score": 3,
+       "body": "c"
+      }
+     ]
+    },
+    {
+     "score": 3,
+     "body": "b"
+    }
+   ],
+   [
+    {
+     "comments": [
+      {
+       "body": "no score"
+      },
+      {
+       "score": -1,
+       "body": "neg"
+      }
+     ]
+    },
+    {
+     "body": "no score"
+    }
+   ]
+  ]
+ }
+}

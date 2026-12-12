@@ -1,0 +1,48 @@
+{
+ "name": "reddit_placeholder_user_agent",
+ "setup": {},
+ "write": {
+  "config/config.ini": "[DEFAULT]\nclient_id = abc\nclient_secret = def\nrefresh_token = r\nuser_agent = FashionDB/1.0 by YOUR_USERNAME\n",
+  "reddit_db/target_subreddits.json": "[\"malefashionadvice\",\"ghostsub\",\"forbiddensub\",\"redirsub\",\"streetwear\"]",
+  "reddit_db/search_queries.json": "{\"basic\": [\"how to wear\", \"guide\"], \"rules\": \"title:\\\"always\\\"\", \"empty\": [\"\", \"  \"], \"num\": 5}"
+ },
+ "http": "reddit",
+ "env": {
+  "FASHIONDB_EXTRACTOR": "stub"
+ },
+ "steps": [
+  {
+   "rust": [
+    "reddit",
+    "scrape"
+   ],
+   "exit": 0,
+   "stdout": "Warning: Query 'empty' has no valid terms. Skipping.\nWarning: Query 'num' has unsupported format (int). Skipping.\nReddit Fashion Scraper\nPress Ctrl+C to save and exit.\nError: config.ini user_agent is missing or still a placeholder. Set a descriptive User-Agent before scraping.\n"
+  }
+ ],
+ "files": {
+  "data/reddit_checkpoints.sqlite": {
+   "kind": "sqlite",
+   "schema": {
+    "scrape_checkpoints": "CREATE TABLE scrape_checkpoints ( subreddit TEXT PRIMARY KEY, last_fullname TEXT NOT NULL, fetched_at TEXT NOT NULL )"
+   },
+   "rows": {
+    "scrape_checkpoints": {
+     "columns": [
+      "subreddit",
+      "last_fullname",
+      "fetched_at"
+     ],
+     "rows": []
+    }
+   }
+  }
+ },
+ "listing": [
+  "config/config.ini",
+  "data/reddit_checkpoints.sqlite",
+  "reddit_db/search_queries.json",
+  "reddit_db/target_subreddits.json"
+ ],
+ "requests": []
+}

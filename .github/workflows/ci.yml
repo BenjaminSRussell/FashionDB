@@ -1,0 +1,44 @@
+name: CI
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+env:
+  CARGO_TERM_COLOR: always
+jobs:
+  rust:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          components: clippy, rustfmt
+      - uses: Swatinem/rust-cache@v2
+      - run: cargo fmt --all -- --check
+      - run: cargo clippy --workspace --all-targets --locked -- -D warnings
+      - run: cargo build --workspace --release --locked
+      - name: Tests (unit + ported Python tests + parity vs goldens from the original Python)
+        run: cargo test --workspace --locked
+      - name: E2E - fashiondb CLI on real fixtures
+        run: |
+          B=$PWD/target/release; d=$(mktemp -d); cp tests/fixtures/* $d; cd $d
+          $B/fashiondb check --wardrobe wardrobe_ok.csv --rules rules.db | grep -q '"ok": true'
+          ! $B/fashiondb check --wardrobe wardrobe_bad.csv --rules rules_sample.json
+          $B/fashiondb migrate-json --db data/fashiondb.db rules_sample.json
+          $B/fashiondb embed-rules
+          $B/fashiondb similar white-socks-suit --top-k 2
+          $B/fashiondb export --rules rules_sample.json --out out/rules.parquet; test -s out/rules.parquet
+          (cd "$GITHUB_WORKSPACE/beans" && $B/fashiondb beans pipeline-offline | grep -q "Validated 2 rules: 2 valid")
+      - name: E2E - fashion-analysis CLI
+        run: |
+          B=$PWD/target/release
+          $B/fashion-analysis smoke
+          $B/fashion-analysis validate-rules data_analysis/tests/fixtures/rule_valid.json
+          $B/fashion-analysis zsc --stub --seed 7 --num-samples 3 --input data_analysis/tests/fixtures/reddit_comments_sample.json
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - run: cargo install cargo-audit --locked
+      - run: cargo audit

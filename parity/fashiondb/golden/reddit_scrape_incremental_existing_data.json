@@ -1,0 +1,77 @@
+{
+ "name": "reddit_scrape_incremental_existing_data",
+ "setup": {},
+ "write": {
+  "config/config.ini": "[DEFAULT]\nclient_id = abc\nclient_secret = def\nrefresh_token = refresh123\nuser_agent = FashionDB/1.0 by tester\nrequests_per_minute = 6000\ndaily_max = 2000\n",
+  "reddit_db/target_subreddits.json": "[\"malefashionadvice\",\"ghostsub\",\"forbiddensub\",\"redirsub\",\"streetwear\"]",
+  "reddit_db/search_queries.json": "{\"basic\": [\"how to wear\", \"guide\"], \"rules\": \"title:\\\"always\\\"\", \"empty\": [\"\", \"  \"], \"num\": 5}",
+  "data/reddit_fashion_data.json": "{\"malefashionadvice\": [{\"post_id\": \"p1\", \"title\": \"old\", \"score\": 5, \"url\": \"u\", \"flair\": null, \"selftext\": \"\", \"comments\": []}]}"
+ },
+ "http": "reddit",
+ "env": {
+  "FASHIONDB_EXTRACTOR": "stub"
+ },
+ "steps": [
+  {
+   "rust": [
+    "reddit",
+    "scrape"
+   ],
+   "exit": 0,
+   "stdout": "Warning: Query 'empty' has no valid terms. Skipping.\nWarning: Query 'num' has unsupported format (int). Skipping.\nReddit Fashion Scraper\nPress Ctrl+C to save and exit.\nAuthenticated as u/tester (refresh_token OAuth)\nRequest budget: 6000.0/min, daily_max=2000\nLoaded 1 existing posts from 1 subreddits\n\n--- Scraping r/malefashionadvice ---\n\n  [Query: basic]\n  [+] Processing: Guide to brown shoes... (Score: 50)\n      -> Saved 4 comments.\n  [+] Processing: Sock rules... (Score: 20)\n      -> Saved 1 comments.\n  [+] Processing: Exactly fifteen... (Score: 15)\n      -> Saved 1 comments.\n\n  [Query: rules]\n  [+] Processing: Always match belt... (Score: 77)\n      -> Saved 1 comments.\n\n--- Finished r/malefashionadvice: Found 4 new posts. Total: 5 ---\n\n[<T>] AUTO SAVE #1: 5 total posts from 1 subreddits saved to <WD>/data/reddit_fashion_data.json\n\n--- Scraping r/ghostsub ---\n  [!] Skipping r/ghostsub: received 404 HTTP response\n\n--- Scraping r/forbiddensub ---\n  [!] Skipping r/forbiddensub: received 403 HTTP response\n\n--- Scraping r/redirsub ---\n  [!] Skipping r/redirsub: Redirect to /subreddits/search\n\n--- Scraping r/streetwear ---\n\n  [Query: basic]\n  [+] Processing: Streetwear basics... (Score: 40)\n      -> Saved 1 comments.\n\n  [Query: rules]\n\n--- Finished r/streetwear: Found 1 new posts. Total: 1 ---\n\n[<T>] AUTO SAVE #2: 6 total posts from 2 subreddits saved to <WD>/data/reddit_fashion_data.json\n\n[<T>] FINAL SAVE #3: 6 total posts from 2 subreddits saved to <WD>/data/reddit_fashion_data.json\n\nSCRAPING COMPLETE: Saved 6 posts from 2 subreddits to <WD>/data/reddit_fashion_data.json\n"
+  }
+ ],
+ "files": {
+  "data/reddit_checkpoints.sqlite": {
+   "kind": "sqlite",
+   "schema": {
+    "scrape_checkpoints": "CREATE TABLE scrape_checkpoints ( subreddit TEXT PRIMARY KEY, last_fullname TEXT NOT NULL, fetched_at TEXT NOT NULL )"
+   },
+   "rows": {
+    "scrape_checkpoints": {
+     "columns": [
+      "subreddit",
+      "last_fullname",
+      "fetched_at"
+     ],
+     "rows": []
+    }
+   }
+  },
+  "data/reddit_fashion_data.json": {
+   "kind": "text",
+   "text": "{\n    \"malefashionadvice\": [\n        {\n            \"post_id\": \"p1\",\n            \"title\": \"old\",\n            \"score\": 5,\n            \"url\": \"u\",\n            \"flair\": null,\n            \"selftext\": \"\",\n            \"comments\": []\n        },\n        {\n            \"post_id\": \"p3\",\n            \"title\": \"Guide to brown shoes\",\n            \"score\": 50,\n            \"url\": \"https://reddit.com/r/x/comments/p3/slug/\",\n            \"flair\": null,\n            \"selftext\": \"Line1\\nLine2\",\n            \"comments\": [\n                {\n                    \"comment_id\": \"c1\",\n                    \"body\": \"Top comment é\",\n                    \"score\": 30\n                },\n                {\n                    \"comment_id\": \"c3\",\n                    \"body\": \"third\",\n                    \"score\": 11\n                },\n                {\n                    \"comment_id\": \"c1a\",\n                    \"body\": \"reply a\",\n                    \"score\": 12\n                },\n                {\n                    \"comment_id\": \"c1b1\",\n                    \"body\": \"deep reply\",\n                    \"score\": 50\n                }\n            ]\n        },\n        {\n            \"post_id\": \"p4\",\n            \"title\": \"Sock rules\",\n            \"score\": 20,\n            \"url\": \"https://reddit.com/r/x/comments/p4/slug/\",\n            \"flair\": null,\n            \"selftext\": \"\",\n            \"comments\": [\n                {\n                    \"comment_id\": \"p4c1\",\n                    \"body\": \"only comment for p4\",\n                    \"score\": 25\n                }\n            ]\n        },\n        {\n            \"post_id\": \"p5\",\n            \"title\": \"Exactly fifteen\",\n            \"score\": 15,\n            \"url\": \"https://reddit.com/r/x/comments/p5/slug/\",\n            \"flair\": null,\n            \"selftext\": \"\",\n            \"comments\": [\n                {\n                    \"comment_id\": \"p5c1\",\n                    \"body\": \"only comment for p5\",\n                    \"score\": 25\n                }\n            ]\n        },\n        {\n            \"post_id\": \"p6\",\n            \"title\": \"Always match belt\",\n            \"score\": 77,\n            \"url\": \"https://reddit.com/r/x/comments/p6/slug/\",\n            \"flair\": null,\n            \"selftext\": \"\",\n            \"comments\": [\n                {\n                    \"comment_id\": \"p6c1\",\n                    \"body\": \"only comment for p6\",\n                    \"score\": 25\n                }\n            ]\n        }\n    ],\n    \"streetwear\": [\n        {\n            \"post_id\": \"s1\",\n            \"title\": \"Streetwear basics\",\n            \"score\": 40,\n            \"url\": \"https://reddit.com/r/x/comments/s1/slug/\",\n            \"flair\": null,\n            \"selftext\": \"\",\n            \"comments\": [\n                {\n                    \"comment_id\": \"s1c1\",\n                    \"body\": \"only comment for s1\",\n                    \"score\": 25\n                }\n            ]\n        }\n    ]\n}"
+  },
+  "data/reddit_fashion_data.json.backup": {
+   "kind": "text",
+   "text": "{\n    \"malefashionadvice\": [\n        {\n            \"post_id\": \"p1\",\n            \"title\": \"old\",\n            \"score\": 5,\n            \"url\": \"u\",\n            \"flair\": null,\n            \"selftext\": \"\",\n            \"comments\": []\n        },\n        {\n            \"post_id\": \"p3\",\n            \"title\": \"Guide to brown shoes\",\n            \"score\": 50,\n            \"url\": \"https://reddit.com/r/x/comments/p3/slug/\",\n            \"flair\": null,\n            \"selftext\": \"Line1\\nLine2\",\n            \"comments\": [\n                {\n                    \"comment_id\": \"c1\",\n                    \"body\": \"Top comment é\",\n                    \"score\": 30\n                },\n                {\n                    \"comment_id\": \"c3\",\n                    \"body\": \"third\",\n                    \"score\": 11\n                },\n                {\n                    \"comment_id\": \"c1a\",\n                    \"body\": \"reply a\",\n                    \"score\": 12\n                },\n                {\n                    \"comment_id\": \"c1b1\",\n                    \"body\": \"deep reply\",\n                    \"score\": 50\n                }\n            ]\n        },\n        {\n            \"post_id\": \"p4\",\n            \"title\": \"Sock rules\",\n            \"score\": 20,\n            \"url\": \"https://reddit.com/r/x/comments/p4/slug/\",\n            \"flair\": null,\n            \"selftext\": \"\",\n            \"comments\": [\n                {\n                    \"comment_id\": \"p4c1\",\n                    \"body\": \"only comment for p4\",\n                    \"score\": 25\n                }\n            ]\n        },\n        {\n            \"post_id\": \"p5\",\n            \"title\": \"Exactly fifteen\",\n            \"score\": 15,\n            \"url\": \"https://reddit.com/r/x/comments/p5/slug/\",\n            \"flair\": null,\n            \"selftext\": \"\",\n            \"comments\": [\n                {\n                    \"comment_id\": \"p5c1\",\n                    \"body\": \"only comment for p5\",\n                    \"score\": 25\n                }\n            ]\n        },\n        {\n            \"post_id\": \"p6\",\n            \"title\": \"Always match belt\",\n            \"score\": 77,\n            \"url\": \"https://reddit.com/r/x/comments/p6/slug/\",\n            \"flair\": null,\n            \"selftext\": \"\",\n            \"comments\": [\n                {\n                    \"comment_id\": \"p6c1\",\n                    \"body\": \"only comment for p6\",\n                    \"score\": 25\n                }\n            ]\n        }\n    ],\n    \"streetwear\": [\n        {\n            \"post_id\": \"s1\",\n            \"title\": \"Streetwear basics\",\n            \"score\": 40,\n            \"url\": \"https://reddit.com/r/x/comments/s1/slug/\",\n            \"flair\": null,\n            \"selftext\": \"\",\n            \"comments\": [\n                {\n                    \"comment_id\": \"s1c1\",\n                    \"body\": \"only comment for s1\",\n                    \"score\": 25\n                }\n            ]\n        }\n    ]\n}"
+  }
+ },
+ "listing": [
+  "config/config.ini",
+  "data/reddit_checkpoints.sqlite",
+  "data/reddit_fashion_data.json",
+  "data/reddit_fashion_data.json.backup",
+  "reddit_db/search_queries.json",
+  "reddit_db/target_subreddits.json"
+ ],
+ "requests": [
+  "POST /api/v1/access_token ua=FashionDB/1.0 by tester auth=basic:abc:def body=grant_type=refresh_token&refresh_token=refresh123",
+  "GET /api/v1/me ua=FashionDB/1.0 by tester auth=bearer:tok123 body=",
+  "GET /r/malefashionadvice/about ua=FashionDB/1.0 by tester auth=bearer:tok123 body=",
+  "GET /r/malefashionadvice/search?limit=100&q=title:\"how to wear\" OR title:\"guide\"&raw_json=1&restrict_sr=1&sort=top&t=all ua=FashionDB/1.0 by tester auth=bearer:tok123 body=",
+  "GET /comments/p3?raw_json=1&sort=top ua=FashionDB/1.0 by tester auth=bearer:tok123 body=",
+  "GET /r/malefashionadvice/search?after=t3_p3&limit=100&q=title:\"how to wear\" OR title:\"guide\"&raw_json=1&restrict_sr=1&sort=top&t=all ua=FashionDB/1.0 by tester auth=bearer:tok123 body=",
+  "GET /comments/p4?raw_json=1&sort=top ua=FashionDB/1.0 by tester auth=bearer:tok123 body=",
+  "GET /comments/p5?raw_json=1&sort=top ua=FashionDB/1.0 by tester auth=bearer:tok123 body=",
+  "GET /r/malefashionadvice/search?limit=100&q=title:\"always\"&raw_json=1&restrict_sr=1&sort=top&t=all ua=FashionDB/1.0 by tester auth=bearer:tok123 body=",
+  "GET /comments/p6?raw_json=1&sort=top ua=FashionDB/1.0 by tester auth=bearer:tok123 body=",
+  "GET /r/ghostsub/about ua=FashionDB/1.0 by tester auth=bearer:tok123 body=",
+  "GET /r/forbiddensub/about ua=FashionDB/1.0 by tester auth=bearer:tok123 body=",
+  "GET /r/redirsub/about ua=FashionDB/1.0 by tester auth=bearer:tok123 body=",
+  "GET /r/streetwear/about ua=FashionDB/1.0 by tester auth=bearer:tok123 body=",
+  "GET /r/streetwear/search?limit=100&q=title:\"how to wear\" OR title:\"guide\"&raw_json=1&restrict_sr=1&sort=top&t=all ua=FashionDB/1.0 by tester auth=bearer:tok123 body=",
+  "GET /comments/s1?raw_json=1&sort=top ua=FashionDB/1.0 by tester auth=bearer:tok123 body=",
+  "GET /r/streetwear/search?limit=100&q=title:\"always\"&raw_json=1&restrict_sr=1&sort=top&t=all ua=FashionDB/1.0 by tester auth=bearer:tok123 body="
+ ]
+}

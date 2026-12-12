@@ -1,0 +1,37 @@
+{
+ "name": "export_empty_rules",
+ "setup": {},
+ "write": {
+  "e.json": "{\"rules\":[]}"
+ },
+ "http": null,
+ "env": {
+  "FASHIONDB_EXTRACTOR": "stub"
+ },
+ "steps": [
+  {
+   "rust": [
+    "export",
+    "--rules",
+    "e.json",
+    "--out",
+    "rules.parquet"
+   ],
+   "exit": 0,
+   "stdout": "wrote 0 rows → rules.parquet\njoin keys: id, claim, category, formality, confidence, polarity, strength\n"
+  }
+ ],
+ "files": {
+  "rules.parquet": {
+   "kind": "parquet",
+   "schema": [],
+   "rows": [],
+   "file": "export_empty_rules__rules.parquet"
+  }
+ },
+ "listing": [
+  "e.json",
+  "rules.parquet"
+ ],
+ "requests": null
+}

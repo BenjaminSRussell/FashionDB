@@ -1,0 +1,51 @@
+{
+ "name": "distill_creates_backup",
+ "setup": {
+  "data/results/a_first.json": "parity/fashiondb/fixtures/results_dir/a_first.json",
+  "data/results/b_second.json": "parity/fashiondb/fixtures/results_dir/b_second.json"
+ },
+ "write": {},
+ "http": null,
+ "env": {
+  "FASHIONDB_EXTRACTOR": "stub"
+ },
+ "steps": [
+  {
+   "rust": [
+    "beans",
+    "distill",
+    "data/results",
+    "data/rules_raw.json"
+   ],
+   "exit": 0,
+   "stdout": "Distilled to 5 unique rules\nDomains: 2 | Multi-source: 0.0%\n"
+  },
+  {
+   "rust": [
+    "beans",
+    "distill",
+    "data/results",
+    "data/rules_raw.json"
+   ],
+   "exit": 0,
+   "stdout": "Distilled to 5 unique rules\nDomains: 2 | Multi-source: 0.0%\n"
+  }
+ ],
+ "files": {
+  "data/rules_raw.json": {
+   "kind": "text",
+   "text": "{\n  \"rules\": [\n    {\n      \"rule_text\": \"Always match your belt to your shoes.\",\n      \"rule_type\": \"accessories\",\n      \"quality_score\": 8,\n      \"word_count\": 7,\n      \"sources\": [\n        {\n          \"url\": \"https://a.example/1\",\n          \"domain\": \"a.example\"\n        }\n      ],\n      \"source_count\": 1\n    },\n    {\n      \"rule_text\": \"Never wear a tie shorter than your belt buckle.\",\n      \"rule_type\": \"fit\",\n      \"quality_score\": 9,\n      \"word_count\": 9,\n      \"sources\": [\n        {\n          \"url\": \"https://a.example/2\",\n          \"domain\": \"a.example\"\n        }\n      ],\n      \"source_count\": 1\n    },\n    {\n      \"rule_text\": \"Avoid café-style loud shirts with a formal suit.\",\n      \"rule_type\": \"style\",\n      \"quality_score\": 6,\n      \"word_count\": 9,\n      \"sources\": [\n        {\n          \"url\": \"https://c.example/3\",\n          \"domain\": \"c.example\"\n        }\n      ],\n      \"source_count\": 1\n    },\n    {\n      \"rule_text\": \"Should shirts be tucked? Never tuck a short-sleeve dress shirt.\",\n      \"rule_type\": \"fit\",\n      \"quality_score\": 4,\n      \"word_count\": 10,\n      \"sources\": [],\n      \"source_count\": 0\n    },\n    {\n      \"rule_text\": \"Unrelated: pocket squares must not match your tie exactly.\",\n      \"rule_type\": \"style\",\n      \"word_count\": 9,\n      \"sources\": [],\n      \"source_count\": 0\n    }\n  ],\n  \"statistics\": {\n    \"total_rules\": 5,\n    \"unique_domains\": 2,\n    \"domains\": [\n      \"a.example\",\n      \"c.example\"\n    ],\n    \"rule_types\": {\n      \"accessories\": 1,\n      \"fit\": 2,\n      \"style\": 2\n    },\n    \"multi_source_rules\": 0,\n    \"multi_source_percentage\": 0.0,\n    \"avg_quality_score\": 5.4,\n    \"avg_word_count\": 8.8,\n    \"completeness_rate\": 71.43\n  }\n}"
+  },
+  "data/rules_raw.json.backup": {
+   "kind": "text",
+   "text": "{\n  \"rules\": [\n    {\n      \"rule_text\": \"Always match your belt to your shoes.\",\n      \"rule_type\": \"accessories\",\n      \"quality_score\": 8,\n      \"word_count\": 7,\n      \"sources\": [\n        {\n          \"url\": \"https://a.example/1\",\n          \"domain\": \"a.example\"\n        }\n      ],\n      \"source_count\": 1\n    },\n    {\n      \"rule_text\": \"Never wear a tie shorter than your belt buckle.\",\n      \"rule_type\": \"fit\",\n      \"quality_score\": 9,\n      \"word_count\": 9,\n      \"sources\": [\n        {\n          \"url\": \"https://a.example/2\",\n          \"domain\": \"a.example\"\n        }\n      ],\n      \"source_count\": 1\n    },\n    {\n      \"rule_text\": \"Avoid café-style loud shirts with a formal suit.\",\n      \"rule_type\": \"style\",\n      \"quality_score\": 6,\n      \"word_count\": 9,\n      \"sources\": [\n        {\n          \"url\": \"https://c.example/3\",\n          \"domain\": \"c.example\"\n        }\n      ],\n      \"source_count\": 1\n    },\n    {\n      \"rule_text\": \"Should shirts be tucked? Never tuck a short-sleeve dress shirt.\",\n      \"rule_type\": \"fit\",\n      \"quality_score\": 4,\n      \"word_count\": 10,\n      \"sources\": [],\n      \"source_count\": 0\n    },\n    {\n      \"rule_text\": \"Unrelated: pocket squares must not match your tie exactly.\",\n      \"rule_type\": \"style\",\n      \"word_count\": 9,\n      \"sources\": [],\n      \"source_count\": 0\n    }\n  ],\n  \"statistics\": {\n    \"total_rules\": 5,\n    \"unique_domains\": 2,\n    \"domains\": [\n      \"a.example\",\n      \"c.example\"\n    ],\n    \"rule_types\": {\n      \"accessories\": 1,\n      \"fit\": 2,\n      \"style\": 2\n    },\n    \"multi_source_rules\": 0,\n    \"multi_source_percentage\": 0.0,\n    \"avg_quality_score\": 5.4,\n    \"avg_word_count\": 8.8,\n    \"completeness_rate\": 71.43\n  }\n}"
+  }
+ },
+ "listing": [
+  "data/results/a_first.json",
+  "data/results/b_second.json",
+  "data/rules_raw.json",
+  "data/rules_raw.json.backup"
+ ],
+ "requests": null
+}

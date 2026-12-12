@@ -1,0 +1,56 @@
+{
+ "name": "reddit_scrape_checkpoint_skips",
+ "setup": {
+  "cp/mine.sqlite": "parity/fashiondb/fixtures/checkpoint_mfa.sqlite"
+ },
+ "write": {
+  "config/config.ini": "[DEFAULT]\nclient_id = abc\nclient_secret = def\nrefresh_token = refresh123\nuser_agent = FashionDB/1.0 by tester\nrequests_per_minute = 6000\ndaily_max = 2000\n",
+  "reddit_db/target_subreddits.json": "[\"malefashionadvice\"]",
+  "reddit_db/search_queries.json": "{\"basic\": [\"how to wear\", \"guide\"], \"rules\": \"title:\\\"always\\\"\", \"empty\": [\"\", \"  \"], \"num\": 5}"
+ },
+ "http": "reddit",
+ "env": {
+  "FASHIONDB_EXTRACTOR": "stub"
+ },
+ "steps": [
+  {
+   "rust": [
+    "reddit",
+    "scrape",
+    "--checkpoint",
+    "cp/mine.sqlite"
+   ],
+   "exit": 0,
+   "stdout": "Warning: Query 'empty' has no valid terms. Skipping.\nWarning: Query 'num' has unsupported format (int). Skipping.\nReddit Fashion Scraper\nPress Ctrl+C to save and exit.\nAuthenticated as u/tester (refresh_token OAuth)\nRequest budget: 6000.0/min, daily_max=2000\nNo existing data file found. Starting fresh.\n\n--- Scraping r/malefashionadvice ---\n\n  [Query: basic]\n  [+] Processing: Sock rules... (Score: 20)\n      -> Saved 1 comments.\n  [+] Processing: Exactly fifteen... (Score: 15)\n      -> Saved 1 comments.\n\n  [Query: rules]\n  [+] Processing: Always match belt... (Score: 77)\n      -> Saved 1 comments.\n\n--- Finished r/malefashionadvice: Found 3 new posts. Total: 3 ---\n\n[<T>] AUTO SAVE #1: 3 total posts from 1 subreddits saved to <WD>/data/reddit_fashion_data.json\n\n[<T>] FINAL SAVE #2: 3 total posts from 1 subreddits saved to <WD>/data/reddit_fashion_data.json\n\nSCRAPING COMPLETE: Saved 3 posts from 1 subreddits to <WD>/data/reddit_fashion_data.json\n"
+  }
+ ],
+ "files": {
+  "data/reddit_fashion_data.json": {
+   "kind": "text",
+   "text": "{\n    \"malefashionadvice\": [\n        {\n            \"post_id\": \"p4\",\n            \"title\": \"Sock rules\",\n            \"score\": 20,\n            \"url\": \"https://reddit.com/r/x/comments/p4/slug/\",\n            \"flair\": null,\n            \"selftext\": \"\",\n            \"comments\": [\n                {\n                    \"comment_id\": \"p4c1\",\n                    \"body\": \"only comment for p4\",\n                    \"score\": 25\n                }\n            ]\n        },\n        {\n            \"post_id\": \"p5\",\n            \"title\": \"Exactly fifteen\",\n            \"score\": 15,\n            \"url\": \"https://reddit.com/r/x/comments/p5/slug/\",\n            \"flair\": null,\n            \"selftext\": \"\",\n            \"comments\": [\n                {\n                    \"comment_id\": \"p5c1\",\n                    \"body\": \"only comment for p5\",\n                    \"score\": 25\n                }\n            ]\n        },\n        {\n            \"post_id\": \"p6\",\n            \"title\": \"Always match belt\",\n            \"score\": 77,\n            \"url\": \"https://reddit.com/r/x/comments/p6/slug/\",\n            \"flair\": null,\n            \"selftext\": \"\",\n            \"comments\": [\n                {\n                    \"comment_id\": \"p6c1\",\n                    \"body\": \"only comment for p6\",\n                    \"score\": 25\n                }\n            ]\n        }\n    ]\n}"
+  },
+  "data/reddit_fashion_data.json.backup": {
+   "kind": "text",
+   "text": "{\n    \"malefashionadvice\": [\n        {\n            \"post_id\": \"p4\",\n            \"title\": \"Sock rules\",\n            \"score\": 20,\n            \"url\": \"https://reddit.com/r/x/comments/p4/slug/\",\n            \"flair\": null,\n            \"selftext\": \"\",\n            \"comments\": [\n                {\n                    \"comment_id\": \"p4c1\",\n                    \"body\": \"only comment for p4\",\n                    \"score\": 25\n                }\n            ]\n        },\n        {\n            \"post_id\": \"p5\",\n            \"title\": \"Exactly fifteen\",\n            \"score\": 15,\n            \"url\": \"https://reddit.com/r/x/comments/p5/slug/\",\n            \"flair\": null,\n            \"selftext\": \"\",\n            \"comments\": [\n                {\n                    \"comment_id\": \"p5c1\",\n                    \"body\": \"only comment for p5\",\n                    \"score\": 25\n                }\n            ]\n        },\n        {\n            \"post_id\": \"p6\",\n            \"title\": \"Always match belt\",\n            \"score\": 77,\n            \"url\": \"https://reddit.com/r/x/comments/p6/slug/\",\n            \"flair\": null,\n            \"selftext\": \"\",\n            \"comments\": [\n                {\n                    \"comment_id\": \"p6c1\",\n                    \"body\": \"only comment for p6\",\n                    \"score\": 25\n                }\n            ]\n        }\n    ]\n}"
+  }
+ },
+ "listing": [
+  "config/config.ini",
+  "cp/mine.sqlite",
+  "data/reddit_fashion_data.json",
+  "data/reddit_fashion_data.json.backup",
+  "reddit_db/search_queries.json",
+  "reddit_db/target_subreddits.json"
+ ],
+ "requests": [
+  "POST /api/v1/access_token ua=FashionDB/1.0 by tester auth=basic:abc:def body=grant_type=refresh_token&refresh_token=refresh123",
+  "GET /api/v1/me ua=FashionDB/1.0 by tester auth=bearer:tok123 body=",
+  "GET /r/malefashionadvice/about ua=FashionDB/1.0 by tester auth=bearer:tok123 body=",
+  "GET /r/malefashionadvice/search?limit=100&q=title:\"how to wear\" OR title:\"guide\"&raw_json=1&restrict_sr=1&sort=top&t=all ua=FashionDB/1.0 by tester auth=bearer:tok123 body=",
+  "GET /r/malefashionadvice/search?after=t3_p3&limit=100&q=title:\"how to wear\" OR title:\"guide\"&raw_json=1&restrict_sr=1&sort=top&t=all ua=FashionDB/1.0 by tester auth=bearer:tok123 body=",
+  "GET /comments/p4?raw_json=1&sort=top ua=FashionDB/1.0 by tester auth=bearer:tok123 body=",
+  "GET /comments/p5?raw_json=1&sort=top ua=FashionDB/1.0 by tester auth=bearer:tok123 body=",
+  "GET /r/malefashionadvice/search?limit=100&q=title:\"always\"&raw_json=1&restrict_sr=1&sort=top&t=all ua=FashionDB/1.0 by tester auth=bearer:tok123 body=",
+  "GET /comments/p6?raw_json=1&sort=top ua=FashionDB/1.0 by tester auth=bearer:tok123 body="
+ ]
+}

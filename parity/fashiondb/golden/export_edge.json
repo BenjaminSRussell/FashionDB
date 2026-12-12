@@ -1,0 +1,130 @@
+{
+ "name": "export_edge",
+ "setup": {
+  "e.json": "parity/fashiondb/fixtures/rules_export_edge.json"
+ },
+ "write": {},
+ "http": null,
+ "env": {
+  "FASHIONDB_EXTRACTOR": "stub"
+ },
+ "steps": [
+  {
+   "rust": [
+    "export",
+    "--rules",
+    "e.json",
+    "--out",
+    "rules.parquet"
+   ],
+   "exit": 0,
+   "stdout": "wrote 7 rows → rules.parquet\njoin keys: id, claim, category, formality, confidence, polarity, strength\n"
+  }
+ ],
+ "files": {
+  "rules.parquet": {
+   "kind": "parquet",
+   "schema": [
+    [
+     "id",
+     "string"
+    ],
+    [
+     "claim",
+     "string"
+    ],
+    [
+     "category",
+     "string"
+    ],
+    [
+     "formality",
+     "string"
+    ],
+    [
+     "confidence",
+     "double"
+    ],
+    [
+     "polarity",
+     "string"
+    ],
+    [
+     "strength",
+     "string"
+    ]
+   ],
+   "rows": [
+    {
+     "id": "e1",
+     "claim": "Never wear brown shoes with a black belt, ever",
+     "category": "accessories",
+     "formality": "formal",
+     "confidence": 0.95,
+     "polarity": "negative",
+     "strength": "rule"
+    },
+    {
+     "id": "",
+     "claim": "Always match belt and shoes",
+     "category": "",
+     "formality": "casual",
+     "confidence": 0.7,
+     "polarity": "",
+     "strength": ""
+    },
+    {
+     "id": "",
+     "claim": "",
+     "category": "socks",
+     "formality": "",
+     "confidence": 1.0,
+     "polarity": "avoid",
+     "strength": ""
+    },
+    {
+     "id": "",
+     "claim": "",
+     "category": "skipped-empty-claim",
+     "formality": "",
+     "confidence": 0.0,
+     "polarity": "",
+     "strength": ""
+    },
+    {
+     "id": "",
+     "claim": "",
+     "category": "skipped-no-claim",
+     "formality": "",
+     "confidence": 0.0,
+     "polarity": "",
+     "strength": ""
+    },
+    {
+     "id": "",
+     "claim": "Sleeves should never cover the wrist bone, and trousers break once",
+     "category": "fit",
+     "formality": "",
+     "confidence": 0.0,
+     "polarity": "negative",
+     "strength": "guideline"
+    },
+    {
+     "id": "",
+     "claim": "Pair navy with grey flannel; a rule about wool",
+     "category": "",
+     "formality": "",
+     "confidence": 1e-05,
+     "polarity": "",
+     "strength": ""
+    }
+   ],
+   "file": "export_edge__rules.parquet"
+  }
+ },
+ "listing": [
+  "e.json",
+  "rules.parquet"
+ ],
+ "requests": null
+}
