@@ -809,24 +809,25 @@ pub fn run_cli(
     process_post_file(input, out_path, model, backend, cfg, out, err)
 }
 
-/// `OLLAMA_HOST` as a base URL, the way the Python client reads it: a bare `host` or `host:port`
-/// gets `http://` and, when it has no port, the default 11434; a full URL is used as given.
+/// `OLLAMA_HOST` as a base URL, like the Python client's `_parse_host`: a bare `host[:port][/path]`
+/// gets `http://`, `127.0.0.1` when the host part is empty and port 11434 when none is given; a full
+/// URL is used as given (its scheme supplies the default port).
 fn ollama_base_url(host: &str) -> String {
     let host = host.trim();
-    if host.is_empty() {
-        return "http://127.0.0.1:11434".to_string();
-    }
     if host.contains("://") {
         return host.trim_end_matches('/').to_string();
     }
-    let has_port = match host.rsplit_once(':') {
-        Some((_, port)) => !port.is_empty() && port.bytes().all(|b| b.is_ascii_digit()),
-        None => false,
+    let (hostport, path) = host.split_once('/').unwrap_or((host, ""));
+    // The port follows the last ':' unless that ':' is inside a bare or bracketed IPv6 address.
+    let (name, port) = match hostport.rsplit_once(':') {
+        Some((n, p)) if !p.contains(']') && (!n.contains(':') || n.ends_with(']')) => (n, p),
+        _ => (hostport, ""),
     };
-    if has_port {
-        format!("http://{host}")
-    } else {
-        format!("http://{host}:11434")
+    let name = if name.is_empty() { "127.0.0.1" } else { name };
+    let port = if port.is_empty() { "11434" } else { port };
+    match path.trim_matches('/') {
+        "" => format!("http://{name}:{port}"),
+        path => format!("http://{name}:{port}/{path}"),
     }
 }
 
@@ -850,5 +851,47 @@ mod tests {
             "http://ollama.local:11434"
         );
         assert_eq!(url(""), "http://127.0.0.1:11434");
+    }
+}
+
+#[cfg(test)]
+mod review_low_tests {
+    use super::*;
+
+    #[test]
+    fn ollama_host_parses_like_the_python_client() {
+        let cases = [
+            ("", "http://127.0.0.1:11434"),
+            ("myhost", "http://myhost:11434"),
+            ("0.0.0.0", "http://0.0.0.0:11434"),
+            ("gpu-box:9000", "http://gpu-box:9000"),
+            (":9000", "http://127.0.0.1:9000"),
+            ("[::1]", "http://[::1]:11434"),
+            ("[::1]:9000", "http://[::1]:9000"),
+            ("myhost/sub/", "http://myhost:11434/sub"),
+            ("myhost:9000/sub", "http://myhost:9000/sub"),
+            ("http://ollama.local:11434/", "http://ollama.local:11434"),
+            ("https://ollama.example.com", "https://ollama.example.com"),
+        ];
+        for (host, want) in cases {
+            assert_eq!(ollama_base_url(host), want, "OLLAMA_HOST={host:?}");
+        }
+    }
+
+    #[test]
+    fn https_host_is_supported() {
+        // A listener that hangs up at once: with a TLS backend the handshake fails on EOF; without
+        // one ureq refuses the https scheme before it sends anything.
+        let l = std::net::TcpListener::bind("127.0.0.1:0").unwrap();
+        let port = l.local_addr().unwrap().port();
+        let t = std::thread::spawn(move || drop(l.accept()));
+        let o = OllamaHttp {
+            base_url: format!("https://127.0.0.1:{port}"),
+            temperature: 0.0,
+        };
+        let err = o.ping("m").unwrap_err();
+        let kind = err.downcast_ref::<ureq::Error>().map(|e| e.kind());
+        assert_ne!(kind, Some(ureq::ErrorKind::UnknownScheme), "{err:#}");
+        drop(t);
     }
 }
