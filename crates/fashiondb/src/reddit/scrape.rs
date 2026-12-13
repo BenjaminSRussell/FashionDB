@@ -528,24 +528,7 @@ fn scrape_all(
             (posts.len(), posts.last().cloned())
         };
         println!("\n--- Finished r/{name}: Found {new_posts} new posts. Total: {n_saved} ---");
-        if let (Some(last), false) = (last, full) {
-            let fnm = ["fullname", "id"]
-                .iter()
-                .filter_map(|k| last.get(*k))
-                .find(|v| crate::pyjson::truthy(v))
-                .map(crate::pyjson::py_str)
-                .unwrap_or_default();
-            if !fnm.is_empty() {
-                store.set(
-                    name,
-                    &if fnm.starts_with("t3_") {
-                        fnm
-                    } else {
-                        format!("t3_{fnm}")
-                    },
-                )?;
-            }
-        }
+        save_checkpoint(store, name, last.as_ref(), full)?;
         let snap = shared.lock().unwrap().clone();
         write_scrape_data(&snap, &cfg.output_filename, "auto");
     }
@@ -558,4 +541,67 @@ fn scrape_all(
         cfg.output_filename.display()
     );
     Ok(())
+}
+
+/// Record the subreddit checkpoint from the last saved post's `post_id` (no-op on `--full`).
+fn save_checkpoint(
+    store: &CheckpointStore,
+    name: &str,
+    last: Option<&Value>,
+    full: bool,
+) -> Result<()> {
+    if let (Some(last), false) = (last, full) {
+        // Deliberate fix over the Python original (`scrape_malefashion.py:328-331`), which looked only
+        // at `fullname`/`id`: saved posts carry `post_id`, so no checkpoint was ever written and resume
+        // never skipped anything. `fullname`/`id` are still read for older post shapes.
+        let fnm = ["post_id", "fullname", "id"]
+            .iter()
+            .filter_map(|k| last.get(*k))
+            .find(|v| crate::pyjson::truthy(v))
+            .map(crate::pyjson::py_str)
+            .unwrap_or_default();
+        if !fnm.is_empty() {
+            store.set(
+                name,
+                &if fnm.starts_with("t3_") {
+                    fnm
+                } else {
+                    format!("t3_{fnm}")
+                },
+            )?;
+        }
+    }
+    Ok(())
+}
+
+#[cfg(test)]
+mod checkpoint_tests {
+    use super::*;
+
+    /// Regression: posts carry `post_id` (not `id`/`fullname`), so the checkpoint was never written
+    /// and a resumed scrape never skipped an already-seen post.
+    #[test]
+    fn checkpoint_from_saved_post_skips_it_on_resume() {
+        let tmp = tempfile::tempdir().unwrap();
+        let store = CheckpointStore::new(&tmp.path().join("cp.sqlite")).unwrap();
+        let post = json!({"post_id": "abc123", "title": "t", "comments": []});
+        save_checkpoint(&store, "mfa", Some(&post), false).unwrap();
+        // A later batch that includes the same post (fullname t3_abc123) skips it.
+        assert!(store.should_skip("mfa", "t3_abc123", false).unwrap());
+        assert!(!store.should_skip("mfa", "t3_abc124", false).unwrap());
+        // `--full` still records nothing.
+        let store2 = CheckpointStore::new(&tmp.path().join("cp2.sqlite")).unwrap();
+        save_checkpoint(&store2, "mfa", Some(&post), true).unwrap();
+        assert!(store2.get("mfa").unwrap().is_none());
+    }
+
+    #[test]
+    fn checkpoint_still_reads_legacy_id_and_fullname() {
+        let tmp = tempfile::tempdir().unwrap();
+        let store = CheckpointStore::new(&tmp.path().join("cp.sqlite")).unwrap();
+        save_checkpoint(&store, "a", Some(&json!({"id": "xyz"})), false).unwrap();
+        assert_eq!(store.get("a").unwrap().unwrap().last_fullname, "t3_xyz");
+        save_checkpoint(&store, "b", Some(&json!({"fullname": "t3_qqq"})), false).unwrap();
+        assert_eq!(store.get("b").unwrap().unwrap().last_fullname, "t3_qqq");
+    }
 }
