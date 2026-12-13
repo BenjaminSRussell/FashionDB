@@ -15,6 +15,18 @@ use std::process::Command;
 /// Cases whose stdout is a usage/help text that is intentionally Rust-specific.
 const STDOUT_NOT_COMPARED: &[&str] = &["fdb_no_command"];
 
+/// Checkpoint files that deliberately differ from the Python goldens: Python never wrote a scrape
+/// checkpoint (it looked up `id`/`fullname`, but saved posts carry `post_id`); Rust now does. Their
+/// contents are covered by `reddit::scrape::checkpoint_tests` instead; everything else still compares.
+const CHECKPOINT_FIX_FILES: &[(&str, &str)] = &[
+    ("reddit_scrape_basic", "data/reddit_checkpoints.sqlite"),
+    ("reddit_scrape_checkpoint_skips", "cp/mine.sqlite"),
+    (
+        "reddit_scrape_incremental_existing_data",
+        "data/reddit_checkpoints.sqlite",
+    ),
+];
+
 fn snapshot(wd: &Path) -> BTreeMap<String, Vec<u8>> {
     fn walk(base: &Path, dir: &Path, out: &mut BTreeMap<String, Vec<u8>>) {
         for e in std::fs::read_dir(dir).unwrap() {
@@ -121,14 +133,18 @@ fn run_case(path: &Path) -> Result<(), Vec<String>> {
         .map(|(k, _)| (ts8(k), k))
         .collect();
     let want_files = g["files"].as_object().unwrap();
-    let got_keys: Vec<&String> = changed.keys().collect();
-    let want_keys: Vec<&String> = want_files.keys().collect();
+    let fixed = |k: &str| CHECKPOINT_FIX_FILES.contains(&(name.as_str(), k));
+    let got_keys: Vec<&String> = changed.keys().filter(|k| !fixed(k)).collect();
+    let want_keys: Vec<&String> = want_files.keys().filter(|k| !fixed(k)).collect();
     if got_keys != want_keys {
         errs.push(format!(
             "changed files differ: rust {got_keys:?} vs python {want_keys:?}"
         ));
     }
     for (key, want) in want_files {
+        if fixed(key) {
+            continue;
+        }
         let Some(real) = changed.get(key) else {
             continue;
         };
