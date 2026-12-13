@@ -28,7 +28,11 @@ generated from the ORIGINAL Python at commit 57a7382; replayed by `tests/parity.
 * Reddit scraper: the original registers an `atexit` hook that re-saves and prints an "INTERRUPT DETECTED" block on
   every exit; not reproduced. `Path.rename` onto an existing `.backup` fails on Windows in the original (turning
   every second save into an "emergency save"); Rust overwrites the backup like POSIX `rename` (goldens use `os.replace`).
-  Posts are checkpointed only if the last saved post has a `fullname`/`id` key (scraped posts carry `post_id`), as in the original.
+  The original checkpointed a post only if the last saved post had a `fullname`/`id` key, but scraped posts carry
+  `post_id`, so its checkpoint was always empty and `--checkpoint` resume never skipped anything. Rust deliberately
+  fixes this: it checkpoints from `post_id` (still accepting `fullname`/`id`). The three goldens that recorded the
+  empty table (`reddit_scrape_basic`, `reddit_scrape_checkpoint_skips`, `reddit_scrape_incremental_existing_data`)
+  skip only their checkpoint sqlite file via `CHECKPOINT_FIX_FILES` in `tests/parity.rs`; everything else is compared.
 * JSON parse error texts in warnings (`Failed to parse ...: <reason>`) differ (serde vs `json.JSONDecodeError`); not golden-tested.
 * `check`/`export` read `rules` JSON given as a top-level list: the original crashes (`AttributeError`), Rust errors too (exit 1).
 * `export`: columns are always string/double like pyarrow's inference for string rules; rules with non-string `id`/`claim`/... values
