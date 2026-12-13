@@ -178,7 +178,10 @@ pub fn similar(
     model: Option<&str>,
 ) -> Result<Vec<Hit>> {
     ensure_embeddings_schema(conn)?;
-    let (_name, q) = emb.embed(query, model, DEFAULT_DIM)?;
+    let (query_model, q) = emb.embed(query, model, DEFAULT_DIM)?;
+    // Without an explicit model, compare only against vectors from the query's own model: vectors from
+    // another model live in a different space, and zipping them gives meaningless scores.
+    let want_model = model.unwrap_or(query_model.as_str());
     let mut stmt =
         conn.prepare("SELECT owner_id, model, dim, vector FROM embeddings WHERE owner_type=?")?;
     let mut rows = stmt.query([owner_type])?;
@@ -186,7 +189,7 @@ pub fn similar(
     while let Some(r) = rows.next()? {
         let (owner_id, m, dim, blob): (String, String, i64, Vec<u8>) =
             (r.get(0)?, r.get(1)?, r.get(2)?, r.get(3)?);
-        if model.is_some_and(|x| x != m) {
+        if m != want_model {
             continue;
         }
         let vec = unpack(&blob, dim.max(0) as usize);

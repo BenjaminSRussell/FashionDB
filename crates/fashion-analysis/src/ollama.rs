@@ -623,15 +623,7 @@ pub struct OllamaHttp {
 impl OllamaHttp {
     /// Honours `OLLAMA_HOST` like the Python client (`host:port` or full URL).
     pub fn from_env(temperature: f64) -> Self {
-        let host = std::env::var("OLLAMA_HOST").unwrap_or_default();
-        let host = host.trim();
-        let base_url = if host.is_empty() {
-            "http://127.0.0.1:11434".to_string()
-        } else if host.contains("://") {
-            host.trim_end_matches('/').to_string()
-        } else {
-            format!("http://{host}")
-        };
+        let base_url = ollama_base_url(&std::env::var("OLLAMA_HOST").unwrap_or_default());
         OllamaHttp {
             base_url,
             temperature,
@@ -815,4 +807,48 @@ pub fn run_cli(
         return Ok(1);
     }
     process_post_file(input, out_path, model, backend, cfg, out, err)
+}
+
+/// `OLLAMA_HOST` as a base URL, the way the Python client reads it: a bare `host` or `host:port`
+/// gets `http://` and, when it has no port, the default 11434; a full URL is used as given.
+fn ollama_base_url(host: &str) -> String {
+    let host = host.trim();
+    if host.is_empty() {
+        return "http://127.0.0.1:11434".to_string();
+    }
+    if host.contains("://") {
+        return host.trim_end_matches('/').to_string();
+    }
+    let has_port = match host.rsplit_once(':') {
+        Some((_, port)) => !port.is_empty() && port.bytes().all(|b| b.is_ascii_digit()),
+        None => false,
+    };
+    if has_port {
+        format!("http://{host}")
+    } else {
+        format!("http://{host}:11434")
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::OllamaHttp;
+
+    #[test]
+    fn ollama_host_gets_the_default_port_when_it_has_none() {
+        let url = |host: &str| {
+            // SAFETY: this crate's only test that touches OLLAMA_HOST.
+            unsafe { std::env::set_var("OLLAMA_HOST", host) };
+            OllamaHttp::from_env(0.0).base_url
+        };
+        assert_eq!(url("myhost"), "http://myhost:11434");
+        assert_eq!(url("0.0.0.0"), "http://0.0.0.0:11434");
+        assert_eq!(url("gpu-box:9000"), "http://gpu-box:9000");
+        assert_eq!(url("[::1]"), "http://[::1]:11434");
+        assert_eq!(
+            url("http://ollama.local:11434/"),
+            "http://ollama.local:11434"
+        );
+        assert_eq!(url(""), "http://127.0.0.1:11434");
+    }
 }
